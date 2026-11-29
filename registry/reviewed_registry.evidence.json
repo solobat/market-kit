@@ -116329,6 +116329,15 @@
           }
         ]
       }
+    },
+    {
+      "key": [
+        "variational",
+        "ESPRESSO",
+        "perpetual"
+      ],
+      "source": "user-confirmed identity correction, 2026-11-29",
+      "note": "User confirms VAR ESPRESSO is CEX ESP (Espresso). Exact venue alias, 1:1 units; retain native ESPRESSO and USDC settlement. Online resolver before correction split crypto:ticker:espresso from crypto:ticker:esp."
     }
   ],
   "lastUpdatedAt": "2026-11-29"

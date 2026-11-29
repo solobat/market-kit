@@ -68746,6 +68746,21 @@
     },
     {
       "exchange": "variational",
+      "raw_symbol": "ESPRESSO",
+      "market_type": "perpetual",
+      "canonical_symbol": "ESP/USDC",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:esp",
+      "underlying_id": "crypto:ticker:esp",
+      "comparison_key": "crypto:ticker:esp/USDC",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "unit_alias": "ESPRESSO",
+      "unit_multiplier": 1
+    },
+    {
+      "exchange": "variational",
       "raw_symbol": "EWZ",
       "market_type": "perpetual",
       "canonical_symbol": "EWZ/USDC",
