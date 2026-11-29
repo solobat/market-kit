@@ -59818,6 +59818,20 @@
       "contract_type": "spot"
     },
     {
+      "canonical_symbol": "CIGAR/USDC",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "@1197",
+      "market_type": "spot",
+      "asset_id": "crypto:hyperliquid:spot-token:0x36c68389ad2a3d636071c0563e0db0bc",
+      "underlying_id": "crypto:hyperliquid:spot-token:0x36c68389ad2a3d636071c0563e0db0bc",
+      "comparison_key": "crypto:hyperliquid:spot-token:0x36c68389ad2a3d636071c0563e0db0bc/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
       "exchange": "hyperliquid",
       "raw_symbol": "AI",
       "market_type": "perpetual",

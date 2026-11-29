@@ -116281,7 +116281,55 @@
         "marginMode": "strictIsolated",
         "deployerFeeScale": "1.0"
       }
+    },
+    {
+      "reviewedAt": "2026-11-29T01:00:02.731099+00:00",
+      "key": [
+        "hyperliquid",
+        "@1197",
+        "spot"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Independent native CIGAR tokenId product; raw @1197 preserved. isCanonical=false and ticker alone do not certify external-chain equivalence, backing or shared units. No global CIGAR alias.",
+      "official": {
+        "market": {
+          "tokens": [
+            1342,
+            0
+          ],
+          "name": "@1197",
+          "index": 1197,
+          "isCanonical": false
+        },
+        "tokens": [
+          {
+            "name": "CIGAR",
+            "szDecimals": 0,
+            "weiDecimals": 8,
+            "index": 1342,
+            "tokenId": "0x36c68389ad2a3d636071c0563e0db0bc",
+            "isCanonical": false,
+            "evmContract": null,
+            "fullName": "Cigar",
+            "deployerTradingFeeShare": "1.0"
+          },
+          {
+            "name": "USDC",
+            "szDecimals": 8,
+            "weiDecimals": 8,
+            "index": 0,
+            "tokenId": "0x6d1e7cde53ba9467b783cb7c530ce054",
+            "isCanonical": true,
+            "evmContract": {
+              "address": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+              "evm_extra_wei_decimals": -2
+            },
+            "fullName": null,
+            "deployerTradingFeeShare": "0.0"
+          }
+        ]
+      }
     }
   ],
-  "lastUpdatedAt": "2026-11-28"
+  "lastUpdatedAt": "2026-11-29"
 }
