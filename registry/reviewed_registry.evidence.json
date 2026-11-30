@@ -116338,7 +116338,81 @@
       ],
       "source": "user-confirmed identity correction, 2026-11-29",
       "note": "User confirms VAR ESPRESSO is CEX ESP (Espresso). Exact venue alias, 1:1 units; retain native ESPRESSO and USDC settlement. Online resolver before correction split crypto:ticker:espresso from crypto:ticker:esp."
+    },
+    {
+      "reviewedAt": "2026-11-30T01:05:05.620003+00:00",
+      "key": [
+        "hyperliquid",
+        "@1198",
+        "spot"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Independent native EACCAT tokenId product. Retain raw @1198 and evmContract address/extra decimals as evidence only; no presumed bridge redemption/backing or shared external token units. evm_extra_wei_decimals=10 is not canonical price/quantity multiplier.",
+      "official": {
+        "market": {
+          "tokens": [
+            1332,
+            0
+          ],
+          "name": "@1198",
+          "index": 1198,
+          "isCanonical": false
+        },
+        "tokens": [
+          {
+            "name": "EACCAT",
+            "szDecimals": 0,
+            "weiDecimals": 8,
+            "index": 1332,
+            "tokenId": "0x6ca36262cc5f4be3ed3311d3b92beb45",
+            "isCanonical": false,
+            "evmContract": {
+              "address": "0x86f273a9dfb892cb09d9e54fd2e72f2e41f8141f",
+              "evm_extra_wei_decimals": 10
+            },
+            "fullName": "eaccat",
+            "deployerTradingFeeShare": "1.0"
+          },
+          {
+            "name": "USDC",
+            "szDecimals": 8,
+            "weiDecimals": 8,
+            "index": 0,
+            "tokenId": "0x6d1e7cde53ba9467b783cb7c530ce054",
+            "isCanonical": true,
+            "evmContract": {
+              "address": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+              "evm_extra_wei_decimals": -2
+            },
+            "fullName": null,
+            "deployerTradingFeeShare": "0.0"
+          }
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-11-30T01:05:05.620032+00:00",
+      "key": [
+        "hyperliquid",
+        "io:GOLD",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Exact native Entropy DEX product. GOLD ticker alone does not establish physical metal, token backing, equity issuer or unit scale. No global GOLD/xyz:GOLD/XAU join without official contract specification evidence.",
+      "official": {
+        "market": {
+          "szDecimals": 4,
+          "name": "io:GOLD",
+          "maxLeverage": 25,
+          "marginTableId": 25,
+          "onlyIsolated": true,
+          "isDelisted": true,
+          "marginMode": "noCross",
+          "deployerFeeScale": "1.0"
+        },
+        "collateralToken": 0
+      }
     }
   ],
-  "lastUpdatedAt": "2026-11-29"
+  "lastUpdatedAt": "2026-11-30"
 }

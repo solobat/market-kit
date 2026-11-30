@@ -59832,6 +59832,20 @@
       "contract_type": "spot"
     },
     {
+      "canonical_symbol": "EACCAT/USDC",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "@1198",
+      "market_type": "spot",
+      "asset_id": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45",
+      "underlying_id": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45",
+      "comparison_key": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
       "exchange": "hyperliquid",
       "raw_symbol": "AI",
       "market_type": "perpetual",
@@ -61570,6 +61584,20 @@
       "contract_type": "pre_ipo_valuation",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "GOLD/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "io:GOLD",
+      "market_type": "perpetual",
+      "asset_id": "unknown:hyperliquid:unit-review:io:gold",
+      "underlying_id": "unknown:hyperliquid:unit-review:io:gold",
+      "comparison_key": "unknown:hyperliquid:unit-review:io:gold/USDC",
+      "comparison_status": "prohibited",
+      "contract_type": "delisted_perpetual"
     },
     {
       "canonical_symbol": "GOOGL/USDC",
