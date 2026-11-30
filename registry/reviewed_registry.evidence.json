@@ -116412,6 +116412,24 @@
         },
         "collateralToken": 0
       }
+    },
+    {
+      "key": [
+        "variational",
+        "RE_ETH",
+        "perpetual"
+      ],
+      "source": "user-confirmed identity correction, 2026-11-30",
+      "note": "User confirms VAR RE_ETH and CEX RE are the same asset. Exact venue alias with unit multiplier 1; preserve native RE_ETH and USDC settlement. Online resolver corrected from crypto:ticker:re_eth to crypto:ticker:re and verified against Bybit REUSDT."
+    },
+    {
+      "key": [
+        "variational",
+        "VANATOKEN",
+        "perpetual"
+      ],
+      "source": "user-confirmed identity correction, 2026-11-30",
+      "note": "User confirms VAR native VANATOKEN is CEX VANA. Preserve native code and USDC settlement; exact venue alias with multiplier 1. Online resolver verified against Bybit VANAUSDT."
     }
   ],
   "lastUpdatedAt": "2026-11-30"
