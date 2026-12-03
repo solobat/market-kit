@@ -122402,7 +122402,2308 @@
         "contractAddress": "0xf4cb91b103f688bac64a97c9eb78253ac20b93a9",
         "listingAt": "2026-12-01T05:00:00Z"
       }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972149+00:00",
+      "key": [
+        "binance",
+        "MEDIATEKUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native TW_EQUITY TRADIFI_PERPETUAL PENDING_TRADING. Preserve USDT margin, no TWD FX/ADR/share-unit assumption; 2100 delivery sentinel is not expiry.",
+      "official": {
+        "symbol": "MEDIATEKUSDT",
+        "pair": "MEDIATEKUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265300000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "MEDIATEK",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "13000",
+            "stepSize": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "maxQty": "4500",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972172+00:00",
+      "key": [
+        "binance",
+        "FOXCONNUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native TW_EQUITY TRADIFI_PERPETUAL PENDING_TRADING. Preserve USDT margin, no TWD FX/ADR/share-unit assumption; 2100 delivery sentinel is not expiry.",
+      "official": {
+        "symbol": "FOXCONNUSDT",
+        "pair": "FOXCONNUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265600000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "FOXCONN",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.00100",
+            "tickSize": "0.00100"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "230000",
+            "stepSize": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "75000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972185+00:00",
+      "key": [
+        "binance",
+        "ASEUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native TW_EQUITY TRADIFI_PERPETUAL PENDING_TRADING. Preserve USDT margin, no TWD FX/ADR/share-unit assumption; 2100 delivery sentinel is not expiry.",
+      "official": {
+        "symbol": "ASEUSDT",
+        "pair": "ASEUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265900000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "ASE",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000",
+            "maxPrice": "20000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "100000"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "33000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972200+00:00",
+      "key": [
+        "aster",
+        "NVDAUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING restored after PRE_SETTLE; remove obsolete phase prohibition but retain independent units and stock product. No automatic eligible comparison.",
+      "official": {
+        "symbol": "NVDAUSDT",
+        "filters": [
+          {
+            "minPrice": "0.010000",
+            "maxPrice": "2000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.010000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "3000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9800",
+            "multiplierUp": "1.0200",
+            "ltMultiplierDown": "0.9800",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0200"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1752580954388,
+        "pair": "NVDAUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1752562800000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "NVDA",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 6,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "Semiconductor"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "NVIDIA",
+          "Stock",
+          "股票",
+          "英伟达",
+          "英伟",
+          "股票",
+          "輝達",
+          "輝"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0200",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.02"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972217+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING restored after PRE_SETTLE; remove obsolete phase prohibition but retain independent units and stock product. No automatic eligible comparison.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972229+00:00",
+      "key": [
+        "aster",
+        "NVDAUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING restored after PRE_SETTLE; remove obsolete phase prohibition but retain independent units and stock product. No automatic eligible comparison.",
+      "official": {
+        "symbol": "NVDAUSD1",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "3000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1791901711986,
+        "pair": "NVDAUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1791906900000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "NVDA",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972242+00:00",
+      "key": [
+        "arcus",
+        "INJ-USD",
+        "perpetual"
+      ],
+      "source": "https://api.arcus.xyz/v1/markets",
+      "note": "Native ONLINE replaces OFFLINE; explicit category/fullAssetName retained, independent venue unit review not cross-venue eligibility.",
+      "official": {
+        "marketDisplayName": "INJ-USD",
+        "fullAssetName": "Injective",
+        "marketId": 89,
+        "status": "ONLINE",
+        "baseAsset": "INJ",
+        "quoteAsset": "USD",
+        "tickSize": "0.001",
+        "stepSize": "0.000001",
+        "tickTiers": [
+          {
+            "tick": "0.001"
+          }
+        ],
+        "minOrderNotional": "5",
+        "minOrderSize": "0.000001",
+        "maxOrderSize": "1000000",
+        "oraclePrice": "6.112",
+        "markPrice": "6.104",
+        "pricingPhase": "ORACLE_ANCHORED",
+        "priceSource": "pyth",
+        "lastTradePrice": "6.009",
+        "fundingRate": "0.0000125",
+        "nextFundingRate": "0.0000125",
+        "nextFundingAt": 1796263200,
+        "priceChange24h": "0.0016",
+        "volume24h": "16.63",
+        "volume24hNotional": "99.93",
+        "high24h": "6.026",
+        "low24h": "6.011",
+        "trades24h": 1,
+        "openInterest": "16.630633",
+        "openInterestCapNotional": null,
+        "liquidationFeePpm": 10000,
+        "initialMarginFraction": "0.2",
+        "maintenanceMarginFraction": "0.133334",
+        "offHoursInitialMarginFraction": "0.2",
+        "regularTradingHours": null,
+        "isOutsideRth": false,
+        "currentSettlementPrice": null,
+        "upperTradingBound": null,
+        "lowerTradingBound": null,
+        "nextUpperTradingBound": null,
+        "nextLowerTradingBound": null,
+        "isUpperInExpansionZone": null,
+        "isLowerInExpansionZone": null,
+        "upperZoneEnteredAt": null,
+        "upperExpectedExpansionAt": null,
+        "lowerZoneEnteredAt": null,
+        "lowerExpectedExpansionAt": null,
+        "markTier": "STANDARD",
+        "type": "PERPETUAL",
+        "category": "CRYPTO",
+        "addedTimestamp": 1796235457,
+        "assetResolution": "10000000000",
+        "pythId": "46",
+        "baseMakerFeePpm": 150,
+        "baseTakerFeePpm": 450,
+        "hasCustomFeeSchedule": false,
+        "effectiveMakerFeePpm": 150,
+        "effectiveTakerFeePpm": 450,
+        "feeTiers": [
+          {
+            "level": 0,
+            "makerFeePpm": 150,
+            "takerFeePpm": 450
+          },
+          {
+            "level": 1,
+            "makerFeePpm": 120,
+            "takerFeePpm": 380
+          },
+          {
+            "level": 2,
+            "makerFeePpm": 80,
+            "takerFeePpm": 320
+          },
+          {
+            "level": 3,
+            "makerFeePpm": 40,
+            "takerFeePpm": 270
+          },
+          {
+            "level": 4,
+            "makerFeePpm": 0,
+            "takerFeePpm": 230
+          },
+          {
+            "level": 5,
+            "makerFeePpm": -20,
+            "takerFeePpm": 200
+          },
+          {
+            "level": 6,
+            "makerFeePpm": -30,
+            "takerFeePpm": 190
+          }
+        ],
+        "upcomingCorporateActions": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972254+00:00",
+      "key": [
+        "arcus",
+        "VVV-USD",
+        "perpetual"
+      ],
+      "source": "https://api.arcus.xyz/v1/markets",
+      "note": "Native ONLINE replaces OFFLINE; explicit category/fullAssetName retained, independent venue unit review not cross-venue eligibility.",
+      "official": {
+        "marketDisplayName": "VVV-USD",
+        "fullAssetName": "Venice Token",
+        "marketId": 90,
+        "status": "ONLINE",
+        "baseAsset": "VVV",
+        "quoteAsset": "USD",
+        "tickSize": "0.001",
+        "stepSize": "0.000001",
+        "tickTiers": [
+          {
+            "tick": "0.001"
+          }
+        ],
+        "minOrderNotional": "5",
+        "minOrderSize": "0.000001",
+        "maxOrderSize": "100000",
+        "oraclePrice": "23.359",
+        "markPrice": "23.349",
+        "pricingPhase": "ORACLE_ANCHORED",
+        "priceSource": "pyth",
+        "lastTradePrice": "23.351",
+        "fundingRate": "0.0000125",
+        "nextFundingRate": "0.0000125",
+        "nextFundingAt": 1796263200,
+        "priceChange24h": "-0.0521",
+        "volume24h": "68.38",
+        "volume24hNotional": "1670.77",
+        "high24h": "24.455",
+        "low24h": "23.268",
+        "trades24h": 6,
+        "openInterest": "68.406113",
+        "openInterestCapNotional": null,
+        "liquidationFeePpm": 10000,
+        "initialMarginFraction": "0.2",
+        "maintenanceMarginFraction": "0.133334",
+        "offHoursInitialMarginFraction": "0.2",
+        "regularTradingHours": null,
+        "isOutsideRth": false,
+        "currentSettlementPrice": null,
+        "upperTradingBound": null,
+        "lowerTradingBound": null,
+        "nextUpperTradingBound": null,
+        "nextLowerTradingBound": null,
+        "isUpperInExpansionZone": null,
+        "isLowerInExpansionZone": null,
+        "upperZoneEnteredAt": null,
+        "upperExpectedExpansionAt": null,
+        "lowerZoneEnteredAt": null,
+        "lowerExpectedExpansionAt": null,
+        "markTier": "STANDARD",
+        "type": "PERPETUAL",
+        "category": "CRYPTO",
+        "addedTimestamp": 1796235459,
+        "assetResolution": "10000000000",
+        "pythId": "271",
+        "baseMakerFeePpm": 150,
+        "baseTakerFeePpm": 450,
+        "hasCustomFeeSchedule": false,
+        "effectiveMakerFeePpm": 150,
+        "effectiveTakerFeePpm": 450,
+        "feeTiers": [
+          {
+            "level": 0,
+            "makerFeePpm": 150,
+            "takerFeePpm": 450
+          },
+          {
+            "level": 1,
+            "makerFeePpm": 120,
+            "takerFeePpm": 380
+          },
+          {
+            "level": 2,
+            "makerFeePpm": 80,
+            "takerFeePpm": 320
+          },
+          {
+            "level": 3,
+            "makerFeePpm": 40,
+            "takerFeePpm": 270
+          },
+          {
+            "level": 4,
+            "makerFeePpm": 0,
+            "takerFeePpm": 230
+          },
+          {
+            "level": 5,
+            "makerFeePpm": -20,
+            "takerFeePpm": 200
+          },
+          {
+            "level": 6,
+            "makerFeePpm": -30,
+            "takerFeePpm": 190
+          }
+        ],
+        "upcomingCorporateActions": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972266+00:00",
+      "key": [
+        "arcus",
+        "RBLX-USD",
+        "perpetual"
+      ],
+      "source": "https://api.arcus.xyz/v1/markets",
+      "note": "Native ONLINE replaces OFFLINE; explicit category/fullAssetName retained, independent venue unit review not cross-venue eligibility.",
+      "official": {
+        "marketDisplayName": "RBLX-USD",
+        "fullAssetName": "Roblox",
+        "marketId": 91,
+        "status": "ONLINE",
+        "baseAsset": "RBLX",
+        "quoteAsset": "USD",
+        "tickSize": "0.01",
+        "stepSize": "0.0000001",
+        "tickTiers": [
+          {
+            "tick": "0.01"
+          }
+        ],
+        "minOrderNotional": "5",
+        "minOrderSize": "0.0000001",
+        "maxOrderSize": "10000",
+        "oraclePrice": "57.73",
+        "markPrice": "57.74",
+        "pricingPhase": "ORACLE_ANCHORED",
+        "priceSource": "pyth",
+        "lastTradePrice": "57.85",
+        "fundingRate": "0.000193544221930132",
+        "nextFundingRate": "0.00000474537037037",
+        "nextFundingAt": 1796263200,
+        "priceChange24h": "0.0059",
+        "volume24h": "3.51",
+        "volume24hNotional": "203.38",
+        "high24h": "57.93",
+        "low24h": "57.4",
+        "trades24h": 8,
+        "openInterest": "0.8829444",
+        "openInterestCapNotional": "1000000",
+        "liquidationFeePpm": 10000,
+        "initialMarginFraction": "0.25",
+        "maintenanceMarginFraction": "0.166667",
+        "offHoursInitialMarginFraction": "0.375",
+        "regularTradingHours": {
+          "startSecondsOfDay": 14400,
+          "endSecondsOfDay": 72000,
+          "timezone": "America/New_York",
+          "isOvernight": false
+        },
+        "isOutsideRth": true,
+        "currentSettlementPrice": "57.79",
+        "upperTradingBound": "65.01",
+        "lowerTradingBound": "50.57",
+        "nextUpperTradingBound": "72.23",
+        "nextLowerTradingBound": "43.35",
+        "isUpperInExpansionZone": false,
+        "isLowerInExpansionZone": false,
+        "upperZoneEnteredAt": null,
+        "upperExpectedExpansionAt": null,
+        "lowerZoneEnteredAt": null,
+        "lowerExpectedExpansionAt": null,
+        "markTier": "STANDARD",
+        "type": "PERPETUAL",
+        "category": "EQUITIES",
+        "addedTimestamp": 1796235461,
+        "assetResolution": "10000000000",
+        "pythId": "1364",
+        "baseMakerFeePpm": 150,
+        "baseTakerFeePpm": 450,
+        "hasCustomFeeSchedule": true,
+        "effectiveMakerFeePpm": 0,
+        "effectiveTakerFeePpm": 225,
+        "feeTiers": [
+          {
+            "level": 0,
+            "makerFeePpm": 0,
+            "takerFeePpm": 225
+          },
+          {
+            "level": 1,
+            "makerFeePpm": 0,
+            "takerFeePpm": 190
+          },
+          {
+            "level": 2,
+            "makerFeePpm": 0,
+            "takerFeePpm": 160
+          },
+          {
+            "level": 3,
+            "makerFeePpm": 0,
+            "takerFeePpm": 135
+          },
+          {
+            "level": 4,
+            "makerFeePpm": 0,
+            "takerFeePpm": 115
+          },
+          {
+            "level": 5,
+            "makerFeePpm": -20,
+            "takerFeePpm": 100
+          },
+          {
+            "level": 6,
+            "makerFeePpm": -30,
+            "takerFeePpm": 95
+          }
+        ],
+        "upcomingCorporateActions": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972278+00:00",
+      "key": [
+        "arcus",
+        "AVGO-USD",
+        "perpetual"
+      ],
+      "source": "https://api.arcus.xyz/v1/markets",
+      "note": "Native ONLINE replaces OFFLINE; explicit category/fullAssetName retained, independent venue unit review not cross-venue eligibility.",
+      "official": {
+        "marketDisplayName": "AVGO-USD",
+        "fullAssetName": "Broadcom",
+        "marketId": 92,
+        "status": "ONLINE",
+        "baseAsset": "AVGO",
+        "quoteAsset": "USD",
+        "tickSize": "0.01",
+        "stepSize": "0.0000001",
+        "tickTiers": [
+          {
+            "tick": "0.01"
+          }
+        ],
+        "minOrderNotional": "5",
+        "minOrderSize": "0.0000001",
+        "maxOrderSize": "10000",
+        "oraclePrice": "337.38",
+        "markPrice": "337.84",
+        "pricingPhase": "ORACLE_ANCHORED",
+        "priceSource": "pyth",
+        "lastTradePrice": "337.91",
+        "fundingRate": "0.000005231481481481",
+        "nextFundingRate": "0.00000474537037037",
+        "nextFundingAt": 1796263200,
+        "priceChange24h": "-0.0137",
+        "volume24h": "152.65",
+        "volume24hNotional": "52141.21",
+        "high24h": "343.92",
+        "low24h": "334.02",
+        "trades24h": 487,
+        "openInterest": "36.9557807",
+        "openInterestCapNotional": "1000000",
+        "liquidationFeePpm": 10000,
+        "initialMarginFraction": "0.1",
+        "maintenanceMarginFraction": "0.066667",
+        "offHoursInitialMarginFraction": "0.15",
+        "regularTradingHours": {
+          "startSecondsOfDay": 14400,
+          "endSecondsOfDay": 72000,
+          "timezone": "America/New_York",
+          "isOvernight": false
+        },
+        "isOutsideRth": true,
+        "currentSettlementPrice": "336.75",
+        "upperTradingBound": "353.58",
+        "lowerTradingBound": "319.92",
+        "nextUpperTradingBound": "370.42",
+        "nextLowerTradingBound": "303.08",
+        "isUpperInExpansionZone": false,
+        "isLowerInExpansionZone": false,
+        "upperZoneEnteredAt": null,
+        "upperExpectedExpansionAt": null,
+        "lowerZoneEnteredAt": null,
+        "lowerExpectedExpansionAt": null,
+        "markTier": "STANDARD",
+        "type": "PERPETUAL",
+        "category": "EQUITIES",
+        "addedTimestamp": 1796235464,
+        "assetResolution": "10000000000",
+        "pythId": "972",
+        "baseMakerFeePpm": 150,
+        "baseTakerFeePpm": 450,
+        "hasCustomFeeSchedule": true,
+        "effectiveMakerFeePpm": 0,
+        "effectiveTakerFeePpm": 225,
+        "feeTiers": [
+          {
+            "level": 0,
+            "makerFeePpm": 0,
+            "takerFeePpm": 225
+          },
+          {
+            "level": 1,
+            "makerFeePpm": 0,
+            "takerFeePpm": 190
+          },
+          {
+            "level": 2,
+            "makerFeePpm": 0,
+            "takerFeePpm": 160
+          },
+          {
+            "level": 3,
+            "makerFeePpm": 0,
+            "takerFeePpm": 135
+          },
+          {
+            "level": 4,
+            "makerFeePpm": 0,
+            "takerFeePpm": 115
+          },
+          {
+            "level": 5,
+            "makerFeePpm": -20,
+            "takerFeePpm": 100
+          },
+          {
+            "level": 6,
+            "makerFeePpm": -30,
+            "takerFeePpm": 95
+          }
+        ],
+        "upcomingCorporateActions": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972290+00:00",
+      "key": [
+        "arcus",
+        "ZM-USD",
+        "perpetual"
+      ],
+      "source": "https://api.arcus.xyz/v1/markets",
+      "note": "Native ONLINE replaces OFFLINE; explicit category/fullAssetName retained, independent venue unit review not cross-venue eligibility.",
+      "official": {
+        "marketDisplayName": "ZM-USD",
+        "fullAssetName": "Zoom Communications",
+        "marketId": 93,
+        "status": "ONLINE",
+        "baseAsset": "ZM",
+        "quoteAsset": "USD",
+        "tickSize": "0.01",
+        "stepSize": "0.0000001",
+        "tickTiers": [
+          {
+            "tick": "0.01"
+          }
+        ],
+        "minOrderNotional": "5",
+        "minOrderSize": "0.0000001",
+        "maxOrderSize": "10000",
+        "oraclePrice": "89.52",
+        "markPrice": "89.61",
+        "pricingPhase": "ORACLE_ANCHORED",
+        "priceSource": "pyth",
+        "lastTradePrice": "89.42",
+        "fundingRate": "0.000005231481481481",
+        "nextFundingRate": "0.00000474537037037",
+        "nextFundingAt": 1796263200,
+        "priceChange24h": "-0.0073",
+        "volume24h": "531.75",
+        "volume24hNotional": "47669.05",
+        "high24h": "90.27",
+        "low24h": "88.95",
+        "trades24h": 401,
+        "openInterest": "172.6638428",
+        "openInterestCapNotional": "1000000",
+        "liquidationFeePpm": 10000,
+        "initialMarginFraction": "0.1",
+        "maintenanceMarginFraction": "0.066667",
+        "offHoursInitialMarginFraction": "0.15",
+        "regularTradingHours": {
+          "startSecondsOfDay": 14400,
+          "endSecondsOfDay": 72000,
+          "timezone": "America/New_York",
+          "isOvernight": false
+        },
+        "isOutsideRth": true,
+        "currentSettlementPrice": "89.38",
+        "upperTradingBound": "93.84",
+        "lowerTradingBound": "84.92",
+        "nextUpperTradingBound": "98.31",
+        "nextLowerTradingBound": "80.45",
+        "isUpperInExpansionZone": false,
+        "isLowerInExpansionZone": false,
+        "upperZoneEnteredAt": null,
+        "upperExpectedExpansionAt": null,
+        "lowerZoneEnteredAt": null,
+        "lowerExpectedExpansionAt": null,
+        "markTier": "STANDARD",
+        "type": "PERPETUAL",
+        "category": "EQUITIES",
+        "addedTimestamp": 1796235465,
+        "assetResolution": "10000000000",
+        "pythId": "3230",
+        "baseMakerFeePpm": 150,
+        "baseTakerFeePpm": 450,
+        "hasCustomFeeSchedule": true,
+        "effectiveMakerFeePpm": 0,
+        "effectiveTakerFeePpm": 225,
+        "feeTiers": [
+          {
+            "level": 0,
+            "makerFeePpm": 0,
+            "takerFeePpm": 225
+          },
+          {
+            "level": 1,
+            "makerFeePpm": 0,
+            "takerFeePpm": 190
+          },
+          {
+            "level": 2,
+            "makerFeePpm": 0,
+            "takerFeePpm": 160
+          },
+          {
+            "level": 3,
+            "makerFeePpm": 0,
+            "takerFeePpm": 135
+          },
+          {
+            "level": 4,
+            "makerFeePpm": 0,
+            "takerFeePpm": 115
+          },
+          {
+            "level": 5,
+            "makerFeePpm": -20,
+            "takerFeePpm": 100
+          },
+          {
+            "level": 6,
+            "makerFeePpm": -30,
+            "takerFeePpm": 95
+          }
+        ],
+        "upcomingCorporateActions": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972301+00:00",
+      "key": [
+        "variational",
+        "OKLO",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "note": "Native company full name Oklo Inc. establishes stock class only, independent units remain ambiguous.",
+      "official": {
+        "ticker": "OKLO",
+        "name": "Oklo Inc.",
+        "mark_price": "22.611596997108",
+        "volume_24h": "132243.166942",
+        "open_interest": {
+          "long_open_interest": "2943.5238630105340665000000000",
+          "short_open_interest": "220.06748083738330598000000000"
+        },
+        "funding_rate": "0",
+        "funding_interval_s": 28800,
+        "base_spread_bps": "36.485702451954926115614640000",
+        "quotes": {
+          "updated_at": "2026-12-03T01:04:44.059629580Z",
+          "base": {
+            "bid": "22.5701",
+            "ask": "22.6526"
+          },
+          "size_1k": {
+            "bid": "22.5335",
+            "ask": "22.6526"
+          },
+          "size_100k": {
+            "bid": "19.1474",
+            "ask": "23.825"
+          }
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972317+00:00",
+      "key": [
+        "bitget",
+        "RAUREUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Aurelion stock with ISIN KYG7244A1278; Reality wrapper remains independent from cash shares and similarly named crypto. Raw R prefix retained.",
+      "official": {
+        "symbol": "RAUREUSDT",
+        "category": "SPOT",
+        "baseCoin": "rAURE",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Aurelion",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": "KYG7244A1278",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "20",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1791179257685"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972333+00:00",
+      "key": [
+        "qfex",
+        "PSNL-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Native ref INACTIVE plus absent nativePerpetual; preserve USD quote vs USDC margin. Not delisted solely from absence.",
+      "official": {
+        "clobPairId": "306",
+        "symbol": "PSNL-USD",
+        "underlier_price": "14.81922711",
+        "price_change_24h": "0",
+        "default_max_leverage": 10,
+        "isolated_only": true,
+        "tick_size": "0.01",
+        "lot_size": "0.01",
+        "min_price": "14.07826576",
+        "max_price": "15.56018846",
+        "min_quantity": "0.1",
+        "max_quantity": "10000000",
+        "base_asset": "PSNL",
+        "quote_asset": "USD",
+        "margin_asset": "USDC",
+        "order_time_in_force": [
+          "GTC",
+          "IOC",
+          "FOK"
+        ],
+        "order_types": [
+          "LIMIT",
+          "MARKET",
+          "ALO"
+        ],
+        "market_hours": {
+          "friday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            },
+            {
+              "session": "weekend",
+              "open": "20:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "monday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "saturday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "sunday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "thursday": [
+            {
+              "session": "close",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "tuesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tz": "America/New_York",
+          "wednesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ]
+        },
+        "status": "INACTIVE",
+        "product_category": "EQUITY"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972345+00:00",
+      "key": [
+        "lighter",
+        "SOXS_DELISTED",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "Old market222 now explicitly renamed SOXS_DELISTED and inactive; not new14073. No issuer/unit assertion from renamed ticker.",
+      "official": {
+        "symbol": "SOXS_DELISTED",
+        "market_id": 222,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "inactive",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.100",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "50000000.000000",
+        "supported_size_decimals": 3,
+        "supported_price_decimals": 3,
+        "supported_quote_decimals": 6,
+        "created_at": "1786635163435",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "1845903.939",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972361+00:00",
+      "key": [
+        "lighter",
+        "SOXS",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "Old222 now renamed distinctly; current raw SOXS uniquely maps to14073. Issuer/ETF specification and rebase units remain unverified; do not promote class or shared units from ticker.",
+      "official": {
+        "symbol": "SOXS",
+        "market_id": 14073,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.100",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "50000000.000000",
+        "supported_size_decimals": 3,
+        "supported_price_decimals": 3,
+        "supported_quote_decimals": 6,
+        "created_at": "1796060392042",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "2.458866",
+        "open_interest_limit": "2226725.155",
+        "open_interest_usd": "110425.213194",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972373+00:00",
+      "key": [
+        "gate",
+        "BILI_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "12.037",
+        "order_price_round": "0.001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "BILI_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "11.939",
+        "mark_price": "12.037",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 1,
+        "config_change_time": 1796197021,
+        "create_time": 1796196963,
+        "trade_size": 912,
+        "position_size": 209,
+        "long_users": 3,
+        "quanto_multiplier": "0.1",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 78,
+        "orderbook_id": 318924,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972385+00:00",
+      "key": [
+        "gate",
+        "FXI_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.01",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "31.735",
+        "order_price_round": "0.01",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "FXI_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "32.05",
+        "mark_price": "31.73",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 3,
+        "config_change_time": 1796197080,
+        "create_time": 1796197026,
+        "trade_size": 443,
+        "position_size": 117,
+        "long_users": 2,
+        "quanto_multiplier": "0.1",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 56,
+        "orderbook_id": 22884,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972396+00:00",
+      "key": [
+        "gate",
+        "ILMN_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.01",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "215.447",
+        "order_price_round": "0.01",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "ILMN_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "213.8",
+        "mark_price": "215.44",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 8,
+        "config_change_time": 1796196961,
+        "create_time": 1796196907,
+        "trade_size": 1018,
+        "position_size": 272,
+        "long_users": 7,
+        "quanto_multiplier": "0.01",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 101,
+        "orderbook_id": 579933,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972407+00:00",
+      "key": [
+        "gate",
+        "NVD_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "4.5912",
+        "order_price_round": "0.001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "NVD_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "4.522",
+        "mark_price": "4.589",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 11,
+        "config_change_time": 1796197141,
+        "create_time": 1796197126,
+        "trade_size": 343,
+        "position_size": 127,
+        "long_users": 4,
+        "quanto_multiplier": "1",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 44,
+        "orderbook_id": 530277,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972418+00:00",
+      "key": [
+        "gate",
+        "RITUAL_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "New native direct market with empty contract_type; retain unknown independent product pending token identity proof. quanto_multiplier10 is native lot size, not canonical10-unit bundle.",
+      "official": {
+        "funding_rate_indicative": "-0.02",
+        "mark_price_round": "0.0001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0.0003",
+        "index_price": "0.27395",
+        "order_price_round": "0.0001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "RITUAL_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 3600,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "-0.02",
+        "last_price": "0.2162",
+        "mark_price": "0.2175",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796263200,
+        "short_users": 171,
+        "config_change_time": 1796212866,
+        "create_time": 1796202718,
+        "trade_size": 2746165,
+        "position_size": 97928,
+        "long_users": 355,
+        "quanto_multiplier": "10",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.0001",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 121545,
+        "orderbook_id": 13022815,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202718,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.02",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": ""
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972429+00:00",
+      "key": [
+        "gate",
+        "SNDQ_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.01",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "31.32",
+        "order_price_round": "0.01",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "SNDQ_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "31.73",
+        "mark_price": "31.32",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 3,
+        "config_change_time": 1796197502,
+        "create_time": 1796197491,
+        "trade_size": 296,
+        "position_size": 97,
+        "long_users": 3,
+        "quanto_multiplier": "0.1",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 39,
+        "orderbook_id": 1674228,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972441+00:00",
+      "key": [
+        "gate",
+        "YINN_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Native stocks direct contract; independent ETF/equity/ADR unit review. NVD/SNDQ inverse and YINN leveraged products are not underlying ordinary shares or fixed leverage conversions. quanto_multiplier is native lot size, not canonical cross-venue unit multiplier.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0",
+        "index_price": "19.433",
+        "order_price_round": "0.001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "YINN_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "19.4",
+        "mark_price": "19.4",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796284800,
+        "short_users": 6,
+        "config_change_time": 1796197080,
+        "create_time": 1796197076,
+        "trade_size": 4665,
+        "position_size": 1319,
+        "long_users": 9,
+        "quanto_multiplier": "0.1",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 134,
+        "orderbook_id": 372426,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796202000,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.0002",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972452+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:WULF",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native contract returns to current catalog; existing reviewed stock identity retained, old delisted phase replaced by independent ambiguous units. No automatic shared cash-share comparison.",
+      "official": {
+        "szDecimals": 1,
+        "name": "xyz:WULF",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "isDelisted": true,
+        "marginMode": "noCross",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972463+00:00",
+      "key": [
+        "hyperliquid",
+        "io:SOXL",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted removed, restore existing ETF product to independent unit review; SOXL leverage not same as semiconductor index/share units.",
+      "official": {
+        "szDecimals": 2,
+        "name": "io:SOXL",
+        "maxLeverage": 15,
+        "marginTableId": 15,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-02T15:26:53.628335542",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972478+00:00",
+      "key": [
+        "binance",
+        "MONTRY",
+        "spot"
+      ],
+      "source": "https://api.binance.com/api/v3/exchangeInfo?symbol=MONTRY",
+      "note": "Official MON/TRY spot base/quote resolves missing fiat parser support through exact reviewed metadata. TRY not USD; no cross-quote conversion or shared token assumption.",
+      "official": {
+        "symbol": "MONTRY",
+        "status": "TRADING",
+        "baseAsset": "MON",
+        "baseAssetPrecision": 2,
+        "quoteAsset": "TRY",
+        "quotePrecision": 8,
+        "quoteAssetPrecision": 8,
+        "baseCommissionPrecision": 2,
+        "quoteCommissionPrecision": 8,
+        "orderTypes": [
+          "LIMIT",
+          "LIMIT_MAKER",
+          "MARKET",
+          "STOP_LOSS",
+          "STOP_LOSS_LIMIT",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_LIMIT"
+        ],
+        "icebergAllowed": true,
+        "ocoAllowed": true,
+        "otoAllowed": true,
+        "opoAllowed": true,
+        "quoteOrderQtyMarketAllowed": true,
+        "allowTrailingStop": true,
+        "cancelReplaceAllowed": true,
+        "amendAllowed": true,
+        "pegInstructionsAllowed": true,
+        "marketQuoteNotionalLimitAllowed": true,
+        "limitQuoteNotionalLimitAllowed": true,
+        "isSpotTradingAllowed": true,
+        "isMarginTradingAllowed": false,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00010000",
+            "maxPrice": "100.00000000",
+            "tickSize": "0.00010000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "1.00",
+            "maxQty": "913205152.00",
+            "stepSize": "1.00"
+          },
+          {
+            "filterType": "ICEBERG_PARTS",
+            "limit": 100
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.00",
+            "maxQty": "913205152.00",
+            "stepSize": "0.00"
+          },
+          {
+            "filterType": "TRAILING_DELTA",
+            "minTrailingAboveDelta": 10,
+            "maxTrailingAboveDelta": 2000,
+            "minTrailingBelowDelta": 10,
+            "maxTrailingBelowDelta": 2000
+          },
+          {
+            "filterType": "PERCENT_PRICE_BY_SIDE",
+            "bidMultiplierUp": "1.3",
+            "bidMultiplierDown": "0.5",
+            "askMultiplierUp": "2",
+            "askMultiplierDown": "0.7",
+            "avgPriceMins": 5
+          },
+          {
+            "filterType": "NOTIONAL",
+            "minNotional": "10.00000000",
+            "applyMinToMarket": true,
+            "maxNotional": "90000000.00000000",
+            "applyMaxToMarket": false,
+            "avgPriceMins": 5
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "maxNumOrders": 200
+          },
+          {
+            "filterType": "MAX_NUM_ORDER_LISTS",
+            "maxNumOrderLists": 20
+          },
+          {
+            "filterType": "MAX_NUM_ALGO_ORDERS",
+            "maxNumAlgoOrders": 5
+          },
+          {
+            "filterType": "MAX_NUM_ORDER_AMENDS",
+            "maxNumOrderAmends": 10
+          }
+        ],
+        "permissions": [],
+        "permissionSets": [
+          [
+            "SPOT",
+            "TRD_GRP_232",
+            "TRD_GRP_233",
+            "TRD_GRP_234",
+            "TRD_GRP_235",
+            "TRD_GRP_239",
+            "TRD_GRP_240",
+            "TRD_GRP_245",
+            "TRD_GRP_256",
+            "MARGIN_001"
+          ]
+        ],
+        "defaultSelfTradePreventionMode": "EXPIRE_MAKER",
+        "allowedSelfTradePreventionModes": [
+          "EXPIRE_TAKER",
+          "EXPIRE_MAKER",
+          "EXPIRE_BOTH",
+          "DECREMENT",
+          "TRANSFER"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972491+00:00",
+      "key": [
+        "okx",
+        "XBRKB-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xbrkb-and-xmsft",
+      "note": "Official Dec2 USDC tokenized stock listing. Product has no direct shareholder rights; wrapper remains independent from cash shares, other tokens and X-Perps. Native full API still unavailable.",
+      "official": {
+        "rawSymbol": "XBRKB-USDC",
+        "announcementDate": "2026-12-02",
+        "quote": "USDC"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972504+00:00",
+      "key": [
+        "okx",
+        "XMSFT-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xbrkb-and-xmsft",
+      "note": "Official Dec2 USDC tokenized stock listing. Product has no direct shareholder rights; wrapper remains independent from cash shares, other tokens and X-Perps. Native full API still unavailable.",
+      "official": {
+        "rawSymbol": "XMSFT-USDC",
+        "announcementDate": "2026-12-02",
+        "quote": "USDC"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972515+00:00",
+      "key": [
+        "ondoperps",
+        "AAVE-USD.P",
+        "perpetual"
+      ],
+      "source": "https://market.mintoken.xyz/api/discovery/current?source=all",
+      "note": "New consumer-only market; native provider catalog unavailable. Consumer paused/pre-ipo/generic crypto tags do not establish official issuer, selected collateral or common units. Quarantine independent ambiguous product; FIGUREAI unknown instead of global crypto identity. Preserve observed settlement field without claiming native proof.",
+      "official": {
+        "inventory": [
+          {
+            "sourceId": "slipstream",
+            "platformId": "ondoperps",
+            "platform": "Ondo Perps",
+            "venueType": "dex",
+            "marketType": "perp",
+            "symbol": "AAVE-USD.P",
+            "baseAsset": "AAVE",
+            "quoteAsset": "USD",
+            "assetClass": "crypto",
+            "assetClassHint": "crypto",
+            "category": "crypto",
+            "underlyingCategory": "crypto",
+            "tags": [
+              "crypto"
+            ],
+            "chain": "Ondo Perps",
+            "status": "paused",
+            "externalUrl": "https://app.ondoperps.xyz/trade/perps/AAVE-USD.P",
+            "firstSeenAt": "2026-12-02T02:57:46Z",
+            "lastSeenAt": "2026-12-03T01:04:15Z"
+          }
+        ],
+        "coverage": "native_provider_unverified"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972526+00:00",
+      "key": [
+        "ondoperps",
+        "CRWD-USD.P",
+        "perpetual"
+      ],
+      "source": "https://market.mintoken.xyz/api/discovery/current?source=all",
+      "note": "New consumer-only market; native provider catalog unavailable. Consumer paused/pre-ipo/generic crypto tags do not establish official issuer, selected collateral or common units. Quarantine independent ambiguous product; FIGUREAI unknown instead of global crypto identity. Preserve observed settlement field without claiming native proof.",
+      "official": {
+        "inventory": [
+          {
+            "sourceId": "slipstream",
+            "platformId": "ondoperps",
+            "platform": "Ondo Perps",
+            "venueType": "dex",
+            "marketType": "perp",
+            "symbol": "CRWD-USD.P",
+            "baseAsset": "CRWD",
+            "quoteAsset": "USD",
+            "assetClass": "crypto",
+            "assetClassHint": "crypto",
+            "category": "crypto",
+            "underlyingCategory": "crypto",
+            "tags": [
+              "crypto",
+              "stock"
+            ],
+            "chain": "Ondo Perps",
+            "status": "paused",
+            "externalUrl": "https://app.ondoperps.xyz/trade/perps/CRWD-USD.P",
+            "firstSeenAt": "2026-12-02T02:57:46Z",
+            "lastSeenAt": "2026-12-03T01:04:15Z"
+          }
+        ],
+        "coverage": "native_provider_unverified"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972537+00:00",
+      "key": [
+        "ondoperps",
+        "FIGUREAI-USD.P",
+        "perpetual"
+      ],
+      "source": "https://market.mintoken.xyz/api/discovery/current?source=all",
+      "note": "New consumer-only market; native provider catalog unavailable. Consumer paused/pre-ipo/generic crypto tags do not establish official issuer, selected collateral or common units. Quarantine independent ambiguous product; FIGUREAI unknown instead of global crypto identity. Preserve observed settlement field without claiming native proof.",
+      "official": {
+        "inventory": [
+          {
+            "sourceId": "slipstream",
+            "platformId": "ondoperps",
+            "platform": "Ondo Perps",
+            "venueType": "dex",
+            "marketType": "perp",
+            "symbol": "FIGUREAI-USD.P",
+            "baseAsset": "FIGUREAI",
+            "quoteAsset": "USD",
+            "assetClass": "crypto",
+            "assetClassHint": "crypto",
+            "category": "crypto",
+            "underlyingCategory": "crypto",
+            "tags": [
+              "crypto",
+              "pre-ipo"
+            ],
+            "chain": "Ondo Perps",
+            "status": "paused",
+            "externalUrl": "https://app.ondoperps.xyz/trade/perps/FIGUREAI-USD.P",
+            "firstSeenAt": "2026-12-02T02:57:46Z",
+            "lastSeenAt": "2026-12-03T01:04:15Z"
+          }
+        ],
+        "coverage": "native_provider_unverified"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972548+00:00",
+      "key": [
+        "ondoperps",
+        "LINK-USD.P",
+        "perpetual"
+      ],
+      "source": "https://market.mintoken.xyz/api/discovery/current?source=all",
+      "note": "New consumer-only market; native provider catalog unavailable. Consumer paused/pre-ipo/generic crypto tags do not establish official issuer, selected collateral or common units. Quarantine independent ambiguous product; FIGUREAI unknown instead of global crypto identity. Preserve observed settlement field without claiming native proof.",
+      "official": {
+        "inventory": [
+          {
+            "sourceId": "slipstream",
+            "platformId": "ondoperps",
+            "platform": "Ondo Perps",
+            "venueType": "dex",
+            "marketType": "perp",
+            "symbol": "LINK-USD.P",
+            "baseAsset": "LINK",
+            "quoteAsset": "USD",
+            "assetClass": "crypto",
+            "assetClassHint": "crypto",
+            "category": "crypto",
+            "underlyingCategory": "crypto",
+            "tags": [
+              "crypto"
+            ],
+            "chain": "Ondo Perps",
+            "status": "paused",
+            "externalUrl": "https://app.ondoperps.xyz/trade/perps/LINK-USD.P",
+            "firstSeenAt": "2026-12-02T02:57:46Z",
+            "lastSeenAt": "2026-12-03T01:04:15Z"
+          }
+        ],
+        "coverage": "native_provider_unverified"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-03T01:09:48.972560+00:00",
+      "key": [
+        "ondoperps",
+        "SUI-USD.P",
+        "perpetual"
+      ],
+      "source": "https://market.mintoken.xyz/api/discovery/current?source=all",
+      "note": "New consumer-only market; native provider catalog unavailable. Consumer paused/pre-ipo/generic crypto tags do not establish official issuer, selected collateral or common units. Quarantine independent ambiguous product; FIGUREAI unknown instead of global crypto identity. Preserve observed settlement field without claiming native proof.",
+      "official": {
+        "inventory": [
+          {
+            "sourceId": "slipstream",
+            "platformId": "ondoperps",
+            "platform": "Ondo Perps",
+            "venueType": "dex",
+            "marketType": "perp",
+            "symbol": "SUI-USD.P",
+            "baseAsset": "SUI",
+            "quoteAsset": "USD",
+            "assetClass": "crypto",
+            "assetClassHint": "crypto",
+            "category": "crypto",
+            "underlyingCategory": "crypto",
+            "tags": [
+              "crypto"
+            ],
+            "chain": "Ondo Perps",
+            "status": "paused",
+            "externalUrl": "https://app.ondoperps.xyz/trade/perps/SUI-USD.P",
+            "firstSeenAt": "2026-12-02T02:57:46Z",
+            "lastSeenAt": "2026-12-03T01:04:15Z"
+          }
+        ],
+        "coverage": "native_provider_unverified"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-02"
+  "lastUpdatedAt": "2026-12-03"
 }
