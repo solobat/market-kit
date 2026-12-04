@@ -124703,7 +124703,2356 @@
         ],
         "coverage": "native_provider_unverified"
       }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326322+00:00",
+      "key": [
+        "binance",
+        "MEDIATEKUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "TW_EQUITY native TRADING restored; separate venue product, USDT margin not TWD share currency conversion. Remove obsolete pending phase but do not certify share units.",
+      "official": {
+        "symbol": "MEDIATEKUSDT",
+        "pair": "MEDIATEKUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265300000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "MEDIATEK",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01",
+            "maxQty": "13000"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "maxQty": "4500",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326342+00:00",
+      "key": [
+        "binance",
+        "FOXCONNUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "TW_EQUITY native TRADING restored; separate venue product, USDT margin not TWD share currency conversion. Remove obsolete pending phase but do not certify share units.",
+      "official": {
+        "symbol": "FOXCONNUSDT",
+        "pair": "FOXCONNUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265600000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "FOXCONN",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "tickSize": "0.00100",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "230000",
+            "stepSize": "0.01"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "75000",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326353+00:00",
+      "key": [
+        "binance",
+        "ASEUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "TW_EQUITY native TRADING restored; separate venue product, USDT margin not TWD share currency conversion. Remove obsolete pending phase but do not certify share units.",
+      "official": {
+        "symbol": "ASEUSDT",
+        "pair": "ASEUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796265900000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "ASE",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.01000",
+            "tickSize": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "100000",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "maxQty": "33000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326364+00:00",
+      "key": [
+        "aster",
+        "SQQQUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New/current native perpetual; generic COIN does not certify crypto or issuer. CSOPSKHYNIX2L/MVLL/ZHONGJI retain unknown pending venue issuer spec. Existing stock SOXS/SQQQ units remain independent; daily leverage never a fixed canonical quantity ratio.",
+      "official": {
+        "symbol": "SQQQUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "10000000000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1000000000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1791804502510,
+        "pair": "SQQQUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796308200000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "SQQQ",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "SQQQ",
+          "ETF",
+          "股票",
+          "纳指三倍做空ETF",
+          "纳指",
+          "ETF",
+          "納指三倍做空ETF",
+          "納指"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326374+00:00",
+      "key": [
+        "aster",
+        "MVLLUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New/current native perpetual; generic COIN does not certify crypto or issuer. CSOPSKHYNIX2L/MVLL/ZHONGJI retain unknown pending venue issuer spec. Existing stock SOXS/SQQQ units remain independent; daily leverage never a fixed canonical quantity ratio.",
+      "official": {
+        "symbol": "MVLLUSDT",
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "150000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "14000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1796311056570,
+        "pair": "MVLLUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796315700000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "MVLL",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": null,
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326390+00:00",
+      "key": [
+        "aster",
+        "SOXSUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New/current native perpetual; generic COIN does not certify crypto or issuer. CSOPSKHYNIX2L/MVLL/ZHONGJI retain unknown pending venue issuer spec. Existing stock SOXS/SQQQ units remain independent; daily leverage never a fixed canonical quantity ratio.",
+      "official": {
+        "symbol": "SOXSUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "90000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "9300",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1796311453360,
+        "pair": "SOXSUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796315700000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "SOXS",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": null,
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326400+00:00",
+      "key": [
+        "aster",
+        "ZHONGJIUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New/current native perpetual; generic COIN does not certify crypto or issuer. CSOPSKHYNIX2L/MVLL/ZHONGJI retain unknown pending venue issuer spec. Existing stock SOXS/SQQQ units remain independent; daily leverage never a fixed canonical quantity ratio.",
+      "official": {
+        "symbol": "ZHONGJIUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1796312349449,
+        "pair": "ZHONGJIUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796315700000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "ZHONGJI",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "hkstock",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": null,
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326409+00:00",
+      "key": [
+        "aster",
+        "CSOPSKHYNIX2LUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New/current native perpetual; generic COIN does not certify crypto or issuer. CSOPSKHYNIX2L/MVLL/ZHONGJI retain unknown pending venue issuer spec. Existing stock SOXS/SQQQ units remain independent; daily leverage never a fixed canonical quantity ratio.",
+      "official": {
+        "symbol": "CSOPSKHYNIX2LUSDT",
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1000000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "80000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1796312646097,
+        "pair": "CSOPSKHYNIX2LUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796315700000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "CSOPSKHYNIX2L",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "hkstock",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": null,
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326419+00:00",
+      "key": [
+        "lighter",
+        "NIGHT",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID; ticker/deployer alone not issuer or shared unit proof. NET/PURRDAT unknown; retain prior class hints for NFLX/TQQQ/NIGHT but independent units. Leverage not canonical conversion.",
+      "official": {
+        "symbol": "NIGHT",
+        "market_id": 14796,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "250",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "5000000.000000",
+        "supported_size_decimals": 0,
+        "supported_price_decimals": 6,
+        "supported_quote_decimals": 6,
+        "created_at": "1796318235578",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "197937491",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326429+00:00",
+      "key": [
+        "lighter",
+        "NET",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID; ticker/deployer alone not issuer or shared unit proof. NET/PURRDAT unknown; retain prior class hints for NFLX/TQQQ/NIGHT but independent units. Leverage not canonical conversion.",
+      "official": {
+        "symbol": "NET",
+        "market_id": 14793,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.0300",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "50000000.000000",
+        "supported_size_decimals": 4,
+        "supported_price_decimals": 2,
+        "supported_quote_decimals": 6,
+        "created_at": "1796318235541",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "1.933088",
+        "open_interest_limit": "266183.9863",
+        "open_interest_usd": "72622.249984",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326439+00:00",
+      "key": [
+        "lighter",
+        "TQQQ",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID; ticker/deployer alone not issuer or shared unit proof. NET/PURRDAT unknown; retain prior class hints for NFLX/TQQQ/NIGHT but independent units. Leverage not canonical conversion.",
+      "official": {
+        "symbol": "TQQQ",
+        "market_id": 14795,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.200",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "50000000.000000",
+        "supported_size_decimals": 3,
+        "supported_price_decimals": 3,
+        "supported_quote_decimals": 6,
+        "created_at": "1796318235544",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "1856596.487",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326448+00:00",
+      "key": [
+        "lighter",
+        "NFLX",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID; ticker/deployer alone not issuer or shared unit proof. NET/PURRDAT unknown; retain prior class hints for NFLX/TQQQ/NIGHT but independent units. Leverage not canonical conversion.",
+      "official": {
+        "symbol": "NFLX",
+        "market_id": 14794,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.200",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "50000000.000000",
+        "supported_size_decimals": 3,
+        "supported_price_decimals": 3,
+        "supported_quote_decimals": 6,
+        "created_at": "1796318235543",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "1677205.105",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326458+00:00",
+      "key": [
+        "lighter",
+        "PURRDAT",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID; ticker/deployer alone not issuer or shared unit proof. NET/PURRDAT unknown; retain prior class hints for NFLX/TQQQ/NIGHT but independent units. Leverage not canonical conversion.",
+      "official": {
+        "symbol": "PURRDAT",
+        "market_id": 14792,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "1.50",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "10000000.000000",
+        "supported_size_decimals": 2,
+        "supported_price_decimals": 4,
+        "supported_quote_decimals": 6,
+        "created_at": "1796318235533",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "2576157.66",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326467+00:00",
+      "key": [
+        "variational",
+        "STM",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "note": "Native full name STMicroelectronics N.V. establishes company stock class; share class/ADR units independent pending proof.",
+      "official": {
+        "ticker": "STM",
+        "name": "STMicroelectronics N.V.",
+        "mark_price": "44.93512587925775",
+        "volume_24h": "28986.214542",
+        "open_interest": {
+          "long_open_interest": "2678.6227934316243743100000000",
+          "short_open_interest": "58.88663779213324490000000000"
+        },
+        "funding_rate": "-0.458951",
+        "funding_interval_s": 28800,
+        "base_spread_bps": "20.006620264415066859300007000",
+        "quotes": {
+          "updated_at": "2026-12-04T01:03:40.562397514Z",
+          "base": {
+            "bid": "45.0204",
+            "ask": "45.1103"
+          },
+          "size_1k": {
+            "bid": "44.9204",
+            "ask": "45.1689"
+          },
+          "size_100k": {
+            "bid": "39.3749",
+            "ask": "47.7426"
+          }
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326478+00:00",
+      "key": [
+        "bitget",
+        "YOFCHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "YOFCHKDUSDT",
+          "baseCoin": "YOFCHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279502162",
+          "maxMarketOrderQty": "10000",
+          "maxOrderQty": "40000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326488+00:00",
+      "key": [
+        "bitget",
+        "ZIJINHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "ZIJINHKDUSDT",
+          "baseCoin": "ZIJINHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "3",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279467835",
+          "maxMarketOrderQty": "4000",
+          "maxOrderQty": "10000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326497+00:00",
+      "key": [
+        "bitget",
+        "AKESOHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "AKESOHKDUSDT",
+          "baseCoin": "AKESOHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279465152",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "4000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326507+00:00",
+      "key": [
+        "bitget",
+        "BEONEHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "BEONEHKDUSDT",
+          "baseCoin": "BEONEHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279461389",
+          "maxMarketOrderQty": "500",
+          "maxOrderQty": "1000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326516+00:00",
+      "key": [
+        "bitget",
+        "CATLHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "CATLHKDUSDT",
+          "baseCoin": "CATLHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279471301",
+          "maxMarketOrderQty": "300",
+          "maxOrderQty": "1000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326525+00:00",
+      "key": [
+        "bitget",
+        "VGTHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "VGTHKDUSDT",
+          "baseCoin": "VGTHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279473632",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "3000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326535+00:00",
+      "key": [
+        "bitget",
+        "BIRENHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "BIRENHKDUSDT",
+          "baseCoin": "BIRENHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "3",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279456601",
+          "maxMarketOrderQty": "5000",
+          "maxOrderQty": "20000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326544+00:00",
+      "key": [
+        "bitget",
+        "ILUVATARHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "ILUVATARHKDUSDT",
+          "baseCoin": "ILUVATARHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279476572",
+          "maxMarketOrderQty": "2000",
+          "maxOrderQty": "5000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326554+00:00",
+      "key": [
+        "bitget",
+        "HUAHONGHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "HUAHONGHKDUSDT",
+          "baseCoin": "HUAHONGHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279480128",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "4000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326563+00:00",
+      "key": [
+        "bitget",
+        "UBTECHHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "UBTECHHKDUSDT",
+          "baseCoin": "UBTECHHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279482775",
+          "maxMarketOrderQty": "2000",
+          "maxOrderQty": "5000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326572+00:00",
+      "key": [
+        "bitget",
+        "BILIHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "BILIHKDUSDT",
+          "baseCoin": "BILIHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279485609",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "3000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326581+00:00",
+      "key": [
+        "bitget",
+        "WUXIBIOHKDUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native RWA perpetual and official Dec3 copy-trading announcement prove product existence, not exact issuer/share class/quanto FX conversion. Keep HKD embedded reference, actual quote/margin USDT; no stripping HKD or joining ADR/ordinary shares. RWA YES alone does not prove stock category.",
+      "official": {
+        "native": {
+          "symbol": "WUXIBIOHKDUSDT",
+          "baseCoin": "WUXIBIOHKD",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "3",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796279504972",
+          "maxMarketOrderQty": "2000",
+          "maxOrderQty": "6000",
+          "isRwa": "YES"
+        },
+        "announcement": "https://www.bitget.com/support/articles/12560603902242"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326593+00:00",
+      "key": [
+        "qfex",
+        "U-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Native EQUITY ACTIVE and native Perpetual. U crypto collisions isolated; USD quote/USDC margin not merged.",
+      "official": {
+        "clobPairId": "388",
+        "symbol": "U-USD",
+        "underlier_price": "50.66274892",
+        "price_change_24h": "",
+        "default_max_leverage": 10,
+        "isolated_only": false,
+        "tick_size": "0.01",
+        "lot_size": "0.001",
+        "min_price": "48.14109603",
+        "max_price": "53.20857981",
+        "min_quantity": "0.01",
+        "max_quantity": "10000000",
+        "base_asset": "U",
+        "quote_asset": "USD",
+        "margin_asset": "USDC",
+        "order_time_in_force": [
+          "GTC",
+          "IOC",
+          "FOK"
+        ],
+        "order_types": [
+          "LIMIT",
+          "MARKET",
+          "ALO"
+        ],
+        "market_hours": {
+          "friday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            },
+            {
+              "session": "weekend",
+              "open": "20:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "monday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "saturday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "sunday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "thursday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tuesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tz": "America/New_York",
+          "wednesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ]
+        },
+        "status": "ACTIVE",
+        "product_category": "EQUITY",
+        "open_interest_limits": {
+          "concentration_threshold": "10000000",
+          "max_participant_pct": 10
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326602+00:00",
+      "key": [
+        "extended",
+        "PEP-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI excludes active comparison, preserve product aliases; not proof of permanent delisting.",
+      "official": {
+        "name": "PEP-USD",
+        "type": "PERPETUAL",
+        "uiName": "PEP-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "PEP",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "PepsiCo Inc",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": true,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "NO_OVERNIGHT",
+        "marketStats": {
+          "dailyVolume": "373180.957200",
+          "dailyVolumeBase": "2681.52",
+          "dailyPriceChange": "-3.65",
+          "dailyPriceChangePercentage": "-0.0254",
+          "dailyLow": "138.87",
+          "dailyHigh": "143.63",
+          "lastPrice": "139.98",
+          "askPrice": "143.98",
+          "bidPrice": "135.18",
+          "markPrice": "139.576999999999",
+          "indexPrice": "139.576999999999",
+          "fundingRate": "-0.000030",
+          "nextFundingRate": 1796349600000,
+          "openInterest": "496424.360200",
+          "openInterestBase": "3552.74",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.0375"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0025"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0029"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0043"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2801"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1750000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2250000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x5045502d3300000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1789121423460
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326611+00:00",
+      "key": [
+        "extended",
+        "PEP/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI excludes active comparison, preserve product aliases; not proof of permanent delisting.",
+      "official": {
+        "name": "PEP-USD",
+        "type": "PERPETUAL",
+        "uiName": "PEP-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "PEP",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "PepsiCo Inc",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": true,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "NO_OVERNIGHT",
+        "marketStats": {
+          "dailyVolume": "373180.957200",
+          "dailyVolumeBase": "2681.52",
+          "dailyPriceChange": "-3.65",
+          "dailyPriceChangePercentage": "-0.0254",
+          "dailyLow": "138.87",
+          "dailyHigh": "143.63",
+          "lastPrice": "139.98",
+          "askPrice": "143.98",
+          "bidPrice": "135.18",
+          "markPrice": "139.576999999999",
+          "indexPrice": "139.576999999999",
+          "fundingRate": "-0.000030",
+          "nextFundingRate": 1796349600000,
+          "openInterest": "496424.360200",
+          "openInterestBase": "3552.74",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.0375"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0025"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0029"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0043"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2801"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1750000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2250000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x5045502d3300000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1789121423460
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326621+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:SNOW",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted is authoritative: COHR still true despite directory addition, keep prohibited; others removed marker and remain independent ambiguous stock units, not shared shares.",
+      "official": {
+        "szDecimals": 2,
+        "name": "xyz:SNOW",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-02T16:02:56.628092974",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326632+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:SMCI",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted is authoritative: COHR still true despite directory addition, keep prohibited; others removed marker and remain independent ambiguous stock units, not shared shares.",
+      "official": {
+        "szDecimals": 1,
+        "name": "xyz:SMCI",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-02T16:02:56.628092974",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326642+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:RBLX",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted is authoritative: COHR still true despite directory addition, keep prohibited; others removed marker and remain independent ambiguous stock units, not shared shares.",
+      "official": {
+        "szDecimals": 1,
+        "name": "xyz:RBLX",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-02T16:02:56.628092974",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326652+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:COHR",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted is authoritative: COHR still true despite directory addition, keep prohibited; others removed marker and remain independent ambiguous stock units, not shared shares.",
+      "official": {
+        "szDecimals": 2,
+        "name": "xyz:COHR",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "isDelisted": true,
+        "marginMode": "noCross",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326662+00:00",
+      "key": [
+        "hyperliquid",
+        "@1196",
+        "spot"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native DIAM/DIAMANTE spot token identity by tokenId and EVM contract, independent from same tickers. evm_extra_wei_decimals is representation precision, not canonical quantity conversion.",
+      "official": {
+        "universe": {
+          "tokens": [
+            1341,
+            0
+          ],
+          "name": "@1196",
+          "index": 1196,
+          "isCanonical": false
+        },
+        "token": {
+          "name": "DIAM",
+          "szDecimals": 2,
+          "weiDecimals": 8,
+          "index": 1341,
+          "tokenId": "0xfceb959c37154cc4ddd404de41da9467",
+          "isCanonical": false,
+          "evmContract": {
+            "address": "0x5bbf7f38d743def47ce113b82103c5783c4a6141",
+            "evm_extra_wei_decimals": 10
+          },
+          "fullName": "DIAMANTE",
+          "deployerTradingFeeShare": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326673+00:00",
+      "key": [
+        "gmx",
+        "COPPER/USD",
+        "perpetual"
+      ],
+      "source": "https://t.me/s/GMX_Announcements",
+      "note": "Official GMX identifies copper/platinum metals and DRAM Roundhill Memory ETF; native synthetic index token and ETH/USDC pool independent. Mixed pool does not identify selected collateral, legacy API observed USD retained only; local desired blank. No global symbol join or denomination assumption.",
+      "official": {
+        "name": "COPPER/USD [ETH-USDC]",
+        "marketToken": "0xAE75DCecd9b17c5cB5Fb4198487bc3469D8eDa64",
+        "indexToken": "0xdC7331555ec6d5c8Bc1513B8A0127b9e9a44924D",
+        "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "isListed": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326682+00:00",
+      "key": [
+        "gmx",
+        "PLATINUM/USD",
+        "perpetual"
+      ],
+      "source": "https://t.me/s/GMX_Announcements",
+      "note": "Official GMX identifies copper/platinum metals and DRAM Roundhill Memory ETF; native synthetic index token and ETH/USDC pool independent. Mixed pool does not identify selected collateral, legacy API observed USD retained only; local desired blank. No global symbol join or denomination assumption.",
+      "official": {
+        "name": "PLATINUM/USD [ETH-USDC]",
+        "marketToken": "0xFd4a6992662E7D2c2920F2eE89dccd3672FB07B5",
+        "indexToken": "0x928760f117B0b741568f4B59153561076374a35c",
+        "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "isListed": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326692+00:00",
+      "key": [
+        "gmx",
+        "DRAM/USD",
+        "perpetual"
+      ],
+      "source": "https://t.me/s/GMX_Announcements",
+      "note": "Official GMX identifies copper/platinum metals and DRAM Roundhill Memory ETF; native synthetic index token and ETH/USDC pool independent. Mixed pool does not identify selected collateral, legacy API observed USD retained only; local desired blank. No global symbol join or denomination assumption.",
+      "official": {
+        "name": "DRAM/USD [ETH-USDC]",
+        "marketToken": "0x058cCD6618211AA4AE566013c044beB8FfF446B6",
+        "indexToken": "0xde4A2957Bc56508B702685d41d98356235B62da6",
+        "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "isListed": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326701+00:00",
+      "key": [
+        "okx",
+        "XTSM-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xtsm-xlly-and-xjnj",
+      "note": "Official Dec3 USDC tokenized stock listing. Preserve wrapper identity, no direct shareholder rights or ordinary/ADR conversion inferred; native directory API unavailable.",
+      "official": {
+        "rawSymbol": "XTSM-USDC",
+        "announcementDate": "2026-12-03"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326713+00:00",
+      "key": [
+        "okx",
+        "XLLY-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xtsm-xlly-and-xjnj",
+      "note": "Official Dec3 USDC tokenized stock listing. Preserve wrapper identity, no direct shareholder rights or ordinary/ADR conversion inferred; native directory API unavailable.",
+      "official": {
+        "rawSymbol": "XLLY-USDC",
+        "announcementDate": "2026-12-03"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-04T01:15:01.326722+00:00",
+      "key": [
+        "okx",
+        "XJNJ-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xtsm-xlly-and-xjnj",
+      "note": "Official Dec3 USDC tokenized stock listing. Preserve wrapper identity, no direct shareholder rights or ordinary/ADR conversion inferred; native directory API unavailable.",
+      "official": {
+        "rawSymbol": "XJNJ-USDC",
+        "announcementDate": "2026-12-03"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-03"
+  "lastUpdatedAt": "2026-12-04"
 }
