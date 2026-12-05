@@ -127052,7 +127052,1863 @@
         "rawSymbol": "XJNJ-USDC",
         "announcementDate": "2026-12-03"
       }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.184986+00:00",
+      "key": [
+        "bybit",
+        "BTCUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "BTCUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "BTC",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "1",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.1",
+            "maxPrice": "1999999.8",
+            "tickSize": "0.1"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "10.000",
+            "minOrderQty": "0.001",
+            "qtyStep": "0.001",
+            "postOnlyMaxOrderQty": "10.000",
+            "maxMktOrderQty": "10.000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "BTCUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1555,
+          "fullName": "Bitcoin",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185010+00:00",
+      "key": [
+        "bybit",
+        "DOGEUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "DOGEUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "DOGE",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "5",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.00001",
+            "maxPrice": "199.99998",
+            "tickSize": "0.00001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "1000000",
+            "minOrderQty": "1",
+            "qtyStep": "1",
+            "postOnlyMaxOrderQty": "1000000",
+            "maxMktOrderQty": "200000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "DOGEUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1560,
+          "fullName": "Dogecoin",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185022+00:00",
+      "key": [
+        "bybit",
+        "ETHUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "ETHUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "ETH",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "150.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "150.00",
+            "maxMktOrderQty": "150.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "ETHUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1556,
+          "fullName": "Ethereum",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185033+00:00",
+      "key": [
+        "bybit",
+        "HYPEUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "HYPEUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "HYPE",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "712.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "712.00",
+            "maxMktOrderQty": "356.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.1",
+            "priceLimitRatioY": "0.2"
+          },
+          "displayName": "HYPEUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1562,
+          "fullName": "Hyperliquid",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185043+00:00",
+      "key": [
+        "bybit",
+        "MNTUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "MNTUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "MNT",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "25.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "156000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "156000.0",
+            "maxMktOrderQty": "31200.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "MNTUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1559,
+          "fullName": "Mantle",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185053+00:00",
+      "key": [
+        "bybit",
+        "SOLUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "SOLUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "SOL",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "1000.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "1000.00",
+            "maxMktOrderQty": "200.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "SOLUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1557,
+          "fullName": "Solana",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185065+00:00",
+      "key": [
+        "bybit",
+        "XAUTUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "XAUTUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "XAUT",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "1",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.1",
+            "maxPrice": "1999999.8",
+            "tickSize": "0.1"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "25.000",
+            "minOrderQty": "0.001",
+            "qtyStep": "0.001",
+            "postOnlyMaxOrderQty": "25.000",
+            "maxMktOrderQty": "5.000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "XAUTUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1561,
+          "fullName": "Tether Gold",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185076+00:00",
+      "key": [
+        "bybit",
+        "XRPUSDT-04DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Explicit prior official LinearFutures deliveryTime has passed; current absence corroborates, not parsed date suffix. Preserve actual expiry and future kind.",
+      "official": {
+        "previousOfficial": {
+          "symbol": "XRPUSDT-04DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "XRP",
+          "quoteCoin": "USDT",
+          "launchTime": "1794556800000",
+          "deliveryTime": "1796371200000",
+          "deliveryFeeRate": "0",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "83000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "83000.0",
+            "maxMktOrderQty": "16600.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "XRPUSDT-04DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1558,
+          "fullName": "XRP",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "observedAt": "2026-12-04T01:05:07.391105+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185086+00:00",
+      "key": [
+        "bybit",
+        "BTCUSDT-26FEB27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "BTCUSDT-26FEB27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "BTC",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1803628800000",
+        "deliveryFeeRate": "0",
+        "priceScale": "1",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.1",
+          "maxPrice": "1999999.8",
+          "tickSize": "0.1"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "10.000",
+          "minOrderQty": "0.001",
+          "qtyStep": "0.001",
+          "postOnlyMaxOrderQty": "10.000",
+          "maxMktOrderQty": "10.000",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "BTCUSDT-26FEB27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1579,
+        "fullName": "Bitcoin",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185096+00:00",
+      "key": [
+        "bybit",
+        "DOGEUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "DOGEUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "DOGE",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "5",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.00001",
+          "maxPrice": "199.99998",
+          "tickSize": "0.00001"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "1000000",
+          "minOrderQty": "1",
+          "qtyStep": "1",
+          "postOnlyMaxOrderQty": "1000000",
+          "maxMktOrderQty": "200000",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "DOGEUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1584,
+        "fullName": "Dogecoin",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185106+00:00",
+      "key": [
+        "bybit",
+        "ETHUSDT-26FEB27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "ETHUSDT-26FEB27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "ETH",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1803628800000",
+        "deliveryFeeRate": "0",
+        "priceScale": "2",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.01",
+          "maxPrice": "199999.98",
+          "tickSize": "0.01"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "150.00",
+          "minOrderQty": "0.01",
+          "qtyStep": "0.01",
+          "postOnlyMaxOrderQty": "150.00",
+          "maxMktOrderQty": "150.00",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "ETHUSDT-26FEB27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1580,
+        "fullName": "Ethereum",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185116+00:00",
+      "key": [
+        "bybit",
+        "FETUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "FETUSDT",
+        "contractType": "LinearPerpetual",
+        "status": "Trading",
+        "baseCoin": "FET",
+        "quoteCoin": "USDT",
+        "launchTime": "1796378835000",
+        "deliveryTime": "0",
+        "deliveryFeeRate": "",
+        "priceScale": "4",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "75.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.0001",
+          "maxPrice": "1999.9998",
+          "tickSize": "0.0001"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "857600",
+          "minOrderQty": "1",
+          "qtyStep": "1",
+          "postOnlyMaxOrderQty": "857600",
+          "maxMktOrderQty": "214400",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 240,
+        "settleCoin": "USDT",
+        "copyTrading": "both",
+        "upperFundingRate": "0.00323",
+        "lowerFundingRate": "-0.00323",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.1",
+          "priceLimitRatioY": "0.2"
+        },
+        "displayName": "FETUSDT",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 267,
+        "fullName": "Artificial Superintelligence Alliance",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185126+00:00",
+      "key": [
+        "bybit",
+        "HYPEUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "HYPEUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "HYPE",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "2",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.01",
+          "maxPrice": "199999.98",
+          "tickSize": "0.01"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "712.00",
+          "minOrderQty": "0.01",
+          "qtyStep": "0.01",
+          "postOnlyMaxOrderQty": "712.00",
+          "maxMktOrderQty": "356.00",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.1",
+          "priceLimitRatioY": "0.2"
+        },
+        "displayName": "HYPEUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1586,
+        "fullName": "Hyperliquid",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185136+00:00",
+      "key": [
+        "bybit",
+        "MNTUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "MNTUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "MNT",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "4",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "25.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.0001",
+          "maxPrice": "1999.9998",
+          "tickSize": "0.0001"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "156000.0",
+          "minOrderQty": "0.1",
+          "qtyStep": "0.1",
+          "postOnlyMaxOrderQty": "156000.0",
+          "maxMktOrderQty": "31200.0",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "MNTUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1583,
+        "fullName": "Mantle",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185146+00:00",
+      "key": [
+        "bybit",
+        "SOLUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "SOLUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "SOL",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "2",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.01",
+          "maxPrice": "199999.98",
+          "tickSize": "0.01"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "1000.00",
+          "minOrderQty": "0.01",
+          "qtyStep": "0.01",
+          "postOnlyMaxOrderQty": "1000.00",
+          "maxMktOrderQty": "200.00",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "SOLUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1581,
+        "fullName": "Solana",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185156+00:00",
+      "key": [
+        "bybit",
+        "XAUTUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "XAUTUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "XAUT",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "1",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.1",
+          "maxPrice": "1999999.8",
+          "tickSize": "0.1"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "25.000",
+          "minOrderQty": "0.001",
+          "qtyStep": "0.001",
+          "postOnlyMaxOrderQty": "25.000",
+          "maxMktOrderQty": "5.000",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "XAUTUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1585,
+        "fullName": "Tether Gold",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185167+00:00",
+      "key": [
+        "bybit",
+        "XRPUSDT-29JAN27",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "New official instrument; exact expiry/settle/contractType retained. Future distinct from perpetual and other expiry; tokenized gold not physical commodity conversion.",
+      "official": {
+        "symbol": "XRPUSDT-29JAN27",
+        "contractType": "LinearFutures",
+        "status": "Trading",
+        "baseCoin": "XRP",
+        "quoteCoin": "USDT",
+        "launchTime": "1796371200000",
+        "deliveryTime": "1801209600000",
+        "deliveryFeeRate": "0",
+        "priceScale": "4",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "50.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.0001",
+          "maxPrice": "1999.9998",
+          "tickSize": "0.0001"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "83000.0",
+          "minOrderQty": "0.1",
+          "qtyStep": "0.1",
+          "postOnlyMaxOrderQty": "83000.0",
+          "maxMktOrderQty": "16600.0",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 0,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0",
+        "lowerFundingRate": "0",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.05",
+          "priceLimitRatioY": "0.1"
+        },
+        "displayName": "XRPUSDT-29JAN27",
+        "symbolType": "",
+        "forbidUplWithdrawal": false,
+        "symbolId": 1582,
+        "fullName": "XRP",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185177+00:00",
+      "key": [
+        "variational",
+        "LRCX",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "note": "Native full company name Lam Research Corporation establishes stock class; independent share units not inferred.",
+      "official": {
+        "ticker": "LRCX",
+        "name": "Lam Research Corporation",
+        "mark_price": "193.2343028336038",
+        "volume_24h": "76989.204771",
+        "open_interest": {
+          "long_open_interest": "1967.7814504256633857000000000",
+          "short_open_interest": "19.0608549216799012800000000"
+        },
+        "funding_rate": "0",
+        "funding_interval_s": 28800,
+        "base_spread_bps": "13.455167958656330386029702000",
+        "quotes": {
+          "updated_at": "2026-12-05T00:56:49.679478310Z",
+          "base": {
+            "bid": "193.203",
+            "ask": "193.463"
+          },
+          "size_1k": {
+            "bid": "193.102",
+            "ask": "193.526"
+          },
+          "size_100k": {
+            "bid": "191.231",
+            "ask": "195.023"
+          }
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185187+00:00",
+      "key": [
+        "lighter",
+        "EVAA",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "New exact native market ID15059; independent token unit review, not automatic ticker-only joins.",
+      "official": {
+        "symbol": "EVAA",
+        "market_id": 15059,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "active",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "6.0",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "500000.000000",
+        "supported_size_decimals": 1,
+        "supported_price_decimals": 5,
+        "supported_quote_decimals": 6,
+        "created_at": "1796412670132",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.031636",
+        "open_interest_limit": "1595838.0",
+        "open_interest_usd": "1982.406668",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185197+00:00",
+      "key": [
+        "extended",
+        "PEP-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native ACTIVE restored after REDUCE_ONLY_OI; same independent product aliases but no shared-unit certification.",
+      "official": {
+        "name": "PEP-USD",
+        "type": "PERPETUAL",
+        "uiName": "PEP-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "PEP",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "PepsiCo Inc",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "NO_OVERNIGHT",
+        "marketStats": {
+          "dailyVolume": "497784.052600",
+          "dailyVolumeBase": "3552.74",
+          "dailyPriceChange": "-0.62",
+          "dailyPriceChangePercentage": "-0.0044",
+          "dailyLow": "139.50",
+          "dailyHigh": "140.58",
+          "lastPrice": "139.84",
+          "askPrice": "138.43",
+          "bidPrice": "138.33",
+          "markPrice": "138.2432",
+          "indexPrice": "138.2432",
+          "fundingRate": "0.000005",
+          "nextFundingRate": 1796432400000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2247"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2558"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1750000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2250000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x5045502d3300000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1789121423460
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185207+00:00",
+      "key": [
+        "extended",
+        "PEP/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native ACTIVE restored after REDUCE_ONLY_OI; same independent product aliases but no shared-unit certification.",
+      "official": {
+        "name": "PEP-USD",
+        "type": "PERPETUAL",
+        "uiName": "PEP-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "PEP",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "PepsiCo Inc",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "NO_OVERNIGHT",
+        "marketStats": {
+          "dailyVolume": "497784.052600",
+          "dailyVolumeBase": "3552.74",
+          "dailyPriceChange": "-0.62",
+          "dailyPriceChangePercentage": "-0.0044",
+          "dailyLow": "139.50",
+          "dailyHigh": "140.58",
+          "lastPrice": "139.84",
+          "askPrice": "138.43",
+          "bidPrice": "138.33",
+          "markPrice": "138.2432",
+          "indexPrice": "138.2432",
+          "fundingRate": "0.000005",
+          "nextFundingRate": 1796432400000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2247"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.2558"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1750000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2250000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x5045502d3300000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1789121423460
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185217+00:00",
+      "key": [
+        "hyperliquid",
+        "io:SOXS",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted removed; independent SOXS ETF units, not semiconductor index or SOXL ordinary conversion.",
+      "official": {
+        "szDecimals": 2,
+        "name": "io:SOXS",
+        "maxLeverage": 15,
+        "marginTableId": 15,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-04T15:29:49.319543818",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185226+00:00",
+      "key": [
+        "hyperliquid",
+        "@1199",
+        "spot"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native BACKKK tokenId independent spot identity; no same ticker token or decimal conversion assumptions.",
+      "official": {
+        "universe": {
+          "tokens": [
+            1344,
+            0
+          ],
+          "name": "@1199",
+          "index": 1199,
+          "isCanonical": false
+        },
+        "token": {
+          "name": "BACKKK",
+          "szDecimals": 2,
+          "weiDecimals": 8,
+          "index": 1344,
+          "tokenId": "0x1ed0d4f4d3ddde3c8da891478c6cb11b",
+          "isCanonical": false,
+          "evmContract": null,
+          "fullName": null,
+          "deployerTradingFeeShare": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185236+00:00",
+      "key": [
+        "gmx",
+        "UNI/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "UNI/USD [UNI-USDC]",
+            "marketToken": "0xc7Abb2C5f3BF3CEB389dF0Eecd6120D451170B50",
+            "indexToken": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+            "longToken": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "UNI/USD [ETH-USDC]",
+            "marketToken": "0xD8471b9Ea126272E6d32B5e4782Ed76DB7E554a4",
+            "indexToken": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+            "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "UNI/USD [USDG-USDG]",
+            "marketToken": "0xfd950d54eE93365A9D2135D0EE15C6DA96df3763",
+            "indexToken": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185245+00:00",
+      "key": [
+        "gmx",
+        "ENA/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "ENA/USD [ETH-USDC]",
+            "marketToken": "0x9F159014CC218e942E9E9481742fE5BFa9ac5A2C",
+            "indexToken": "0xfe1Aac2CD9C5cC77b58EeCfE75981866ed0c8b7a",
+            "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "ENA/USD [USDG-USDG]",
+            "marketToken": "0x97A44C5E42B3F1BE02fA2599307E6E0Bf7F1e53f",
+            "indexToken": "0xfe1Aac2CD9C5cC77b58EeCfE75981866ed0c8b7a",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185254+00:00",
+      "key": [
+        "gmx",
+        "ADA/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "ADA/USD [WBTC.b-USDC]",
+            "marketToken": "0xcaCb964144f9056A8f99447a303E60b4873Ca9B4",
+            "indexToken": "0x53186c8419BEB83fE4Da74F7875041a1287337ED",
+            "longToken": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "ADA/USD [USDG-USDG]",
+            "marketToken": "0x3Cb978ed69Cdefe7725aaE139821c66E666fD46f",
+            "indexToken": "0x53186c8419BEB83fE4Da74F7875041a1287337ED",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185263+00:00",
+      "key": [
+        "gmx",
+        "PUMP/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "PUMP/USD [WBTC.b-USDC]",
+            "marketToken": "0x4C0Bb704529Fa49A26bD854802d70206982c6f1B",
+            "indexToken": "0x9c060B2fA953b5f69879a8B7B81f62BFfEF360be",
+            "longToken": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "PUMP/USD [USDG-USDG]",
+            "marketToken": "0xdeD69a489C4DBc31552a1f8A4139F811E50B651C",
+            "indexToken": "0x9c060B2fA953b5f69879a8B7B81f62BFfEF360be",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185272+00:00",
+      "key": [
+        "gmx",
+        "AVAX/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "AVAX/USD [AVAX-USDC]",
+            "marketToken": "0x7BbBf946883a5701350007320F525c5379B8178A",
+            "indexToken": "0x565609fAF65B92F7be02468acF86f8979423e514",
+            "longToken": "0x565609fAF65B92F7be02468acF86f8979423e514",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "AVAX/USD [USDG-USDG]",
+            "marketToken": "0x7CCdb2Bc172f3634960a4c40f00c0b3eD3C59833",
+            "indexToken": "0x565609fAF65B92F7be02468acF86f8979423e514",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185281+00:00",
+      "key": [
+        "gmx",
+        "AAVE/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "AAVE/USD [AAVE-USDC]",
+            "marketToken": "0x1CbBa6346F110c8A5ea739ef2d1eb182990e4EB2",
+            "indexToken": "0xba5DdD1f9d7F570dc94a51479a000E3BCE967196",
+            "longToken": "0xba5DdD1f9d7F570dc94a51479a000E3BCE967196",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "AAVE/USD [ETH-USDC]",
+            "marketToken": "0x77B2eC357b56c7d05a87971dB0188DBb0C7836a5",
+            "indexToken": "0xba5DdD1f9d7F570dc94a51479a000E3BCE967196",
+            "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "AAVE/USD [USDG-USDG]",
+            "marketToken": "0x43D8b1F6fb3654a1BeE3686024b2E12202B6F377",
+            "indexToken": "0xba5DdD1f9d7F570dc94a51479a000E3BCE967196",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185290+00:00",
+      "key": [
+        "gmx",
+        "ARB/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "ARB/USD [ARB-USDC]",
+            "marketToken": "0xC25cEf6061Cf5dE5eb761b50E4743c1F5D7E5407",
+            "indexToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "longToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "ARB/USD [ARB-ARB]",
+            "marketToken": "0x672fEA44f4583DdaD620d60C1Ac31021F47558Cb",
+            "indexToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "longToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "shortToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "isListed": true
+          },
+          {
+            "name": "ARB/USD [USDG-USDG]",
+            "marketToken": "0x512F7fEFa7547A2A192e0892161966C0dB24a2AF",
+            "indexToken": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185299+00:00",
+      "key": [
+        "gmx",
+        "VVV/USD",
+        "perpetual"
+      ],
+      "source": "https://arbitrum-api.gmxinfra.io/markets/info",
+      "note": "Raw symbol resolve key cannot select among native marketToken pools and collateral. New USDG/USDG pool coexists with USDC/mixed pools; never choose USDG for all raw requests or treat quote USD as collateral. Independent ambiguous product family; local desired collateral blank, known old API quote fallback retained as observed.",
+      "official": {
+        "markets": [
+          {
+            "name": "VVV/USD [ETH-USDC]",
+            "marketToken": "0x947C521E44f727219542B0f91a85182193c1D2ad",
+            "indexToken": "0xB79Eb5BA64A167676694bB41bc1640F95d309a2F",
+            "longToken": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+            "shortToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+            "isListed": true
+          },
+          {
+            "name": "VVV/USD [USDG-USDG]",
+            "marketToken": "0x8E1d6F8580eABa8ecbBdC4EB630b143759B06ED8",
+            "indexToken": "0xB79Eb5BA64A167676694bB41bc1640F95d309a2F",
+            "longToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "shortToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+            "isListed": true
+          }
+        ],
+        "usdGToken": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185310+00:00",
+      "key": [
+        "bitget",
+        "RONINUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Official fields conflict: base RONIN/symbolType crypto/isReality no versus instrumentType stock/fullName On Semiconductor/ISIN US6821891057. Keep raw symbol and unknown independent identity, neither globally classify Ronin as stock nor merge into Reality rON wrapper. Native correction pending.",
+      "official": {
+        "symbol": "RONINUSDT",
+        "category": "SPOT",
+        "baseCoin": "RONIN",
+        "quoteCoin": "USDT",
+        "symbolType": "crypto",
+        "fullName": "On Semiconductor",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": "US6821891057",
+        "buyLimitPriceRatio": "0.99",
+        "sellLimitPriceRatio": "0.99",
+        "minOrderQty": "10",
+        "maxOrderQty": "100000",
+        "pricePrecision": "5",
+        "quantityPrecision": "2",
+        "quotePrecision": "7",
+        "minOrderAmount": "1",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "maxPositionNum": "200",
+        "isReality": "no",
+        "launchTime": "1780646400000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185320+00:00",
+      "key": [
+        "okx",
+        "XKO-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xko-xpltr-and-xcsco",
+      "note": "Official Dec4 USDC tokenized stock listing. Independent wrapper, no direct shareholder rights or cross-wrapper/cash-share units inferred.",
+      "official": {
+        "rawSymbol": "XKO-USDC",
+        "announcementDate": "2026-12-04"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185330+00:00",
+      "key": [
+        "okx",
+        "XPLTR-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xko-xpltr-and-xcsco",
+      "note": "Official Dec4 USDC tokenized stock listing. Independent wrapper, no direct shareholder rights or cross-wrapper/cash-share units inferred.",
+      "official": {
+        "rawSymbol": "XPLTR-USDC",
+        "announcementDate": "2026-12-04"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185340+00:00",
+      "key": [
+        "okx",
+        "XCSCO-USDC",
+        "spot"
+      ],
+      "source": "https://www.okx.com/help/okx-to-list-usdc-trading-pairs-for-tokenized-stocks-xko-xpltr-and-xcsco",
+      "note": "Official Dec4 USDC tokenized stock listing. Independent wrapper, no direct shareholder rights or cross-wrapper/cash-share units inferred.",
+      "official": {
+        "rawSymbol": "XCSCO-USDC",
+        "announcementDate": "2026-12-04"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185349+00:00",
+      "key": [
+        "okx",
+        "IBIT-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
+      "note": "Official Dec4 USDT ETF perpetual; IBIT spot BTC ETF and BITO futures ETF not BTC units or one another; prior BITO reverse split does not prove new venue matching units.",
+      "official": {
+        "symbol": "IBIT",
+        "settle": "USDT",
+        "announcementDate": "2026-12-04"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185358+00:00",
+      "key": [
+        "okx",
+        "BITO-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-list-tradfi-perpetual-futures-for-ibit-and-bito",
+      "note": "Official Dec4 USDT ETF perpetual; IBIT spot BTC ETF and BITO futures ETF not BTC units or one another; prior BITO reverse split does not prove new venue matching units.",
+      "official": {
+        "symbol": "BITO",
+        "settle": "USDT",
+        "announcementDate": "2026-12-04"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185368+00:00",
+      "key": [
+        "okx",
+        "SNXX-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-adjust-snxx-spot-perpetual-futures-and-x-perp-products-due-to-stock-reverse-split",
+      "note": "Official future SNXX 1-for-8 reverse split and Dec8 09:00 UTC+8 adjustment. Currently not suspended; independent unit-review ambiguous ahead of event, not a claim that split already happened. No static8x canonical conversion or hedge authorization.",
+      "official": {
+        "adjustmentAt": "2026-12-08T01:00:00Z",
+        "reverseSplit": "1-for-8",
+        "checkedAt": "2026-12-05T01:08:16.973527+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-05T01:08:20.185377+00:00",
+      "key": [
+        "okx",
+        "XSNXX-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-adjust-snxx-spot-perpetual-futures-and-x-perp-products-due-to-stock-reverse-split",
+      "note": "Official future SNXX 1-for-8 reverse split and Dec8 09:00 UTC+8 adjustment. Currently not suspended; independent unit-review ambiguous ahead of event, not a claim that split already happened. No static8x canonical conversion or hedge authorization.",
+      "official": {
+        "adjustmentAt": "2026-12-08T01:00:00Z",
+        "reverseSplit": "1-for-8",
+        "checkedAt": "2026-12-05T01:08:17.284109+00:00"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-04"
+  "lastUpdatedAt": "2026-12-05"
 }

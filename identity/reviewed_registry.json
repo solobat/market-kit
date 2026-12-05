@@ -35190,6 +35190,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "RONIN/USDT",
+      "asset_class": "unknown",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RONINUSDT",
+      "market_type": "spot",
+      "asset_id": "unknown:bitget:source-conflict:roninusdt",
+      "underlying_id": "unknown:bitget:source-conflict:roninusdt",
+      "comparison_key": "unknown:bitget:source-conflict:roninusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
       "exchange": "bitget",
       "raw_symbol": "RONONUSDT",
       "market_type": "spot",
@@ -52205,6 +52219,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "BTC/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "BTCUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:btcusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:btcusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:btcusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "BTCUSDT-06NOV26",
       "market_type": "future",
@@ -52414,6 +52443,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "BTC/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "BTCUSDT-26FEB27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:btcusdt-26feb27",
+      "underlying_id": "crypto:bybit:unit-review:btcusdt-26feb27",
+      "comparison_key": "crypto:bybit:unit-review:btcusdt-26feb27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1803628800000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "BTCUSDT-26MAR27",
       "market_type": "future",
@@ -52526,6 +52570,21 @@
       "comparison_key": "equity:bybit:unit-review:disusdt/USDT",
       "comparison_status": "ambiguous",
       "contract_type": "equity_perpetual"
+    },
+    {
+      "canonical_symbol": "DOGE/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "DOGEUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:dogeusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:dogeusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:dogeusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -52676,6 +52735,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "DOGE/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "DOGEUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:dogeusdt-29jan27",
+      "underlying_id": "crypto:bybit:unit-review:dogeusdt-29jan27",
+      "comparison_key": "crypto:bybit:unit-review:dogeusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "DOGEUSDT-30OCT26",
       "market_type": "future",
@@ -52707,6 +52781,21 @@
       "settlement_asset": "USDT",
       "expiry_at_ms": 1793347200000,
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "ETH/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "ETHUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:ethusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:ethusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:ethusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -52918,6 +53007,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "ETH/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "ETHUSDT-26FEB27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:ethusdt-26feb27",
+      "underlying_id": "crypto:bybit:unit-review:ethusdt-26feb27",
+      "comparison_key": "crypto:bybit:unit-review:ethusdt-26feb27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1803628800000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "ETHUSDT-26MAR27",
       "market_type": "future",
@@ -53033,6 +53137,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "FET/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "FETUSDT",
+      "market_type": "perpetual",
+      "asset_id": "crypto:bybit:unit-review:fetusdt",
+      "underlying_id": "crypto:bybit:unit-review:fetusdt",
+      "comparison_key": "crypto:bybit:unit-review:fetusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "perpetual"
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "HAJIMIUSDT",
       "market_type": "perpetual",
@@ -53060,6 +53178,21 @@
       "comparison_status": "eligible",
       "instrument_kind": "perpetual",
       "settlement_asset": "USDT"
+    },
+    {
+      "canonical_symbol": "HYPE/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "HYPEUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:hypeusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:hypeusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:hypeusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -53210,6 +53343,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "HYPE/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "HYPEUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:hypeusdt-29jan27",
+      "underlying_id": "crypto:bybit:unit-review:hypeusdt-29jan27",
+      "comparison_key": "crypto:bybit:unit-review:hypeusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "HYPEUSDT-30OCT26",
       "market_type": "future",
@@ -53284,6 +53432,21 @@
       "contract_type": "perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "MNT/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "MNTUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:mntusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:mntusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:mntusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -53432,6 +53595,21 @@
       "settlement_asset": "USDT",
       "expiry_at_ms": 1795766400000,
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "MNT/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "MNTUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:mntusdt-29jan27",
+      "underlying_id": "crypto:bybit:unit-review:mntusdt-29jan27",
+      "comparison_key": "crypto:bybit:unit-review:mntusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
     },
     {
       "exchange": "bybit",
@@ -53628,6 +53806,21 @@
       "contract_type": "equity_perpetual"
     },
     {
+      "canonical_symbol": "SOL/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "SOLUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:solusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:solusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:solusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "SOLUSDT-06NOV26",
       "market_type": "future",
@@ -53776,6 +53969,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "SOL/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "SOLUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:solusdt-29jan27",
+      "underlying_id": "crypto:bybit:unit-review:solusdt-29jan27",
+      "comparison_key": "crypto:bybit:unit-review:solusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "SOLUSDT-30OCT26",
       "market_type": "future",
@@ -53880,6 +54088,21 @@
       "comparison_status": "prohibited",
       "contract_type": "perpetual",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "XAUT/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XAUTUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "commodity:bybit:expired:xautusdt-04dec26",
+      "underlying_id": "commodity:bybit:expired:xautusdt-04dec26",
+      "comparison_key": "commodity:bybit:expired:xautusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -54030,6 +54253,21 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "XAUT/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XAUTUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "commodity:bybit:unit-review:xautusdt-29jan27",
+      "underlying_id": "commodity:bybit:unit-review:xautusdt-29jan27",
+      "comparison_key": "commodity:bybit:unit-review:xautusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "XAUTUSDT-30OCT26",
       "market_type": "future",
@@ -54091,6 +54329,21 @@
       "contract_type": "linear_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "XRP/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XRPUSDT-04DEC26",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:expired:xrpusdt-04dec26",
+      "underlying_id": "crypto:bybit:expired:xrpusdt-04dec26",
+      "comparison_key": "crypto:bybit:expired:xrpusdt-04dec26/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "expired_linear_future",
+      "expiry_at_ms": 1796371200000
     },
     {
       "exchange": "bybit",
@@ -54239,6 +54492,21 @@
       "settlement_asset": "USDT",
       "expiry_at_ms": 1795766400000,
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "XRP/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "future",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XRPUSDT-29JAN27",
+      "market_type": "future",
+      "asset_id": "crypto:bybit:unit-review:xrpusdt-29jan27",
+      "underlying_id": "crypto:bybit:unit-review:xrpusdt-29jan27",
+      "comparison_key": "crypto:bybit:unit-review:xrpusdt-29jan27/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "linear_futures",
+      "expiry_at_ms": 1801209600000
     },
     {
       "exchange": "bybit",
@@ -55828,11 +56096,11 @@
       "exchange": "extended",
       "raw_symbol": "PEP-USD",
       "market_type": "perpetual",
-      "asset_id": "equity:extended:reduce-only:pep-usd",
-      "underlying_id": "equity:extended:reduce-only:pep-usd",
-      "comparison_key": "equity:extended:reduce-only:pep-usd/USD",
-      "comparison_status": "prohibited",
-      "contract_type": "reduce_only_perpetual"
+      "asset_id": "equity:extended:unit-review:pep-usd",
+      "underlying_id": "equity:extended:unit-review:pep-usd",
+      "comparison_key": "equity:extended:unit-review:pep-usd/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "PEP/USD",
@@ -55842,11 +56110,11 @@
       "exchange": "extended",
       "raw_symbol": "PEP/USD",
       "market_type": "perpetual",
-      "asset_id": "equity:extended:reduce-only:pep-usd",
-      "underlying_id": "equity:extended:reduce-only:pep-usd",
-      "comparison_key": "equity:extended:reduce-only:pep-usd/USD",
-      "comparison_status": "prohibited",
-      "contract_type": "reduce_only_perpetual"
+      "asset_id": "equity:extended:unit-review:pep-usd",
+      "underlying_id": "equity:extended:unit-review:pep-usd",
+      "comparison_key": "equity:extended:unit-review:pep-usd/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "exchange": "extended",
@@ -59166,6 +59434,34 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "AAVE/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "AAVE/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:aave",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:aave",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:aave/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "ADA/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "ADA/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:ada",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:ada",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:ada/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
       "canonical_symbol": "ANT/USD",
       "asset_class": "rwa_stock",
       "instrument_kind": "equity_perpetual",
@@ -59178,6 +59474,34 @@
       "comparison_key": "equity:gmx:42161:index-token:0xf0eb92b98c992d184d3d01227e935235fb46c29f/USD",
       "comparison_status": "ambiguous",
       "contract_type": "rwa_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "ARB/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "ARB/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:arb",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:arb",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:arb/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "AVAX/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "AVAX/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:avax",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:avax",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:avax/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
     },
     {
       "canonical_symbol": "COPPER/USD",
@@ -59208,6 +59532,20 @@
       "contract_type": "rwa_perpetual_unverified"
     },
     {
+      "canonical_symbol": "ENA/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "ENA/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:ena",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:ena",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:ena/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
       "canonical_symbol": "PLATINUM/USD",
       "asset_class": "rwa_commodity",
       "instrument_kind": "commodity_perpetual",
@@ -59220,6 +59558,48 @@
       "comparison_key": "commodity:gmx:42161:index-token:0x928760f117b0b741568f4b59153561076374a35c/USD",
       "comparison_status": "ambiguous",
       "contract_type": "rwa_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "PUMP/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "PUMP/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:pump",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:pump",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:pump/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "UNI/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "UNI/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:uni",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:uni",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:uni/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "VVV/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "VVV/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gmx:42161:pool-agnostic:vvv",
+      "underlying_id": "crypto:gmx:42161:pool-agnostic:vvv",
+      "comparison_key": "crypto:gmx:42161:pool-agnostic:vvv/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "gmx_multi_pool_perpetual_unverified"
     },
     {
       "exchange": "grvt",
@@ -60699,6 +61079,20 @@
       "asset_id": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45",
       "underlying_id": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45",
       "comparison_key": "crypto:hyperliquid:spot-token:0x6ca36262cc5f4be3ed3311d3b92beb45/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
+      "canonical_symbol": "BACKKK/USDC",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "@1199",
+      "market_type": "spot",
+      "asset_id": "crypto:hyperliquid:spot-token:0x1ed0d4f4d3ddde3c8da891478c6cb11b",
+      "underlying_id": "crypto:hyperliquid:spot-token:0x1ed0d4f4d3ddde3c8da891478c6cb11b",
+      "comparison_key": "crypto:hyperliquid:spot-token:0x1ed0d4f4d3ddde3c8da891478c6cb11b/USDC",
       "comparison_status": "ambiguous",
       "contract_type": "spot"
     },
@@ -62571,6 +62965,20 @@
       "asset_id": "equity:hyperliquid:unit-review:io:soxl",
       "underlying_id": "equity:hyperliquid:unit-review:io:soxl",
       "comparison_key": "equity:hyperliquid:unit-review:io:soxl/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
+    },
+    {
+      "canonical_symbol": "SOXS/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "io:SOXS",
+      "market_type": "perpetual",
+      "asset_id": "equity:hyperliquid:unit-review:io:soxs",
+      "underlying_id": "equity:hyperliquid:unit-review:io:soxs",
+      "comparison_key": "equity:hyperliquid:unit-review:io:soxs/USDC",
       "comparison_status": "ambiguous",
       "contract_type": "equity_perpetual"
     },
@@ -64458,6 +64866,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "EVAA/USDC",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "lighter",
+      "raw_symbol": "EVAA",
+      "market_type": "perpetual",
+      "asset_id": "crypto:lighter:unit-review:15059:evaa",
+      "underlying_id": "crypto:lighter:unit-review:15059:evaa",
+      "comparison_key": "crypto:lighter:unit-review:15059:evaa/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "perpetual"
+    },
+    {
       "exchange": "lighter",
       "raw_symbol": "GEV",
       "market_type": "perpetual",
@@ -65795,6 +66217,20 @@
       "contract_type": "equity_perpetual"
     },
     {
+      "canonical_symbol": "BITO/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "okx",
+      "raw_symbol": "BITO-USDT-SWAP",
+      "market_type": "perpetual",
+      "asset_id": "equity:okx:unit-review:bito-usdt-swap",
+      "underlying_id": "equity:okx:unit-review:bito-usdt-swap",
+      "comparison_key": "equity:okx:unit-review:bito-usdt-swap/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
+    },
+    {
       "canonical_symbol": "DIS/USDT",
       "asset_class": "rwa_stock",
       "instrument_kind": "equity_perpetual",
@@ -65852,6 +66288,20 @@
       "contract_type": "linear_swap",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "IBIT/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "okx",
+      "raw_symbol": "IBIT-USDT-SWAP",
+      "market_type": "perpetual",
+      "asset_id": "equity:okx:unit-review:ibit-usdt-swap",
+      "underlying_id": "equity:okx:unit-review:ibit-usdt-swap",
+      "comparison_key": "equity:okx:unit-review:ibit-usdt-swap/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "ILMN/USDT",
@@ -65939,6 +66389,20 @@
       "contract_type": "equity_perpetual"
     },
     {
+      "canonical_symbol": "SNXX/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "okx",
+      "raw_symbol": "SNXX-USDT-SWAP",
+      "market_type": "perpetual",
+      "asset_id": "equity:okx:corporate-action-review:snxx-usdt-swap",
+      "underlying_id": "equity:okx:corporate-action-review:snxx-usdt-swap",
+      "comparison_key": "equity:okx:corporate-action-review:snxx-usdt-swap/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
+    },
+    {
       "canonical_symbol": "TENCENT/USDT",
       "asset_class": "rwa_stock",
       "instrument_kind": "equity_perpetual",
@@ -65967,6 +66431,20 @@
       "contract_type": "tokenized_stock"
     },
     {
+      "canonical_symbol": "XCSCO/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "tokenized_equity",
+      "settlement_asset": "USDC",
+      "exchange": "okx",
+      "raw_symbol": "XCSCO-USDC",
+      "market_type": "spot",
+      "asset_id": "equity:okx:tokenized:xcsco-usdc",
+      "underlying_id": "equity:okx:tokenized:xcsco-usdc",
+      "comparison_key": "equity:okx:tokenized:xcsco-usdc/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "tokenized_stock"
+    },
+    {
       "canonical_symbol": "XJNJ/USDC",
       "asset_class": "rwa_stock",
       "instrument_kind": "tokenized_equity",
@@ -65977,6 +66455,20 @@
       "asset_id": "equity:okx:tokenized:xjnj-usdc",
       "underlying_id": "equity:okx:tokenized:xjnj-usdc",
       "comparison_key": "equity:okx:tokenized:xjnj-usdc/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "tokenized_stock"
+    },
+    {
+      "canonical_symbol": "XKO/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "tokenized_equity",
+      "settlement_asset": "USDC",
+      "exchange": "okx",
+      "raw_symbol": "XKO-USDC",
+      "market_type": "spot",
+      "asset_id": "equity:okx:tokenized:xko-usdc",
+      "underlying_id": "equity:okx:tokenized:xko-usdc",
+      "comparison_key": "equity:okx:tokenized:xko-usdc/USDC",
       "comparison_status": "ambiguous",
       "contract_type": "tokenized_stock"
     },
@@ -66020,6 +66512,34 @@
       "asset_id": "equity:okx:tokenized:xmsft-usdc",
       "underlying_id": "equity:okx:tokenized:xmsft-usdc",
       "comparison_key": "equity:okx:tokenized:xmsft-usdc/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "tokenized_stock"
+    },
+    {
+      "canonical_symbol": "XPLTR/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "tokenized_equity",
+      "settlement_asset": "USDC",
+      "exchange": "okx",
+      "raw_symbol": "XPLTR-USDC",
+      "market_type": "spot",
+      "asset_id": "equity:okx:tokenized:xpltr-usdc",
+      "underlying_id": "equity:okx:tokenized:xpltr-usdc",
+      "comparison_key": "equity:okx:tokenized:xpltr-usdc/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "tokenized_stock"
+    },
+    {
+      "canonical_symbol": "XSNXX/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "tokenized_equity",
+      "settlement_asset": "USDT",
+      "exchange": "okx",
+      "raw_symbol": "XSNXX-USDT",
+      "market_type": "spot",
+      "asset_id": "equity:okx:corporate-action-review:xsnxx-usdt",
+      "underlying_id": "equity:okx:corporate-action-review:xsnxx-usdt",
+      "comparison_key": "equity:okx:corporate-action-review:xsnxx-usdt/USDT",
       "comparison_status": "ambiguous",
       "contract_type": "tokenized_stock"
     },
@@ -70906,6 +71426,20 @@
       "contract_type": "perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "LRCX/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "variational",
+      "raw_symbol": "LRCX",
+      "market_type": "perpetual",
+      "asset_id": "equity:variational:unit-review:lrcx",
+      "underlying_id": "equity:variational:unit-review:lrcx",
+      "comparison_key": "equity:variational:unit-review:lrcx/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "exchange": "variational",

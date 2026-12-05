@@ -830,6 +830,10 @@ Binance USD-M bootstrap retains native trading status, contract type and margin 
 
 Popdex discovery retains native status and settlement token. An unknown RWA symbol stays independently scoped and ambiguous rather than aborting the whole catalog or inheriting a global stock identity. Native `PreTrading` / `Delisted` products are prohibited from comparison. Supply `--official-popdex` with the saved current Futures catalog for the same read-only daily status check.
 
+### GMX pool boundaries
+
+A GMX raw pair such as `UNI/USD` can refer to multiple `marketToken` pools with different collateral, including USDG-only and mixed-token pools. A resolve request without pool identity must remain ambiguous; the reference quote `USD` does not establish collateral. Reviewed `gmx_multi_pool_perpetual_unverified` rules preserve an unknown settlement asset unless exact venue evidence supplies it. Consumers must retain marketToken and selected collateral when distinguishing these products. Deploy the resolver change before clearing previously stored manual USD fallbacks; changing a rule alone does not upgrade the running service.
+
 ### Pre-IPO issuer discovery
 
 The Hyperliquid bootstrap reads the official XYZ pre-IPO specification directory when XYZ markets are present. Live table rows that explicitly describe shares of one issuer enrich the exact venue/contract with issuer evidence; the ticker itself is never treated as a global issuer alias. Discovery and generated registry construction retain a venue-specific product ID and `comparisonStatus=ambiguous`: identifying the company does not establish equivalent contract units. Regression tests include a previously unknown `xyz:FUTUREAI` ticker describing OpenAI shares, stale crypto overrides, converted rows, and cross-venue isolation. The directory request runs only at existing bootstrap cadence, adds at most one bounded HTTP read, and does not add realtime subscriptions. Deploy the server binary to enable this adapter online; API identity corrections do not deploy code.

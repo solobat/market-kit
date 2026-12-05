@@ -4,6 +4,8 @@ import "testing"
 
 func TestKnownClassRequestDoesNotGuessContractSettlementFromQuote(t *testing.T) {
 	for _, test := range []struct{ contract, explicit, want string }{
+		{"gmx_multi_pool_perpetual_unverified", "", ""},
+		{"gmx_multi_pool_perpetual_unverified", "USDG", "USDG"},
 		{"multi_collateral_cfd", "", ""},
 		{" MULTI_COLLATERAL_CFD ", "", ""},
 		{"linear_futures", "", ""},
