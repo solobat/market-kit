@@ -41690,11 +41690,14 @@
       "asset_id": "equity:bitget:reality:rsitmusdt",
       "underlying_id": "equity:bitget:reality:rsitmusdt",
       "comparison_key": "equity:bitget:reality:rsitmusdt/USDT",
-      "comparison_status": "ambiguous",
+      "comparison_status": "prohibited",
       "instrument_kind": "tokenized_equity",
       "settlement_asset": "USDT",
-      "contract_type": "reality_stock_token",
-      "unit_multiplier": 1
+      "contract_type": "restricted_reality_stock_token",
+      "unit_multiplier": 1,
+      "unit_alias": "RSITM",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "bitget",

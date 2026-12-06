@@ -128908,7 +128908,50 @@
         "reverseSplit": "1-for-8",
         "checkedAt": "2026-12-05T01:08:17.284109+00:00"
       }
+    },
+    {
+      "reviewedAt": "2026-12-06T01:04:53.789878+00:00",
+      "key": [
+        "bitget",
+        "RSITMUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native limit_open means order placement restricted per official instrument enum. Preserve Reality wrapper identity and unit fields, prohibit comparison while restricted. Bot removal announcement is not proof of permanent spot delisting.",
+      "official": {
+        "native": {
+          "symbol": "RSITMUSDT",
+          "category": "SPOT",
+          "baseCoin": "rSITM",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "SiTime",
+          "instrumentType": "stock",
+          "marketRegion": "US",
+          "isin": "US82982T1060",
+          "buyLimitPriceRatio": "0.1",
+          "sellLimitPriceRatio": "0.1",
+          "minOrderQty": "0",
+          "maxOrderQty": "0",
+          "pricePrecision": "2",
+          "quantityPrecision": "4",
+          "quotePrecision": "6",
+          "minOrderAmount": "10",
+          "maxMarketOrderAmount": "50000",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "status": "limit_open",
+          "maintainTime": "",
+          "areaSymbol": "yes",
+          "maxPositionNum": "200",
+          "isReality": "yes",
+          "launchTime": "1780582172635"
+        },
+        "statusDefinitionSource": "https://www.bitget.com/docs/uta/enum",
+        "statusMeaning": "Order placement restricted",
+        "botAnnouncement": "https://www.bitget.com/support/articles/12560603902293"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-05"
+  "lastUpdatedAt": "2026-12-06"
 }
