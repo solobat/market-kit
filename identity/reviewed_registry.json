@@ -590,6 +590,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "GOOGL/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "aster",
+      "raw_symbol": "GOOGLUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:aster:unit-review:googlusdt",
+      "underlying_id": "equity:aster:unit-review:googlusdt",
+      "comparison_key": "equity:aster:unit-review:googlusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pre_settle_perpetual"
+    },
+    {
       "canonical_symbol": "GSTOCK/USDT",
       "asset_class": "crypto",
       "instrument_kind": "perpetual",
@@ -1109,9 +1123,9 @@
       "asset_id": "equity:aster:unit-review:strcusdt",
       "underlying_id": "equity:aster:unit-review:strcusdt",
       "comparison_key": "equity:aster:unit-review:strcusdt/USDT",
-      "comparison_status": "ambiguous",
+      "comparison_status": "prohibited",
       "instrument_kind": "equity_perpetual",
-      "contract_type": "equity_perpetual",
+      "contract_type": "pre_settle_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1,
       "unit_alias": "STRC",
