@@ -70749,21 +70749,6 @@
       "unit_multiplier": 1
     },
     {
-      "canonical_symbol": "ZETA/USD",
-      "settlement_asset": "USDC",
-      "unit_multiplier": 1,
-      "exchange": "qfex",
-      "raw_symbol": "ZETA-USD",
-      "market_type": "perpetual",
-      "asset_class": "rwa_stock",
-      "asset_id": "equity:qfex:perpetual:zeta-usd",
-      "underlying_id": "equity:qfex:perpetual:zeta-usd",
-      "comparison_key": "equity:qfex:perpetual:zeta-usd/USD",
-      "comparison_status": "ambiguous",
-      "instrument_kind": "equity_perpetual",
-      "contract_type": "perpetual"
-    },
-    {
       "exchange": "qfex",
       "raw_symbol": "ZM-USD",
       "market_type": "perpetual",
@@ -72550,6 +72535,71 @@
       "contract_type": "perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "exchange": "variational",
+      "raw_symbol": "NMR",
+      "market_type": "perpetual",
+      "canonical_symbol": "NMR/USDC",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:nmr",
+      "underlying_id": "crypto:ticker:nmr",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "comparison_key": "crypto:ticker:nmr/USDC"
+    },
+    {
+      "exchange": "bybit",
+      "raw_symbol": "NMRUSDT",
+      "market_type": "perpetual",
+      "canonical_symbol": "NMR/USDT",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:nmr",
+      "underlying_id": "crypto:ticker:nmr",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "comparison_key": "crypto:ticker:nmr/USDT"
+    },
+    {
+      "exchange": "variational",
+      "raw_symbol": "ZETA",
+      "market_type": "perpetual",
+      "canonical_symbol": "ZETA/USDC",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:zeta",
+      "underlying_id": "crypto:ticker:zeta",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "comparison_key": "crypto:ticker:zeta/USDC"
+    },
+    {
+      "exchange": "bybit",
+      "raw_symbol": "ZETAUSDT",
+      "market_type": "perpetual",
+      "canonical_symbol": "ZETA/USDT",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:zeta",
+      "underlying_id": "crypto:ticker:zeta",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "comparison_key": "crypto:ticker:zeta/USDT"
+    },
+    {
+      "exchange": "qfex",
+      "raw_symbol": "ZETA-USD",
+      "market_type": "perpetual",
+      "canonical_symbol": "ZETA_STOCK/USD",
+      "asset_class": "rwa_stock",
+      "asset_id": "equity:qfex:perpetual:zeta-usd",
+      "underlying_id": "equity:qfex:perpetual:zeta-usd",
+      "comparison_status": "ambiguous",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "comparison_key": "equity:qfex:perpetual:zeta-usd/USD"
     }
   ],
   "asset_collisions": []

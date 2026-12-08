@@ -130534,6 +130534,56 @@
         "noticeReadAt": "2026-12-08T01:06:14.581077+00:00",
         "liveNativeCoverage": "TLS EOF; web precise API read inaccessible"
       }
+    },
+    {
+      "reviewedAt": "2026-12-08",
+      "key": [
+        "variational",
+        "NMR",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "note": "Official name/fullName Numeraire; funding interval 3600 seconds / 60 minutes. Exact crypto contract correction after collision with Bitget RNMRUSDT Reality stock token. Preserve native symbols and settlement assets; do not reclassify global NMR or the stock token."
+    },
+    {
+      "reviewedAt": "2026-12-08",
+      "key": [
+        "bybit",
+        "NMRUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear&symbol=NMRUSDT",
+      "note": "Official name/fullName Numeraire; funding interval 3600 seconds / 60 minutes. Exact crypto contract correction after collision with Bitget RNMRUSDT Reality stock token. Preserve native symbols and settlement assets; do not reclassify global NMR or the stock token."
+    },
+    {
+      "reviewedAt": "2026-12-08",
+      "key": [
+        "variational",
+        "ZETA",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "note": "VAR name and Bybit fullName identify ZetaChain crypto. QFEX ZETA-USD product_category EQUITY, USD quote and USDC margin; isolate as ZETA_STOCK while preserving native symbol and venue-specific equity identity. Equity comparison remains ambiguous: do not assert fungibility with another stock wrapper. Never reclassify global ZETA."
+    },
+    {
+      "reviewedAt": "2026-12-08",
+      "key": [
+        "bybit",
+        "ZETAUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear&symbol=ZETAUSDT",
+      "note": "VAR name and Bybit fullName identify ZetaChain crypto. QFEX ZETA-USD product_category EQUITY, USD quote and USDC margin; isolate as ZETA_STOCK while preserving native symbol and venue-specific equity identity. Equity comparison remains ambiguous: do not assert fungibility with another stock wrapper. Never reclassify global ZETA."
+    },
+    {
+      "reviewedAt": "2026-12-08",
+      "key": [
+        "qfex",
+        "ZETA-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "VAR name and Bybit fullName identify ZetaChain crypto. QFEX ZETA-USD product_category EQUITY, USD quote and USDC margin; isolate as ZETA_STOCK while preserving native symbol and venue-specific equity identity. Equity comparison remains ambiguous: do not assert fungibility with another stock wrapper. Never reclassify global ZETA."
     }
   ],
   "lastUpdatedAt": "2026-12-08"
