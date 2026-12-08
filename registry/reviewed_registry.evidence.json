@@ -129166,7 +129166,1375 @@
         "liquidationFee": "0.025000",
         "marketTakeBound": "0.05"
       }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851718+00:00",
+      "key": [
+        "binance",
+        "SNXXUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING_HALT, independent product unit review during SNXX adjustment. No automatic post-split common-unit eligibility or static8x conversion.",
+      "official": {
+        "symbol": "SNXXUSDT",
+        "pair": "SNXXUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1783606500000,
+        "status": "TRADING_HALT",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SNXX",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00100",
+            "maxPrice": "20000",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "220000"
+          },
+          {
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "maxQty": "21000",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "BOTH"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851740+00:00",
+      "key": [
+        "binance",
+        "DAMDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native equity TRADIFI perpetual pending trading, USDT margin. Independent ETF/product units; no ticker-only merger or fixed leverage quantity conversion; 2100 sentinel not real expiry.",
+      "official": {
+        "symbol": "DAMDUSDT",
+        "pair": "DAMDUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796722200000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "DAMD",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "125000",
+            "stepSize": "0.01"
+          },
+          {
+            "maxQty": "40000",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851752+00:00",
+      "key": [
+        "binance",
+        "NVDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native equity TRADIFI perpetual pending trading, USDT margin. Independent ETF/product units; no ticker-only merger or fixed leverage quantity conversion; 2100 sentinel not real expiry.",
+      "official": {
+        "symbol": "NVDUSDT",
+        "pair": "NVDUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796722500000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "NVD",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.00100",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00100",
+            "maxPrice": "20000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "350000",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "115000",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851762+00:00",
+      "key": [
+        "binance",
+        "ANDDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native equity TRADIFI perpetual pending trading, USDT margin. Independent ETF/product units; no ticker-only merger or fixed leverage quantity conversion; 2100 sentinel not real expiry.",
+      "official": {
+        "symbol": "ANDDUSDT",
+        "pair": "ANDDUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796722800000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "ANDD",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.00100",
+            "minPrice": "0.00100"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "180000",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "60000",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851771+00:00",
+      "key": [
+        "binance",
+        "ANUUUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native equity TRADIFI perpetual pending trading, USDT margin. Independent ETF/product units; no ticker-only merger or fixed leverage quantity conversion; 2100 sentinel not real expiry.",
+      "official": {
+        "symbol": "ANUUUSDT",
+        "pair": "ANUUUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796723100000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "ANUU",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000",
+            "maxPrice": "20000"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "65000"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "maxQty": "20000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851784+00:00",
+      "key": [
+        "aster",
+        "GOOGLUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING restored after PRE_SETTLE; retain stable exact product identity/units, ambiguous not cross-venue certified.",
+      "official": {
+        "symbol": "GOOGLUSDT",
+        "filters": [
+          {
+            "minPrice": "0.010000",
+            "maxPrice": "5000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.010000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "20000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9800",
+            "multiplierUp": "1.0200",
+            "ltMultiplierDown": "0.9800",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0200"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1774422091604,
+        "pair": "GOOGLUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1774445400000,
+        "status": "TRADING",
+        "maintMarginPercent": "10.0000",
+        "requiredMarginPercent": "20.0000",
+        "baseAsset": "GOOGL",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 6,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Google",
+          "Stock",
+          "Alphabet",
+          "股票",
+          "谷歌",
+          "股票",
+          "谷歌"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0200",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.02"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851799+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native TRADING restored after PRE_SETTLE; retain stable exact product identity/units, ambiguous not cross-venue certified.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851815+00:00",
+      "key": [
+        "aster",
+        "SNXXUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native PRE_SETTLE excludes comparison. Generic COIN does not prove crypto nor issuer/share units. Independent unknown pending Aster issuer specification; no global SNXX join.",
+      "official": {
+        "symbol": "SNXXUSDT",
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "220000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "21000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1786372244602,
+        "pair": "SNXXUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1786377600000,
+        "status": "PRE_SETTLE",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "SNXX",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "Semiconductor"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "SNXX",
+          "ETF",
+          "股票",
+          "闪迪两倍ETF",
+          "闪迪",
+          "ETF",
+          "閃迪兩倍ETF",
+          "閃迪"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851830+00:00",
+      "key": [
+        "bitget",
+        "RSITMUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native online replaces limit_open; restore same independent Reality wrapper/unit review, not cash-share equivalence.",
+      "official": {
+        "symbol": "RSITMUSDT",
+        "category": "SPOT",
+        "baseCoin": "rSITM",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "SiTime",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": "US82982T1060",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1796653632200"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851844+00:00",
+      "key": [
+        "bitget",
+        "RSNXXUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native limit_open restricts opening; keep Reality wrapper identity distinct from ETF/perpetual and other pools; no automatic8x rebase assumption.",
+      "official": {
+        "symbol": "RSNXXUSDT",
+        "category": "SPOT",
+        "baseCoin": "rSNXX",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Tradr 2X Long SNDK Daily ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US46152A6689",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1781016888385"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851858+00:00",
+      "key": [
+        "bitget",
+        "SNXXUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v2/mix/market/contracts?productType=USDT-FUTURES",
+      "note": "Native maintain excludes comparison; preserve USDT margin and independent ETF contract, no native resumption or post-split unit claim.",
+      "official": {
+        "symbol": "SNXXUSDT",
+        "baseCoin": "SNXX",
+        "quoteCoin": "USDT",
+        "buyLimitPriceRatio": "0.02",
+        "sellLimitPriceRatio": "0.02",
+        "feeRateUpRatio": "0.005",
+        "makerFeeRate": "0.0002",
+        "takerFeeRate": "0.0006",
+        "openCostUpRatio": "0.01",
+        "supportMarginCoins": [
+          "USDT"
+        ],
+        "minTradeNum": "0.00001",
+        "priceEndStep": "1",
+        "volumePlace": "5",
+        "pricePlace": "3",
+        "sizeMultiplier": "0.00001",
+        "symbolType": "perpetual",
+        "minTradeUSDT": "5",
+        "maxSymbolOrderNum": "200",
+        "maxProductOrderNum": "1000",
+        "maxPositionNum": "200",
+        "symbolStatus": "maintain",
+        "offTime": "-1",
+        "limitOpenTime": "-1",
+        "deliveryTime": "",
+        "deliveryStartTime": "",
+        "deliveryPeriod": "",
+        "launchTime": "",
+        "fundInterval": "8",
+        "minLever": "1",
+        "maxLever": "100",
+        "posLimit": "0.2",
+        "maintainTime": "",
+        "openTime": "1783936363877",
+        "maxMarketOrderQty": "810000",
+        "maxOrderQty": "4400000",
+        "isRwa": "YES"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851869+00:00",
+      "key": [
+        "qfex",
+        "DOCU-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Official EQUITY and native Perpetual. Independent company share/ADR units; JD ticker does not certify Hong Kong common/US ADR conversion. USD quote vs USDC margin retained.",
+      "official": {
+        "clobPairId": "389",
+        "symbol": "DOCU-USD",
+        "underlier_price": "89.92573943",
+        "price_change_24h": "",
+        "default_max_leverage": 10,
+        "isolated_only": false,
+        "tick_size": "0.01",
+        "lot_size": "0.001",
+        "min_price": "85.42945246",
+        "max_price": "94.4220264",
+        "min_quantity": "0.01",
+        "max_quantity": "10000000",
+        "base_asset": "DOCU",
+        "quote_asset": "USD",
+        "margin_asset": "USDC",
+        "order_time_in_force": [
+          "GTC",
+          "IOC",
+          "FOK"
+        ],
+        "order_types": [
+          "LIMIT",
+          "MARKET",
+          "ALO"
+        ],
+        "market_hours": {
+          "friday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            },
+            {
+              "session": "weekend",
+              "open": "20:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "monday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "saturday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "sunday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "thursday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tuesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tz": "America/New_York",
+          "wednesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ]
+        },
+        "status": "ACTIVE",
+        "product_category": "EQUITY",
+        "open_interest_limits": {
+          "concentration_threshold": "10000000",
+          "max_participant_pct": 10
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851879+00:00",
+      "key": [
+        "qfex",
+        "JD-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Official EQUITY and native Perpetual. Independent company share/ADR units; JD ticker does not certify Hong Kong common/US ADR conversion. USD quote vs USDC margin retained.",
+      "official": {
+        "clobPairId": "390",
+        "symbol": "JD-USD",
+        "underlier_price": "25.875",
+        "price_change_24h": "",
+        "default_max_leverage": 10,
+        "isolated_only": false,
+        "tick_size": "0.01",
+        "lot_size": "0.001",
+        "min_price": "24.58125",
+        "max_price": "27.16875",
+        "min_quantity": "0.01",
+        "max_quantity": "10000000",
+        "base_asset": "JD",
+        "quote_asset": "USD",
+        "margin_asset": "USDC",
+        "order_time_in_force": [
+          "GTC",
+          "IOC",
+          "FOK"
+        ],
+        "order_types": [
+          "LIMIT",
+          "MARKET",
+          "ALO"
+        ],
+        "market_hours": {
+          "friday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            },
+            {
+              "session": "weekend",
+              "open": "20:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "monday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "saturday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "sunday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "thursday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tuesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tz": "America/New_York",
+          "wednesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ]
+        },
+        "status": "ACTIVE",
+        "product_category": "EQUITY",
+        "open_interest_limits": {
+          "concentration_threshold": "10000000",
+          "max_participant_pct": 10
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851889+00:00",
+      "key": [
+        "hyperliquid",
+        "para:HYPE2",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Native isDelisted removed. Independent deployer product; HYPE2 ticker not proof of HYPE token or2x fixed units. Preserve existing explicit scaling only.",
+      "official": {
+        "szDecimals": 3,
+        "name": "para:HYPE2",
+        "maxLeverage": 3,
+        "marginTableId": 3,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851898+00:00",
+      "key": [
+        "gate",
+        "SNXX3L_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+      "note": "Native untradable excludes comparison. Raw3L/3S/G wrapper boundaries retained; no inferred Tradr share, redemption or leverage conversion from name. USDT native quote retained.",
+      "official": {
+        "id": "SNXX3L_USDT",
+        "base": "SNXX3L",
+        "base_name": "SNXX3xLong",
+        "quote": "USDT",
+        "quote_name": "Tether",
+        "trade_quotes": [],
+        "fee": "0.2",
+        "min_base_amount": "0.01",
+        "min_quote_amount": "3",
+        "max_quote_amount": "5000000",
+        "amount_precision": 2,
+        "precision": 5,
+        "trade_status": "untradable",
+        "sell_start": 1577808000,
+        "buy_start": 1795593600,
+        "type": "normal",
+        "trade_url": "https://www.gate.com/trade/SNXX3L_USDT",
+        "st_tag": false,
+        "up_rate": "0.6",
+        "down_rate": "0.6",
+        "slippage": "0.1",
+        "market_order_max_stock": "1172677",
+        "market_order_max_money": "100000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851907+00:00",
+      "key": [
+        "gate",
+        "SNXX3S_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+      "note": "Native untradable excludes comparison. Raw3L/3S/G wrapper boundaries retained; no inferred Tradr share, redemption or leverage conversion from name. USDT native quote retained.",
+      "official": {
+        "id": "SNXX3S_USDT",
+        "base": "SNXX3S",
+        "base_name": "SNXX3xShort",
+        "quote": "USDT",
+        "quote_name": "Tether",
+        "trade_quotes": [],
+        "fee": "0.2",
+        "min_base_amount": "0.01",
+        "min_quote_amount": "3",
+        "max_quote_amount": "5000000",
+        "amount_precision": 2,
+        "precision": 6,
+        "trade_status": "untradable",
+        "sell_start": 1577808000,
+        "buy_start": 1785308400,
+        "type": "normal",
+        "trade_url": "https://www.gate.com/trade/SNXX3S_USDT",
+        "st_tag": false,
+        "up_rate": "0.6",
+        "down_rate": "0.6",
+        "slippage": "0.1",
+        "market_order_max_stock": "56404761",
+        "market_order_max_money": "500000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851917+00:00",
+      "key": [
+        "gate",
+        "SNXXG_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+      "note": "Native untradable excludes comparison. Raw3L/3S/G wrapper boundaries retained; no inferred Tradr share, redemption or leverage conversion from name. USDT native quote retained.",
+      "official": {
+        "id": "SNXXG_USDT",
+        "base": "SNXXG",
+        "base_name": "2X Long SNDK Daily ETF",
+        "quote": "USDT",
+        "quote_name": "Tether",
+        "trade_quotes": [],
+        "fee": "0.2",
+        "min_base_amount": "0.01",
+        "min_quote_amount": "3",
+        "max_quote_amount": "5000000",
+        "amount_precision": 2,
+        "precision": 3,
+        "trade_status": "untradable",
+        "sell_start": 1577808000,
+        "buy_start": 1784786400,
+        "type": "normal",
+        "trade_url": "https://www.gate.com/trade/SNXXG_USDT",
+        "st_tag": false,
+        "up_rate": "0.25",
+        "down_rate": "0.25",
+        "slippage": "0.06",
+        "market_order_max_stock": "49145",
+        "market_order_max_money": "500000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851927+00:00",
+      "key": [
+        "okx",
+        "XSNXX-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-adjust-snxx-spot-perpetual-futures-and-x-perp-products-due-to-stock-reverse-split",
+      "note": "Official Dec8 09:00 UTC+8 suspension/1-for-8 adjustment boundary reached. Quarantine pending current native state and post-adjustment unit proof; current API fetch unavailable so do not claim observed live halt/resumption or completed conversion. No static8xcanonical multiplier.",
+      "official": {
+        "scheduledAt": "2026-12-08T01:00:00Z",
+        "noticeReadAt": "2026-12-08T01:06:14.166820+00:00",
+        "liveNativeCoverage": "TLS EOF; web precise API read inaccessible"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-08T01:06:17.851938+00:00",
+      "key": [
+        "okx",
+        "SNXX-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/en-br/help/okx-to-adjust-snxx-spot-perpetual-futures-and-x-perp-products-due-to-stock-reverse-split",
+      "note": "Official Dec8 09:00 UTC+8 suspension/1-for-8 adjustment boundary reached. Quarantine pending current native state and post-adjustment unit proof; current API fetch unavailable so do not claim observed live halt/resumption or completed conversion. No static8xcanonical multiplier.",
+      "official": {
+        "scheduledAt": "2026-12-08T01:00:00Z",
+        "noticeReadAt": "2026-12-08T01:06:14.581077+00:00",
+        "liveNativeCoverage": "TLS EOF; web precise API read inaccessible"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-07"
+  "lastUpdatedAt": "2026-12-08"
 }

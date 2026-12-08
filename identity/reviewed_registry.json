@@ -600,8 +600,8 @@
       "asset_id": "equity:aster:unit-review:googlusdt",
       "underlying_id": "equity:aster:unit-review:googlusdt",
       "comparison_key": "equity:aster:unit-review:googlusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "pre_settle_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "GSTOCK/USDT",
@@ -1027,6 +1027,20 @@
       "canonical_quantity_multiplier": 1
     },
     {
+      "canonical_symbol": "SNXX/USDT",
+      "asset_class": "unknown",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "aster",
+      "raw_symbol": "SNXXUSDT",
+      "market_type": "perpetual",
+      "asset_id": "unknown:aster:unit-review:snxxusdt",
+      "underlying_id": "unknown:aster:unit-review:snxxusdt",
+      "comparison_key": "unknown:aster:unit-review:snxxusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pre_settle_perpetual"
+    },
+    {
       "canonical_symbol": "SOXS/USDT",
       "asset_class": "rwa_stock",
       "instrument_kind": "equity_perpetual",
@@ -1123,9 +1137,9 @@
       "asset_id": "equity:aster:unit-review:strcusdt",
       "underlying_id": "equity:aster:unit-review:strcusdt",
       "comparison_key": "equity:aster:unit-review:strcusdt/USDT",
-      "comparison_status": "prohibited",
+      "comparison_status": "ambiguous",
       "instrument_kind": "equity_perpetual",
-      "contract_type": "pre_settle_perpetual",
+      "contract_type": "equity_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1,
       "unit_alias": "STRC",
@@ -1617,6 +1631,20 @@
       "contract_type": "tradifi_perpetual"
     },
     {
+      "canonical_symbol": "ANDD/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "ANDDUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:binance:unit-review:anddusdt",
+      "underlying_id": "equity:binance:unit-review:anddusdt",
+      "comparison_key": "equity:binance:unit-review:anddusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pending_trading_perpetual"
+    },
+    {
       "exchange": "binance",
       "raw_symbol": "ANTHROPIC/USDT",
       "market_type": "perpetual",
@@ -1666,6 +1694,20 @@
       "comparison_status": "ambiguous",
       "instrument_kind": "equity_perpetual",
       "contract_type": "perpetual"
+    },
+    {
+      "canonical_symbol": "ANUU/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "ANUUUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:binance:unit-review:anuuusdt",
+      "underlying_id": "equity:binance:unit-review:anuuusdt",
+      "comparison_key": "equity:binance:unit-review:anuuusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pending_trading_perpetual"
     },
     {
       "canonical_symbol": "ARTYB/USDT",
@@ -2056,6 +2098,20 @@
       "contract_type": "settling_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "DAMD/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "DAMDUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:binance:unit-review:damdusdt",
+      "underlying_id": "equity:binance:unit-review:damdusdt",
+      "comparison_key": "equity:binance:unit-review:damdusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pending_trading_perpetual"
     },
     {
       "exchange": "binance",
@@ -3188,6 +3244,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "NVD/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "NVDUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:binance:unit-review:nvdusdt",
+      "underlying_id": "equity:binance:unit-review:nvdusdt",
+      "comparison_key": "equity:binance:unit-review:nvdusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pending_trading_perpetual"
+    },
+    {
       "exchange": "binance",
       "raw_symbol": "OBOLUSDT",
       "market_type": "perpetual",
@@ -3651,6 +3721,20 @@
       "contract_type": "settling_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "SNXX/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "SNXXUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:binance:corporate-action-review:snxxusdt",
+      "underlying_id": "equity:binance:corporate-action-review:snxxusdt",
+      "comparison_key": "equity:binance:corporate-action-review:snxxusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "halted_equity_perpetual"
     },
     {
       "canonical_symbol": "SOXXB/USDT",
@@ -41704,10 +41788,10 @@
       "asset_id": "equity:bitget:reality:rsitmusdt",
       "underlying_id": "equity:bitget:reality:rsitmusdt",
       "comparison_key": "equity:bitget:reality:rsitmusdt/USDT",
-      "comparison_status": "prohibited",
+      "comparison_status": "ambiguous",
       "instrument_kind": "tokenized_equity",
       "settlement_asset": "USDT",
-      "contract_type": "restricted_reality_stock_token",
+      "contract_type": "reality_stock_token",
       "unit_multiplier": 1,
       "unit_alias": "RSITM",
       "canonical_price_multiplier": 1,
@@ -42548,9 +42632,12 @@
       "asset_id": "equity:bitget:reality:rsnxxusdt",
       "underlying_id": "equity:bitget:reality:rsnxxusdt",
       "comparison_key": "equity:bitget:reality:rsnxxusdt/USDT",
-      "comparison_status": "ambiguous",
-      "contract_type": "reality_stock_token",
-      "unit_multiplier": 1
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_reality_stock_token",
+      "unit_multiplier": 1,
+      "unit_alias": "RSNXX",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "bitget",
@@ -51808,6 +51895,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "SNXX/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "SNXXUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:bitget:corporate-action-review:snxxusdt",
+      "underlying_id": "equity:bitget:corporate-action-review:snxxusdt",
+      "comparison_key": "equity:bitget:corporate-action-review:snxxusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "maintenance_equity_perpetual"
+    },
+    {
       "canonical_symbol": "SOXX/USDT",
       "settlement_asset": "USDT",
       "unit_multiplier": 1,
@@ -58793,6 +58894,48 @@
       "contract_type": "equity_perpetual"
     },
     {
+      "canonical_symbol": "SNXX3L/USDT",
+      "asset_class": "unknown",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "SNXX3L_USDT",
+      "market_type": "spot",
+      "asset_id": "unknown:gate:restricted:snxx3l_usdt",
+      "underlying_id": "unknown:gate:restricted:snxx3l_usdt",
+      "comparison_key": "unknown:gate:restricted:snxx3l_usdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "gate_untradable_spot_unverified"
+    },
+    {
+      "canonical_symbol": "SNXX3S/USDT",
+      "asset_class": "unknown",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "SNXX3S_USDT",
+      "market_type": "spot",
+      "asset_id": "unknown:gate:restricted:snxx3s_usdt",
+      "underlying_id": "unknown:gate:restricted:snxx3s_usdt",
+      "comparison_key": "unknown:gate:restricted:snxx3s_usdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "gate_untradable_spot_unverified"
+    },
+    {
+      "canonical_symbol": "SNXXG/USDT",
+      "asset_class": "unknown",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "SNXXG_USDT",
+      "market_type": "spot",
+      "asset_id": "unknown:gate:restricted:snxxg_usdt",
+      "underlying_id": "unknown:gate:restricted:snxxg_usdt",
+      "comparison_key": "unknown:gate:restricted:snxxg_usdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "gate_untradable_spot_unverified"
+    },
+    {
       "exchange": "gate",
       "raw_symbol": "SOXX_USDT",
       "market_type": "perpetual",
@@ -63690,6 +63833,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "PARA:HYPE2/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "para:HYPE2",
+      "market_type": "perpetual",
+      "asset_id": "unknown:hyperliquid:unit-review:para:hype2",
+      "underlying_id": "unknown:hyperliquid:unit-review:para:hype2",
+      "comparison_key": "unknown:hyperliquid:unit-review:para:hype2/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "unverified_perpetual"
+    },
+    {
       "exchange": "hyperliquid",
       "raw_symbol": "para:INNOLIGHT",
       "market_type": "perpetual",
@@ -66416,8 +66573,8 @@
       "asset_id": "equity:okx:corporate-action-review:snxx-usdt-swap",
       "underlying_id": "equity:okx:corporate-action-review:snxx-usdt-swap",
       "comparison_key": "equity:okx:corporate-action-review:snxx-usdt-swap/USDT",
-      "comparison_status": "ambiguous",
-      "contract_type": "equity_perpetual"
+      "comparison_status": "prohibited",
+      "contract_type": "corporate_action_quarantine"
     },
     {
       "canonical_symbol": "TENCENT/USDT",
@@ -66557,8 +66714,8 @@
       "asset_id": "equity:okx:corporate-action-review:xsnxx-usdt",
       "underlying_id": "equity:okx:corporate-action-review:xsnxx-usdt",
       "comparison_key": "equity:okx:corporate-action-review:xsnxx-usdt/USDT",
-      "comparison_status": "ambiguous",
-      "contract_type": "tokenized_stock"
+      "comparison_status": "prohibited",
+      "contract_type": "corporate_action_quarantine"
     },
     {
       "canonical_symbol": "XTSM/USDC",
@@ -68134,6 +68291,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "DOCU/USD",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "qfex",
+      "raw_symbol": "DOCU-USD",
+      "market_type": "perpetual",
+      "asset_id": "equity:qfex:unit-review:docu-usd",
+      "underlying_id": "equity:qfex:unit-review:docu-usd",
+      "comparison_key": "equity:qfex:unit-review:docu-usd/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
+    },
+    {
       "exchange": "qfex",
       "raw_symbol": "DRAM-USD",
       "market_type": "perpetual",
@@ -68721,6 +68892,20 @@
       "instrument_kind": "equity_perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "JD/USD",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "qfex",
+      "raw_symbol": "JD-USD",
+      "market_type": "perpetual",
+      "asset_id": "equity:qfex:unit-review:jd-usd",
+      "underlying_id": "equity:qfex:unit-review:jd-usd",
+      "comparison_key": "equity:qfex:unit-review:jd-usd/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "exchange": "qfex",
