@@ -134544,7 +134544,2381 @@
         "robinhoodToken": null,
         "tokenSource": "https://api.robinhood.com/rhj/assets"
       }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083112+00:00",
+      "key": [
+        "bitget",
+        "HONUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.bitget.com/asia/support/articles/12560603902789",
+      "note": "Official exact four stock-perp listing announcement and native fullName establish stock/ETF class despite generic crypto tags. Independent venue units, no QTUM crypto merge or cash-share equivalence. USDT quote/margin supported by v2.",
+      "official": {
+        "v3": {
+          "symbol": "HONUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "HON",
+          "quoteCoin": "USDT",
+          "symbolType": "crypto",
+          "fullName": "Honeywell International Inc.",
+          "instrumentType": "crypto",
+          "marketRegion": null,
+          "isin": null,
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "1000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1796817723912",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "500",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "HONUSDT",
+          "baseCoin": "HON",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796817723912",
+          "maxMarketOrderQty": "500",
+          "maxOrderQty": "1000",
+          "isRwa": "YES"
+        },
+        "announcementPublished": "2026-12-09T15:31:00+08:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083135+00:00",
+      "key": [
+        "bitget",
+        "QTUMETFUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.bitget.com/asia/support/articles/12560603902789",
+      "note": "Official exact four stock-perp listing announcement and native fullName establish stock/ETF class despite generic crypto tags. Independent venue units, no QTUM crypto merge or cash-share equivalence. USDT quote/margin supported by v2.",
+      "official": {
+        "v3": {
+          "symbol": "QTUMETFUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "QTUMETF",
+          "quoteCoin": "USDT",
+          "symbolType": "crypto",
+          "fullName": "Defiance Quantum ETF",
+          "instrumentType": "crypto",
+          "marketRegion": null,
+          "isin": null,
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "2000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1796817720537",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "800",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "QTUMETFUSDT",
+          "baseCoin": "QTUMETF",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796817720537",
+          "maxMarketOrderQty": "800",
+          "maxOrderQty": "2000",
+          "isRwa": "YES"
+        },
+        "announcementPublished": "2026-12-09T15:31:00+08:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083147+00:00",
+      "key": [
+        "bitget",
+        "NTSKUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.bitget.com/asia/support/articles/12560603902789",
+      "note": "Official exact four stock-perp listing announcement and native fullName establish stock/ETF class despite generic crypto tags. Independent venue units, no QTUM crypto merge or cash-share equivalence. USDT quote/margin supported by v2.",
+      "official": {
+        "v3": {
+          "symbol": "NTSKUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "NTSK",
+          "quoteCoin": "USDT",
+          "symbolType": "crypto",
+          "fullName": "Netskope, Inc.",
+          "instrumentType": "crypto",
+          "marketRegion": null,
+          "isin": null,
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "8000",
+          "pricePrecision": "3",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.001",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1796817717818",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "3000",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "NTSKUSDT",
+          "baseCoin": "NTSK",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "3",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796817717818",
+          "maxMarketOrderQty": "3000",
+          "maxOrderQty": "8000",
+          "isRwa": "YES"
+        },
+        "announcementPublished": "2026-12-09T15:31:00+08:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083159+00:00",
+      "key": [
+        "bitget",
+        "CIBRUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.bitget.com/asia/support/articles/12560603902789",
+      "note": "Official exact four stock-perp listing announcement and native fullName establish stock/ETF class despite generic crypto tags. Independent venue units, no QTUM crypto merge or cash-share equivalence. USDT quote/margin supported by v2.",
+      "official": {
+        "v3": {
+          "symbol": "CIBRUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "CIBR",
+          "quoteCoin": "USDT",
+          "symbolType": "crypto",
+          "fullName": "First Trust NASDAQ Cybersecurity ETF",
+          "instrumentType": "crypto",
+          "marketRegion": null,
+          "isin": null,
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "3000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1796817715528",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "1000",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "CIBRUSDT",
+          "baseCoin": "CIBR",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796817715528",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "3000",
+          "isRwa": "YES"
+        },
+        "announcementPublished": "2026-12-09T15:31:00+08:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083170+00:00",
+      "key": [
+        "extended",
+        "TSM-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI excludes active cross-venue comparison; same native raw/UI aliases, no claim of permanent delisting or issuer/unit certification.",
+      "official": {
+        "name": "TSM-USD",
+        "type": "PERPETUAL",
+        "uiName": "TSM-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "TSM",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Taiwan Semiconductor",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "821885.088000",
+          "dailyVolumeBase": "2418.30",
+          "dailyPriceChange": "4.02",
+          "dailyPriceChangePercentage": "0.0119",
+          "dailyLow": "337.40",
+          "dailyHigh": "343.93",
+          "lastPrice": "342.59",
+          "askPrice": "342.77",
+          "bidPrice": "342.68",
+          "markPrice": "342.794397599702",
+          "indexPrice": "342.843900962533",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1796868000000,
+          "openInterest": "988830.434079",
+          "openInterestBase": "2882.68",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.0229"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0020"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-12.0222"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-3.6494"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.01",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "75000",
+          "maxLimitOrderValue": "375000",
+          "maxPositionValue": "500000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "1000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x54534d000000000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1783613458374
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083181+00:00",
+      "key": [
+        "extended",
+        "TSM/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI excludes active cross-venue comparison; same native raw/UI aliases, no claim of permanent delisting or issuer/unit certification.",
+      "official": {
+        "name": "TSM-USD",
+        "type": "PERPETUAL",
+        "uiName": "TSM-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "TSM",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Taiwan Semiconductor",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "821885.088000",
+          "dailyVolumeBase": "2418.30",
+          "dailyPriceChange": "4.02",
+          "dailyPriceChangePercentage": "0.0119",
+          "dailyLow": "337.40",
+          "dailyHigh": "343.93",
+          "lastPrice": "342.59",
+          "askPrice": "342.77",
+          "bidPrice": "342.68",
+          "markPrice": "342.794397599702",
+          "indexPrice": "342.843900962533",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1796868000000,
+          "openInterest": "988830.434079",
+          "openInterestBase": "2882.68",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.0229"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0020"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-12.0222"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-3.6494"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.01",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "75000",
+          "maxLimitOrderValue": "375000",
+          "maxPositionValue": "500000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "1000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x54534d000000000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1783613458374
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083192+00:00",
+      "key": [
+        "extended",
+        "MOVR-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY excludes active cross-venue comparison; same native raw/UI aliases, no claim of permanent delisting or issuer/unit certification.",
+      "official": {
+        "name": "MOVR-USD",
+        "type": "PERPETUAL",
+        "uiName": "MOVR-USD",
+        "category": "Crypto",
+        "subCategory": "L1",
+        "assetName": "MOVR",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Moonriver",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "961.796800",
+          "dailyVolumeBase": "2056",
+          "dailyPriceChange": "0.0000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.4678",
+          "dailyHigh": "0.4678",
+          "lastPrice": "0.4678",
+          "askPrice": "0.4532",
+          "bidPrice": "0.453",
+          "markPrice": "0.4532956",
+          "indexPrice": "0.45293289",
+          "fundingRate": "0.000070",
+          "nextFundingRate": 1796868000000,
+          "openInterest": "1059.566377",
+          "openInterestBase": "2332",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0000"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-29509.6386"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-1.0449"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "10",
+          "minOrderSizeChange": "1",
+          "minPriceChange": "0.0001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4d4f56522d31000000000000000000",
+          "syntheticResolution": 10,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "null",
+        "createdAt": 1784635569876
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083203+00:00",
+      "key": [
+        "extended",
+        "MOVR/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY excludes active cross-venue comparison; same native raw/UI aliases, no claim of permanent delisting or issuer/unit certification.",
+      "official": {
+        "name": "MOVR-USD",
+        "type": "PERPETUAL",
+        "uiName": "MOVR-USD",
+        "category": "Crypto",
+        "subCategory": "L1",
+        "assetName": "MOVR",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Moonriver",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "961.796800",
+          "dailyVolumeBase": "2056",
+          "dailyPriceChange": "0.0000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.4678",
+          "dailyHigh": "0.4678",
+          "lastPrice": "0.4678",
+          "askPrice": "0.4532",
+          "bidPrice": "0.453",
+          "markPrice": "0.4532956",
+          "indexPrice": "0.45293289",
+          "fundingRate": "0.000070",
+          "nextFundingRate": 1796868000000,
+          "openInterest": "1059.566377",
+          "openInterestBase": "2332",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0000"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-29509.6386"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-1.0449"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "10",
+          "minOrderSizeChange": "1",
+          "minPriceChange": "0.0001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4d4f56522d31000000000000000000",
+          "syntheticResolution": 10,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "null",
+        "createdAt": 1784635569876
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083221+00:00",
+      "key": [
+        "bitget",
+        "RCBRGUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native online replaces limit_open; retain independent Reality wrapper, ISIN and daily leveraged ETF boundaries, not cash shares or fixed2x quantity.",
+      "official": {
+        "symbol": "RCBRGUSDT",
+        "category": "SPOT",
+        "baseCoin": "rCBRG",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Leverage Shares 2X Long CBRS Daily ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US88340W4832",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "20",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1796826651499"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083233+00:00",
+      "key": [
+        "gate",
+        "ACA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "ACA_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083244+00:00",
+      "key": [
+        "gate",
+        "CAGA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "CAGA_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083255+00:00",
+      "key": [
+        "gate",
+        "DOGINME_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "DOGINME_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083265+00:00",
+      "key": [
+        "gate",
+        "HERO_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "HERO_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083276+00:00",
+      "key": [
+        "gate",
+        "MAY_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "MAY_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083287+00:00",
+      "key": [
+        "gate",
+        "MOODENGETH_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "MOODENGETH_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083297+00:00",
+      "key": [
+        "gate",
+        "NAFT_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "NAFT_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083308+00:00",
+      "key": [
+        "gate",
+        "NETMIND_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "NETMIND_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083319+00:00",
+      "key": [
+        "gate",
+        "NIZA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "NIZA_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083329+00:00",
+      "key": [
+        "gate",
+        "OLE_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "OLE_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083340+00:00",
+      "key": [
+        "gate",
+        "ORION_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "ORION_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083350+00:00",
+      "key": [
+        "gate",
+        "QUICK_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "QUICK_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083361+00:00",
+      "key": [
+        "gate",
+        "ROOT_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "ROOT_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083371+00:00",
+      "key": [
+        "gate",
+        "SCIHUB_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "SCIHUB_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083382+00:00",
+      "key": [
+        "gate",
+        "SNFT1_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "SNFT1_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083392+00:00",
+      "key": [
+        "gate",
+        "TALENT_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "TALENT_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083403+00:00",
+      "key": [
+        "gate",
+        "TAUR_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "TAUR_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083413+00:00",
+      "key": [
+        "gate",
+        "TRWA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "TRWA_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083424+00:00",
+      "key": [
+        "gate",
+        "URANUS_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "URANUS_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083435+00:00",
+      "key": [
+        "gate",
+        "VIC_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "VIC_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083445+00:00",
+      "key": [
+        "gate",
+        "ZIX_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/102979",
+      "note": "Exact21 spot delisting announcement effective2026-12-09T03:00Z, now passed and current native absence corroborates. Venue-scoped exclusion, no global asset delisting or class inference.",
+      "official": {
+        "rawSymbol": "ZIX_USDT",
+        "effectiveAt": "2026-12-09T03:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083457+00:00",
+      "key": [
+        "gate",
+        "CLAUDIA_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact five perpetuals ceased2026-12-09T15:00Z; current official absence corroborates. Separate from spot and four other futures scheduled for later today, which are not yet expired.",
+      "official": {
+        "rawSymbol": "CLAUDIA_USDT",
+        "effectiveAt": "2026-12-09T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083467+00:00",
+      "key": [
+        "gate",
+        "DCTY_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact five perpetuals ceased2026-12-09T15:00Z; current official absence corroborates. Separate from spot and four other futures scheduled for later today, which are not yet expired.",
+      "official": {
+        "rawSymbol": "DCTY_USDT",
+        "effectiveAt": "2026-12-09T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083478+00:00",
+      "key": [
+        "gate",
+        "MIHAO_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact five perpetuals ceased2026-12-09T15:00Z; current official absence corroborates. Separate from spot and four other futures scheduled for later today, which are not yet expired.",
+      "official": {
+        "rawSymbol": "MIHAO_USDT",
+        "effectiveAt": "2026-12-09T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083489+00:00",
+      "key": [
+        "gate",
+        "哈基米_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact five perpetuals ceased2026-12-09T15:00Z; current official absence corroborates. Separate from spot and four other futures scheduled for later today, which are not yet expired.",
+      "official": {
+        "rawSymbol": "哈基米_USDT",
+        "effectiveAt": "2026-12-09T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083500+00:00",
+      "key": [
+        "gate",
+        "牛逼_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact five perpetuals ceased2026-12-09T15:00Z; current official absence corroborates. Separate from spot and four other futures scheduled for later today, which are not yet expired.",
+      "official": {
+        "rawSymbol": "牛逼_USDT",
+        "effectiveAt": "2026-12-09T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083510+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:STX",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Inactive marker removed but product units not independently certified. Exact venue-scoped identity; STX ticker does not prove Stacks crypto or Seagate equity. Other prior prohibited ACN/COHR retained pending review.",
+      "official": {
+        "szDecimals": 2,
+        "name": "xyz:STX",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-02T16:02:56.628092974",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083521+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:APP",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Inactive marker removed but product units not independently certified. Exact venue-scoped identity; STX ticker does not prove Stacks crypto or Seagate equity. Other prior prohibited ACN/COHR retained pending review.",
+      "official": {
+        "szDecimals": 2,
+        "name": "xyz:APP",
+        "maxLeverage": 10,
+        "marginTableId": 10,
+        "onlyIsolated": true,
+        "marginMode": "noCross",
+        "growthMode": "enabled",
+        "lastFeeScaleChangeTime": "2026-12-09T08:27:37.100423237",
+        "deployerFeeScale": "1.0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083532+00:00",
+      "key": [
+        "aster",
+        "STRNUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "New native STRN exact product scoped. Shared ticker/fullName alone does not prove same token backing, bridge, spot/perpetual unit equivalence. Preserve unknown pending contract-address/spec review.",
+      "official": {
+        "symbol": "STRNUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "20000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9000",
+            "multiplierUp": "1.1000",
+            "ltMultiplierDown": "0.9000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.1000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1796838093938,
+        "pair": "STRNUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1796841000000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "STRN",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "name": "",
+        "channel": "{}",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": null,
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.1000",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.10"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083543+00:00",
+      "key": [
+        "bybit",
+        "STRNUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear&limit=1000",
+      "note": "New native STRN exact product scoped. Shared ticker/fullName alone does not prove same token backing, bridge, spot/perpetual unit equivalence. Preserve unknown pending contract-address/spec review.",
+      "official": {
+        "symbol": "STRNUSDT",
+        "contractType": "LinearPerpetual",
+        "status": "Trading",
+        "baseCoin": "STRN",
+        "quoteCoin": "USDT",
+        "launchTime": "1796818841000",
+        "deliveryTime": "0",
+        "deliveryFeeRate": "",
+        "priceScale": "4",
+        "leverageFilter": {
+          "minLeverage": "1",
+          "maxLeverage": "20.00",
+          "leverageStep": "0.01"
+        },
+        "priceFilter": {
+          "minPrice": "0.0001",
+          "maxPrice": "1999.9998",
+          "tickSize": "0.0001"
+        },
+        "lotSizeFilter": {
+          "maxOrderQty": "405840",
+          "minOrderQty": "1",
+          "qtyStep": "1",
+          "postOnlyMaxOrderQty": "405840",
+          "maxMktOrderQty": "101460",
+          "minNotionalValue": "5"
+        },
+        "unifiedMarginTrade": true,
+        "fundingInterval": 240,
+        "settleCoin": "USDT",
+        "copyTrading": "none",
+        "upperFundingRate": "0.025",
+        "lowerFundingRate": "-0.025",
+        "isPreListing": false,
+        "preListingInfo": null,
+        "riskParameters": {
+          "priceLimitRatioX": "0.1",
+          "priceLimitRatioY": "0.2"
+        },
+        "displayName": "STRNUSDT",
+        "symbolType": "innovation",
+        "forbidUplWithdrawal": false,
+        "symbolId": 3036,
+        "fullName": "Saturn",
+        "marketRegion": "",
+        "underlyingTicker": "",
+        "tags": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083554+00:00",
+      "key": [
+        "gate",
+        "STRN_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "New native STRN exact product scoped. Shared ticker/fullName alone does not prove same token backing, bridge, spot/perpetual unit equivalence. Preserve unknown pending contract-address/spec review.",
+      "official": {
+        "funding_rate_indicative": "-0.0004831",
+        "mark_price_round": "0.00001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0.0003",
+        "index_price": "0.118413",
+        "order_price_round": "0.00001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "STRN_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 14400,
+        "type": "direct",
+        "risk_limit_step": "1995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "-0.0004831",
+        "last_price": "0.11738",
+        "mark_price": "0.11738",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796875200,
+        "short_users": 73,
+        "config_change_time": 1796825616,
+        "create_time": 1796825616,
+        "trade_size": 341320,
+        "position_size": 34165,
+        "long_users": 103,
+        "quanto_multiplier": "10",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "2000000",
+        "maker_fee_rate": "-0.0001",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 9142,
+        "orderbook_id": 2289779,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1796825616,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.02",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "0",
+        "contract_type": ""
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:19:07.083564+00:00",
+      "key": [
+        "bitget",
+        "STRNUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "New native STRN exact product scoped. Shared ticker/fullName alone does not prove same token backing, bridge, spot/perpetual unit equivalence. Preserve unknown pending contract-address/spec review.",
+      "official": {
+        "symbol": "STRNUSDT",
+        "category": "SPOT",
+        "baseCoin": "STRN",
+        "quoteCoin": "USDT",
+        "symbolType": "crypto",
+        "fullName": "Saturn",
+        "instrumentType": "crypto",
+        "marketRegion": null,
+        "isin": null,
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "6",
+        "quantityPrecision": "2",
+        "quotePrecision": "8",
+        "minOrderAmount": "1",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "maxPositionNum": "200",
+        "isReality": "no",
+        "launchTime": "1796817600000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518017+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhKO/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhKO/USDG",
+          "market_id": 4123,
+          "market_type": "spot",
+          "base_asset_id": 33,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.1000",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 4,
+          "supported_price_decimals": 2,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 33,
+          "symbol": "rhKO",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.050000",
+          "min_withdrawal_amount": "0.050000",
+          "margin_mode": "disabled",
+          "index_price": "96.129999",
+          "price_decimals": 6,
+          "l1_address": "0xd938E7a9DFC827151815F0caA2Da82dca01De137",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x000000000000000000000000000000004733758f865044fdac142ebea8869581",
+          "tokenSymbol": "KO",
+          "tokenName": "Coca-Cola • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0xd938E7a9DFC827151815F0caA2Da82dca01De137",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0xd938e7a9dfc827151815f0caa2da82dca01de137.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US1912161007"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518042+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhMNST/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhMNST/USDG",
+          "market_id": 4124,
+          "market_type": "spot",
+          "base_asset_id": 34,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.200",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 3,
+          "supported_price_decimals": 3,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 34,
+          "symbol": "rhMNST",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.100000",
+          "min_withdrawal_amount": "0.100000",
+          "margin_mode": "disabled",
+          "index_price": "44.097499",
+          "price_decimals": 6,
+          "l1_address": "0x22D8e3B004288DA6Da60195A17031eba47d537E7",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x0000000000000000000000000000000023596b9226664920b6e829bfe8c604d1",
+          "tokenSymbol": "MNST",
+          "tokenName": "Monster • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x22D8e3B004288DA6Da60195A17031eba47d537E7",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x22d8e3b004288da6da60195a17031eba47d537e7.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US61174X1090"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518056+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhDASH/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhDASH/USDG",
+          "market_id": 4128,
+          "market_type": "spot",
+          "base_asset_id": 38,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.0500",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 4,
+          "supported_price_decimals": 2,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 38,
+          "symbol": "rhDASH",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.050000",
+          "min_withdrawal_amount": "0.050000",
+          "margin_mode": "disabled",
+          "index_price": "171.740080",
+          "price_decimals": 6,
+          "l1_address": "0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x000000000000000000000000000000003205327c389a4439a7f2b64b1737e5dc",
+          "tokenSymbol": "DASH",
+          "tokenName": "DoorDash • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x9cEEd531991D5C04c69A2497056c4b3e984Bca4d",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x9ceed531991d5c04c69a2497056c4b3e984bca4d.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US25809K1051"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518068+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhDPZ/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhDPZ/USDG",
+          "market_id": 4126,
+          "market_type": "spot",
+          "base_asset_id": 36,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.0300",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 4,
+          "supported_price_decimals": 2,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 36,
+          "symbol": "rhDPZ",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.020000",
+          "min_withdrawal_amount": "0.020000",
+          "margin_mode": "disabled",
+          "index_price": "369.954900",
+          "price_decimals": 6,
+          "l1_address": "0x999129F011665F03516186BbF1a61476BC531323",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x000000000000000000000000000000006022b7cc35af493aa7572be40ac6730c",
+          "tokenSymbol": "DPZ",
+          "tokenName": "Domino's Pizza • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x999129F011665F03516186BbF1a61476BC531323",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x999129f011665f03516186bbf1a61476bc531323.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US25754A2015"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518081+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhCMG/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhCMG/USDG",
+          "market_id": 4127,
+          "market_type": "spot",
+          "base_asset_id": 37,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.250",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 3,
+          "supported_price_decimals": 3,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 37,
+          "symbol": "rhCMG",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.200000",
+          "min_withdrawal_amount": "0.200000",
+          "margin_mode": "disabled",
+          "index_price": "40.795000",
+          "price_decimals": 6,
+          "l1_address": "0x677406e6d47a78Dd9416Cad79D93f8551282e5f6",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x000000000000000000000000000000007889ff29a84c4271817c600f87124c37",
+          "tokenSymbol": "CMG",
+          "tokenName": "Chipotle • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x677406e6d47a78Dd9416Cad79D93f8551282e5f6",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x677406e6d47a78dd9416cad79d93f8551282e5f6.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US1696561059"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518092+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhPEP/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhPEP/USDG",
+          "market_id": 4122,
+          "market_type": "spot",
+          "base_asset_id": 32,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.0700",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 4,
+          "supported_price_decimals": 2,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255756",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 32,
+          "symbol": "rhPEP",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.050000",
+          "min_withdrawal_amount": "0.050000",
+          "margin_mode": "disabled",
+          "index_price": "136.215080",
+          "price_decimals": 6,
+          "l1_address": "0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x00000000000000000000000000000000fd948b9231954142bd40ef958464c9ac",
+          "tokenSymbol": "PEP",
+          "tokenName": "PepsiCo • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x9B9C7ef9F0831DD4Af6dE6C525A04A792d577cC4",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x9b9c7ef9f0831dd4af6de6c525a04a792d577cc4.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US7134481081"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
+    },
+    {
+      "reviewedAt": "2026-12-10T01:20:36.518104+00:00",
+      "key": [
+        "lighter-robinhood",
+        "rhSBUX/USDG",
+        "spot"
+      ],
+      "source": "https://api.robinhood.com/rhj/assets",
+      "note": "Today official Robinhood chain4663 exact deployment address and ISIN now match native L1 address; yesterday directory lacked these7. Update class and scoped token identity only; retain wrapper, USDG quote, no cash-share/global ticker join. Dynamic currentMultiplier is evidence, not fixed canonical ratio.",
+      "official": {
+        "market": {
+          "symbol": "rhSBUX/USDG",
+          "market_id": 4125,
+          "market_type": "spot",
+          "base_asset_id": 35,
+          "quote_asset_id": 3,
+          "status": "active",
+          "taker_fee": "0.0000",
+          "is_taker_fee_enabled": true,
+          "maker_fee": "0.0000",
+          "is_maker_fee_enabled": true,
+          "liquidation_fee": "0.0000",
+          "min_base_amount": "0.0900",
+          "min_quote_amount": "10.000000",
+          "order_quote_limit": "281474976.710655",
+          "supported_size_decimals": 4,
+          "supported_price_decimals": 2,
+          "supported_quote_decimals": 6,
+          "created_at": "1796756255757",
+          "multiplier": "1.000000000000000000",
+          "start_timestamp": 0,
+          "end_timestamp": 0,
+          "open_interest": "0.000000",
+          "outcome": 0,
+          "operator_account_index": 1,
+          "fee_collector_account_index": 0,
+          "settlement_cap": 0,
+          "settlement_type": 0,
+          "settlement_price": 0,
+          "default_price": 0,
+          "is_frozen": false,
+          "market_deployer": "lighter"
+        },
+        "baseAsset": {
+          "asset_id": 35,
+          "symbol": "rhSBUX",
+          "l1_decimals": 18,
+          "decimals": 6,
+          "min_transfer_amount": "0.050000",
+          "min_withdrawal_amount": "0.050000",
+          "margin_mode": "disabled",
+          "index_price": "107.954999",
+          "price_decimals": 6,
+          "l1_address": "0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2",
+          "loan_to_value": "0.0000",
+          "liquidation_threshold": "0.0000",
+          "liquidation_factor": "0.0000",
+          "liquidation_fee": "0.000000",
+          "global_supply_cap": "0.000000",
+          "user_supply_cap": "0.000000",
+          "total_supplied": "0.000000",
+          "multiplier": "1.000000000000000000"
+        },
+        "officialDirectoryMatch": {
+          "id": "0x0000000000000000000000000000000078b1ab9999874aa58152635cb7110fcd",
+          "tokenSymbol": "SBUX",
+          "tokenName": "Starbucks • Robinhood Token",
+          "deployments": [
+            {
+              "contractAddress": "0x176CdE2a6ae48dC6aF7C3b6FFf52b3f15CDda6d2",
+              "chainId": 4663,
+              "networkName": "Robinhood Chain",
+              "transporterEnabled": false,
+              "replicatorEnabled": false
+            }
+          ],
+          "currentMultiplier": "1.000000000000000000",
+          "pendingMultiplier": "",
+          "status": "ASSET_STATUS_ACTIVE",
+          "logoUrl": "https://cdn.robinhood.com/ncw_assets/logos/0x176cde2a6ae48dc6af7c3b6fff52b3f15cdda6d2.png",
+          "tradingCapabilities": {
+            "market": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "extended": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            },
+            "overnight": {
+              "whole": "TRADING_STATUS_TRADABLE",
+              "fractional": "TRADING_STATUS_TRADABLE"
+            }
+          },
+          "tokenDecimals": 18,
+          "isin": "US8552441094"
+        },
+        "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-09"
+  "lastUpdatedAt": "2026-12-10"
 }
