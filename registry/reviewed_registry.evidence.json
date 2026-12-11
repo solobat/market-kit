@@ -136918,7 +136918,1337 @@
         },
         "disposition": "Unmatched native deployment; preserve unknown/ambiguous scoped address rule."
       }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818550+00:00",
+      "key": [
+        "gate",
+        "STAR_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact four contracts ceased2026-12-10T15:00Z; deadline passed and current official absence corroborates. Perpetual only, not global asset or spot retirement.",
+      "official": {
+        "rawSymbol": "STAR_USDT",
+        "effectiveAt": "2026-12-10T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818571+00:00",
+      "key": [
+        "gate",
+        "ACU_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact four contracts ceased2026-12-10T15:00Z; deadline passed and current official absence corroborates. Perpetual only, not global asset or spot retirement.",
+      "official": {
+        "rawSymbol": "ACU_USDT",
+        "effectiveAt": "2026-12-10T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818582+00:00",
+      "key": [
+        "gate",
+        "BAS_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact four contracts ceased2026-12-10T15:00Z; deadline passed and current official absence corroborates. Perpetual only, not global asset or spot retirement.",
+      "official": {
+        "rawSymbol": "BAS_USDT",
+        "effectiveAt": "2026-12-10T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818594+00:00",
+      "key": [
+        "gate",
+        "XNY_USDT",
+        "perpetual"
+      ],
+      "source": "https://www.gate.com/announcements/article/103219",
+      "note": "Exact four contracts ceased2026-12-10T15:00Z; deadline passed and current official absence corroborates. Perpetual only, not global asset or spot retirement.",
+      "official": {
+        "rawSymbol": "XNY_USDT",
+        "effectiveAt": "2026-12-10T15:00:00Z",
+        "currentNativeAbsent": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818607+00:00",
+      "key": [
+        "extended",
+        "MOVR-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native DELISTED; raw/UI aliases share exact venue product. TSM active removes stale trading restriction but does not certify cash/ADR/ordinary-share units.",
+      "official": {
+        "name": "MOVR-USD",
+        "type": "PERPETUAL",
+        "uiName": "MOVR-USD",
+        "category": "Crypto",
+        "subCategory": "L1",
+        "assetName": "MOVR",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Moonriver",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "883.974074",
+          "dailyVolumeBase": "2332",
+          "dailyPriceChange": "0.0000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.3790",
+          "dailyHigh": "0.3790",
+          "lastPrice": "0.3790",
+          "askPrice": "0.3768",
+          "bidPrice": "0.3766",
+          "markPrice": "0.37963407",
+          "indexPrice": "0.37895037",
+          "fundingRate": "0.000077",
+          "nextFundingRate": 1796954400000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0000"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-39337.6991"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-7.2308"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "10",
+          "minOrderSizeChange": "1",
+          "minPriceChange": "0.0001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4d4f56522d31000000000000000000",
+          "syntheticResolution": 10,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784635569876
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818619+00:00",
+      "key": [
+        "extended",
+        "MOVR/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native DELISTED; raw/UI aliases share exact venue product. TSM active removes stale trading restriction but does not certify cash/ADR/ordinary-share units.",
+      "official": {
+        "name": "MOVR-USD",
+        "type": "PERPETUAL",
+        "uiName": "MOVR-USD",
+        "category": "Crypto",
+        "subCategory": "L1",
+        "assetName": "MOVR",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Moonriver",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "883.974074",
+          "dailyVolumeBase": "2332",
+          "dailyPriceChange": "0.0000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.3790",
+          "dailyHigh": "0.3790",
+          "lastPrice": "0.3790",
+          "askPrice": "0.3768",
+          "bidPrice": "0.3766",
+          "markPrice": "0.37963407",
+          "indexPrice": "0.37895037",
+          "fundingRate": "0.000077",
+          "nextFundingRate": 1796954400000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0000"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-39337.6991"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-7.2308"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "10",
+          "minOrderSizeChange": "1",
+          "minPriceChange": "0.0001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4d4f56522d31000000000000000000",
+          "syntheticResolution": 10,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784635569876
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818631+00:00",
+      "key": [
+        "extended",
+        "TSM-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native ACTIVE; raw/UI aliases share exact venue product. TSM active removes stale trading restriction but does not certify cash/ADR/ordinary-share units.",
+      "official": {
+        "name": "TSM-USD",
+        "type": "PERPETUAL",
+        "uiName": "TSM-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "TSM",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Taiwan Semiconductor",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "261181.566200",
+          "dailyVolumeBase": "768.70",
+          "dailyPriceChange": "-18.98",
+          "dailyPriceChangePercentage": "-0.0551",
+          "dailyLow": "325.54",
+          "dailyHigh": "345.07",
+          "lastPrice": "325.54",
+          "askPrice": "322.46",
+          "bidPrice": "322.26",
+          "markPrice": "322.528011336115",
+          "indexPrice": "322.740856359701",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1796954400000,
+          "openInterest": "656156.793396",
+          "openInterestBase": "2031.82",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0120"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-15.9619"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-3.2996"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-2.1925"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-1.9448"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.01",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "75000",
+          "maxLimitOrderValue": "375000",
+          "maxPositionValue": "500000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "1000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x54534d000000000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1783613458374
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818642+00:00",
+      "key": [
+        "extended",
+        "TSM/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native ACTIVE; raw/UI aliases share exact venue product. TSM active removes stale trading restriction but does not certify cash/ADR/ordinary-share units.",
+      "official": {
+        "name": "TSM-USD",
+        "type": "PERPETUAL",
+        "uiName": "TSM-USD",
+        "category": "RWA",
+        "subCategory": "Equity",
+        "assetName": "TSM",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Taiwan Semiconductor",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "261181.566200",
+          "dailyVolumeBase": "768.70",
+          "dailyPriceChange": "-18.98",
+          "dailyPriceChangePercentage": "-0.0551",
+          "dailyLow": "325.54",
+          "dailyHigh": "345.07",
+          "lastPrice": "325.54",
+          "askPrice": "322.46",
+          "bidPrice": "322.26",
+          "markPrice": "322.528011336115",
+          "indexPrice": "322.740856359701",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1796954400000,
+          "openInterest": "656156.793396",
+          "openInterestBase": "2031.82",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0120"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-15.9619"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-3.2996"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-2.1925"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-1.9448"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.01",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.01",
+          "maxMarketOrderValue": "75000",
+          "maxLimitOrderValue": "375000",
+          "maxPositionValue": "500000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "1000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x54534d000000000000000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1783613458374
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818653+00:00",
+      "key": [
+        "bitget",
+        "RBNUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Official Brookfield Corporation ISIN and rBN Reality wrapper. Not Ribbon RBN crypto, not cash/common share equivalence. Scope market only.",
+      "official": {
+        "symbol": "RBNUSDT",
+        "category": "SPOT",
+        "baseCoin": "rBN",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Brookfield Corporation",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": "CA11271J1075",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1796303290654"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818664+00:00",
+      "key": [
+        "bitget",
+        "RONINUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Official conflicting stock name/ISIN removed; current Ronin crypto metadata consistent. Close source-class conflict with independent venue crypto identity; not rON On Semiconductor stock, no global alias or same-token certification.",
+      "official": {
+        "symbol": "RONINUSDT",
+        "category": "SPOT",
+        "baseCoin": "RONIN",
+        "quoteCoin": "USDT",
+        "symbolType": "crypto",
+        "fullName": "Ronin",
+        "instrumentType": "crypto",
+        "marketRegion": null,
+        "isin": null,
+        "buyLimitPriceRatio": "0.99",
+        "sellLimitPriceRatio": "0.99",
+        "minOrderQty": "10",
+        "maxOrderQty": "100000",
+        "pricePrecision": "5",
+        "quantityPrecision": "2",
+        "quotePrecision": "7",
+        "minOrderAmount": "1",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "maxPositionNum": "200",
+        "isReality": "no",
+        "launchTime": "1780646400000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818675+00:00",
+      "key": [
+        "bitget",
+        "ACEUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Current exact spot limit_open restricts entry; separate from ACE perpetual and Gate migrated token.",
+      "official": {
+        "symbol": "ACEUSDT",
+        "category": "SPOT",
+        "baseCoin": "ACE",
+        "quoteCoin": "USDT",
+        "symbolType": "crypto",
+        "fullName": "Fusionist",
+        "instrumentType": "crypto",
+        "marketRegion": null,
+        "isin": null,
+        "buyLimitPriceRatio": "0.02",
+        "sellLimitPriceRatio": "0.02",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "5",
+        "quantityPrecision": "2",
+        "quotePrecision": "7",
+        "minOrderAmount": "1",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "maxPositionNum": "200",
+        "isReality": "no",
+        "launchTime": "1702880100000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818691+00:00",
+      "key": [
+        "gate",
+        "ACE_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/it/announcements/article/103236",
+      "note": "Official new BSC contract and resumed native tradable afterDec10 10UTC. Exact new token scoped; old ACE0 withdrawal-only, no cross-platform1:1 backing assumption.",
+      "official": {
+        "native": {
+          "id": "ACE_USDT",
+          "base": "ACE",
+          "base_name": "Fusionist",
+          "quote": "USDT",
+          "quote_name": "Tether",
+          "trade_quotes": [],
+          "fee": "0.2",
+          "min_base_amount": "1",
+          "min_quote_amount": "3",
+          "max_quote_amount": "5000000",
+          "amount_precision": 0,
+          "precision": 5,
+          "trade_status": "tradable",
+          "sell_start": 1577808000,
+          "buy_start": 1796896800,
+          "type": "normal",
+          "trade_url": "https://www.gate.com/trade/ACE_USDT",
+          "st_tag": false,
+          "up_rate": "0.4",
+          "down_rate": "0.4",
+          "slippage": "0.1",
+          "market_order_max_stock": "543109",
+          "market_order_max_money": "100000"
+        },
+        "newContract": "0xAA1487fAd055c96bA211182e451EeC0648E79910",
+        "chain": "BSC",
+        "scheduledResumptionAt": "2026-12-10T10:00:00Z"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818702+00:00",
+      "key": [
+        "gate",
+        "AVGO3L_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103244",
+      "note": "Official3x long/short Broadcom ETF token with daily/intraday rebalancing. Independent wrapper NAV, not ordinary AVGO shares and3x is not fixed canonical quantity conversion.",
+      "official": {
+        "native": {
+          "id": "AVGO3L_USDT",
+          "base": "AVGO3L",
+          "base_name": "AVGO3xLong",
+          "quote": "USDT",
+          "quote_name": "Tether",
+          "trade_quotes": [],
+          "fee": "0.2",
+          "min_base_amount": "0.01",
+          "min_quote_amount": "3",
+          "max_quote_amount": "5000000",
+          "amount_precision": 2,
+          "precision": 5,
+          "trade_status": "tradable",
+          "sell_start": 1577808000,
+          "buy_start": 1796886000,
+          "type": "normal",
+          "trade_url": "https://www.gate.com/trade/AVGO3L_USDT",
+          "st_tag": false,
+          "up_rate": "0.4",
+          "down_rate": "0.4",
+          "slippage": "0.05",
+          "market_order_max_stock": "0",
+          "market_order_max_money": "0"
+        },
+        "publishedAt": "2026-12-10T03:45:00Z",
+        "tradingStart": "2026-12-10T07:00:00Z"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818712+00:00",
+      "key": [
+        "gate",
+        "AVGO3S_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103244",
+      "note": "Official3x long/short Broadcom ETF token with daily/intraday rebalancing. Independent wrapper NAV, not ordinary AVGO shares and3x is not fixed canonical quantity conversion.",
+      "official": {
+        "native": {
+          "id": "AVGO3S_USDT",
+          "base": "AVGO3S",
+          "base_name": "AVGO3xShort",
+          "quote": "USDT",
+          "quote_name": "Tether",
+          "trade_quotes": [],
+          "fee": "0.2",
+          "min_base_amount": "0.01",
+          "min_quote_amount": "3",
+          "max_quote_amount": "5000000",
+          "amount_precision": 2,
+          "precision": 5,
+          "trade_status": "tradable",
+          "sell_start": 1577808000,
+          "buy_start": 1796886000,
+          "type": "normal",
+          "trade_url": "https://www.gate.com/trade/AVGO3S_USDT",
+          "st_tag": false,
+          "up_rate": "0.4",
+          "down_rate": "0.4",
+          "slippage": "0.05",
+          "market_order_max_stock": "0",
+          "market_order_max_money": "0"
+        },
+        "publishedAt": "2026-12-10T03:45:00Z",
+        "tradingStart": "2026-12-10T07:00:00Z"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818723+00:00",
+      "key": [
+        "binance",
+        "CYPHUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.binance.com/en/support/announcement/detail/d7a62e6433ef42158d4ada6648c3ba3d",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "symbol": "CYPHUSDT",
+        "pair": "CYPHUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1789722600000,
+        "status": "TRADING_HALT",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "CYPH",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00100",
+            "tickSize": "0.00100"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "30000"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "maxQty": "2000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4"
+          },
+          {
+            "positionControlSide": "BOTH",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818734+00:00",
+      "key": [
+        "binance",
+        "CYPHBUSDT",
+        "spot"
+      ],
+      "source": "https://www.binance.com/en/support/announcement/detail/c1772bbe1c894676848286c854ce89f8",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "suspensionStart": "2026-12-11T00:00:00Z",
+        "expectedSpotResume": "2026-12-11T14:30:00Z",
+        "wrapper": "bStocks certificate, not direct shares"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818744+00:00",
+      "key": [
+        "bitget",
+        "CYPHUSDT",
+        "perpetual"
+      ],
+      "source": "https://www.bitget.com/support/articles/12560603902790",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "symbol": "CYPHUSDT",
+        "baseCoin": "CYPH",
+        "quoteCoin": "USDT",
+        "buyLimitPriceRatio": "0.02",
+        "sellLimitPriceRatio": "0.02",
+        "feeRateUpRatio": "0.005",
+        "makerFeeRate": "0.0002",
+        "takerFeeRate": "0.0006",
+        "openCostUpRatio": "0.01",
+        "supportMarginCoins": [
+          "USDT"
+        ],
+        "minTradeNum": "0.1",
+        "priceEndStep": "1",
+        "volumePlace": "1",
+        "pricePlace": "4",
+        "sizeMultiplier": "0.1",
+        "symbolType": "perpetual",
+        "minTradeUSDT": "5",
+        "maxSymbolOrderNum": "200",
+        "maxProductOrderNum": "1000",
+        "maxPositionNum": "200",
+        "symbolStatus": "maintain",
+        "offTime": "-1",
+        "limitOpenTime": "-1",
+        "deliveryTime": "",
+        "deliveryStartTime": "",
+        "deliveryPeriod": "",
+        "launchTime": "",
+        "fundInterval": "8",
+        "minLever": "1",
+        "maxLever": "20",
+        "posLimit": "0.15",
+        "maintainTime": "",
+        "openTime": "1789731497542",
+        "maxMarketOrderQty": "180000",
+        "maxOrderQty": "600000",
+        "isRwa": "YES"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818759+00:00",
+      "key": [
+        "bitget",
+        "RCYPHUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "symbol": "RCYPHUSDT",
+        "category": "SPOT",
+        "baseCoin": "rCYPH",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Cypherpunk Holdings",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": "US52187K2006",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "20",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1793191862839"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818775+00:00",
+      "key": [
+        "qfex",
+        "CYPH-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "clobPairId": "238",
+        "symbol": "CYPH-USD",
+        "underlier_price": "1.13903312",
+        "price_change_24h": "-19.71830986",
+        "default_max_leverage": 10,
+        "isolated_only": true,
+        "tick_size": "0.01",
+        "lot_size": "0.1",
+        "min_price": "1.05362719",
+        "max_price": "1.22448565",
+        "min_quantity": "1",
+        "max_quantity": "10000000",
+        "base_asset": "CYPH",
+        "quote_asset": "USD",
+        "margin_asset": "USDC",
+        "order_time_in_force": [
+          "GTC",
+          "IOC",
+          "FOK"
+        ],
+        "order_types": [
+          "LIMIT",
+          "MARKET",
+          "ALO"
+        ],
+        "market_hours": {
+          "friday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            },
+            {
+              "session": "weekend",
+              "open": "20:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "monday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "saturday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "23:59:59"
+            }
+          ],
+          "sunday": [
+            {
+              "session": "weekend",
+              "open": "00:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "thursday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tuesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ],
+          "tz": "America/New_York",
+          "wednesday": [
+            {
+              "session": "pre_market",
+              "open": "04:00:00",
+              "close": "09:30:00"
+            },
+            {
+              "session": "open",
+              "open": "09:30:00",
+              "close": "16:00:00"
+            },
+            {
+              "session": "post_market",
+              "open": "16:00:00",
+              "close": "19:59:59"
+            }
+          ]
+        },
+        "status": "INACTIVE",
+        "product_category": "EQUITY",
+        "open_interest_limits": {
+          "concentration_threshold": "10000000",
+          "max_participant_pct": 10
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818786+00:00",
+      "key": [
+        "gate",
+        "CYPH_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "funding_rate_indicative": "0",
+        "mark_price_round": "0.001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "50000",
+        "interest_rate": "0",
+        "index_price": "1.1632",
+        "order_price_round": "0.001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "CYPH_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.18",
+        "maintenance_rate": "0.02",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "99950000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0",
+        "last_price": "1.164",
+        "mark_price": "1.164",
+        "order_size_max": 1000000,
+        "funding_next_apply": 1796976000,
+        "short_users": 41,
+        "config_change_time": 1793847155,
+        "create_time": 1789722867,
+        "trade_size": 1217242,
+        "position_size": 16470,
+        "long_users": 25,
+        "quanto_multiplier": "1",
+        "funding_impact_value": "5000",
+        "leverage_max": "25",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "100000000",
+        "maker_fee_rate": "-0.000075",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 51866,
+        "orderbook_id": 72491208,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "suspend",
+        "launch_time": 1789725600,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.01",
+        "market_order_slip_ratio": "0.015",
+        "market_order_size_max": "800000",
+        "contract_type": "stocks"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818796+00:00",
+      "key": [
+        "okx",
+        "CYPH-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/en-eu/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "announcedSuspensionStart": "2026-12-11T01:00:00Z",
+        "nativeCatalogUnavailable": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818807+00:00",
+      "key": [
+        "okx",
+        "XCYPH-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/en-eu/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split",
+      "note": "CYPH1-for10 reverse split. Exact current native restriction or official announced suspension start already passed; source distinguishes observed halt from announced boundary. No cross-venue old/new units, fixed10x canonical multiplier, automatic resumption or cash-share merge. QFEX nativeinactive alone does not independently prove corporate-action cause.",
+      "official": {
+        "announcedSuspensionStart": "2026-12-11T01:00:00Z",
+        "nativeCatalogUnavailable": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818818+00:00",
+      "key": [
+        "okx",
+        "EQT-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "inventory.json;registry.json",
+      "note": "New exact consumer/registry key used generic equity ticker eligible without independently verified venue units. Retain existing equity classification but scope exact product; native OKX TLS unavailable, no class/share-unit certification claim.",
+      "official": {
+        "nativeCatalogUnavailable": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818829+00:00",
+      "key": [
+        "okx",
+        "INTU-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "inventory.json;registry.json",
+      "note": "New exact consumer/registry key used generic equity ticker eligible without independently verified venue units. Retain existing equity classification but scope exact product; native OKX TLS unavailable, no class/share-unit certification claim.",
+      "official": {
+        "nativeCatalogUnavailable": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818840+00:00",
+      "key": [
+        "okx",
+        "MDB-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "inventory.json;registry.json",
+      "note": "New exact consumer/registry key used generic equity ticker eligible without independently verified venue units. Retain existing equity classification but scope exact product; native OKX TLS unavailable, no class/share-unit certification claim.",
+      "official": {
+        "nativeCatalogUnavailable": true
+      }
+    },
+    {
+      "reviewedAt": "2026-12-11T01:09:15.818850+00:00",
+      "key": [
+        "okx",
+        "SNPS-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "inventory.json;registry.json",
+      "note": "New exact consumer/registry key used generic equity ticker eligible without independently verified venue units. Retain existing equity classification but scope exact product; native OKX TLS unavailable, no class/share-unit certification claim.",
+      "official": {
+        "nativeCatalogUnavailable": true
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-10"
+  "lastUpdatedAt": "2026-12-11"
 }
