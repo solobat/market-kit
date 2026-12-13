@@ -141488,7 +141488,505 @@
         "effectiveAt": "2026-12-11T10:00:00Z",
         "currentNativeAbsent": true
       }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.147810+00:00",
+      "key": [
+        "bitget",
+        "RHESAYUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native exact wrapper limit_open; preserve Hermes ADR/share class and Reality unit boundary, not ordinary Paris shares or cash security.",
+      "official": {
+        "symbol": "RHESAYUSDT",
+        "category": "SPOT",
+        "baseCoin": "rHESAY",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Hermes International SA",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": null,
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1791538395860"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.147972+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI exact raw/UI forms. Independent EWY24/5 product, not Korean ordinary stocks or another ETF unit; not permanent delisting proof.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "157727.360840",
+          "dailyVolumeBase": "1105.36",
+          "dailyPriceChange": "0.348",
+          "dailyPriceChangePercentage": "0.0024",
+          "dailyLow": "136.528",
+          "dailyHigh": "142.963",
+          "lastPrice": "142.963",
+          "askPrice": "142.876",
+          "bidPrice": "142.812",
+          "markPrice": "142.922755855653",
+          "indexPrice": "142.922761592582",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797127200000,
+          "openInterest": "2074580.713899",
+          "openInterestBase": "14526.86",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.3114"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-0.0159"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0020"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-115.6876"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-0.0001"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0000"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0024"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.147983+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Native REDUCE_ONLY_OI exact raw/UI forms. Independent EWY24/5 product, not Korean ordinary stocks or another ETF unit; not permanent delisting proof.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "157727.360840",
+          "dailyVolumeBase": "1105.36",
+          "dailyPriceChange": "0.348",
+          "dailyPriceChangePercentage": "0.0024",
+          "dailyLow": "136.528",
+          "dailyHigh": "142.963",
+          "lastPrice": "142.963",
+          "askPrice": "142.876",
+          "bidPrice": "142.812",
+          "markPrice": "142.922755855653",
+          "indexPrice": "142.922761592582",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797127200000,
+          "openInterest": "2074580.713899",
+          "openInterestBase": "14526.86",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-0.3114"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-0.0159"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0020"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-115.6876"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-0.0001"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0000"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0024"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.147996+00:00",
+      "key": [
+        "gtrade",
+        "BTC1000/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native crypto-top-ladder product;1000 suffix is not evidence of1000tokens per unit. Remove unsupported1000 quantity/.001 price scaling and global ticker comparability. Neutral1 refers only this independent product. Selected collateral unknown; USD quote is not settlement. Group raw leverage bounds retained without assuming encoding or actual chosen leverage.",
+      "official": {
+        "pairIndex": 496,
+        "pair": {
+          "from": "BTC1000",
+          "to": "USD",
+          "spreadP": "0",
+          "groupIndex": "13",
+          "feeIndex": "14"
+        },
+        "group": {
+          "name": "crypto-top-ladder",
+          "minLeverage": "700000",
+          "maxLeverage": "1000000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.148007+00:00",
+      "key": [
+        "gtrade",
+        "ETH1000/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native crypto-top-ladder product;1000 suffix is not evidence of1000tokens per unit. Remove unsupported1000 quantity/.001 price scaling and global ticker comparability. Neutral1 refers only this independent product. Selected collateral unknown; USD quote is not settlement. Group raw leverage bounds retained without assuming encoding or actual chosen leverage.",
+      "official": {
+        "pairIndex": 497,
+        "pair": {
+          "from": "ETH1000",
+          "to": "USD",
+          "spreadP": "0",
+          "groupIndex": "13",
+          "feeIndex": "14"
+        },
+        "group": {
+          "name": "crypto-top-ladder",
+          "minLeverage": "700000",
+          "maxLeverage": "1000000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.148018+00:00",
+      "key": [
+        "gtrade",
+        "XRP1000/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native crypto-top-ladder product;1000 suffix is not evidence of1000tokens per unit. Remove unsupported1000 quantity/.001 price scaling and global ticker comparability. Neutral1 refers only this independent product. Selected collateral unknown; USD quote is not settlement. Group raw leverage bounds retained without assuming encoding or actual chosen leverage.",
+      "official": {
+        "pairIndex": 498,
+        "pair": {
+          "from": "XRP1000",
+          "to": "USD",
+          "spreadP": "0",
+          "groupIndex": "13",
+          "feeIndex": "14"
+        },
+        "group": {
+          "name": "crypto-top-ladder",
+          "minLeverage": "700000",
+          "maxLeverage": "1000000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.148032+00:00",
+      "key": [
+        "gtrade",
+        "BNB1000/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native crypto-top-ladder product;1000 suffix is not evidence of1000tokens per unit. Remove unsupported1000 quantity/.001 price scaling and global ticker comparability. Neutral1 refers only this independent product. Selected collateral unknown; USD quote is not settlement. Group raw leverage bounds retained without assuming encoding or actual chosen leverage.",
+      "official": {
+        "pairIndex": 499,
+        "pair": {
+          "from": "BNB1000",
+          "to": "USD",
+          "spreadP": "0",
+          "groupIndex": "13",
+          "feeIndex": "14"
+        },
+        "group": {
+          "name": "crypto-top-ladder",
+          "minLeverage": "700000",
+          "maxLeverage": "1000000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-13T01:06:45.148044+00:00",
+      "key": [
+        "gtrade",
+        "HYPE1000/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native crypto-top-ladder product;1000 suffix is not evidence of1000tokens per unit. Remove unsupported1000 quantity/.001 price scaling and global ticker comparability. Neutral1 refers only this independent product. Selected collateral unknown; USD quote is not settlement. Group raw leverage bounds retained without assuming encoding or actual chosen leverage.",
+      "official": {
+        "pairIndex": 500,
+        "pair": {
+          "from": "HYPE1000",
+          "to": "USD",
+          "spreadP": "100000000",
+          "groupIndex": "13",
+          "feeIndex": "14"
+        },
+        "group": {
+          "name": "crypto-top-ladder",
+          "minLeverage": "700000",
+          "maxLeverage": "1000000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-12"
+  "lastUpdatedAt": "2026-12-13"
 }

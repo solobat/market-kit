@@ -271,7 +271,7 @@ func (r *Registry) normalizeMarketOverrides(scaledAliases map[string]string) {
 				}
 			}
 		}
-		if canonicalBase, ok := scaledAliases[base]; ok {
+		if canonicalBase, ok := scaledAliases[base]; ok && item.UnitMultiplier <= 0 {
 			item.CanonicalSymbol = canonicalBase + "/" + quote
 		}
 		key := marketOverrideKey(item)

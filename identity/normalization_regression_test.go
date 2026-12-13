@@ -115,3 +115,13 @@ func TestBitgetBZStockNeverInheritsBrentCommodityIdentity(t *testing.T) {
 		t.Fatal(stock, oil)
 	}
 }
+
+func TestExplicitNeutralUnitsKeepProductDisplay(t *testing.T) {
+	reg := Registry{AssetAliases: []AssetAliasRule{{Canonical: "BTC", AssetClass: "crypto"}, {Canonical: "BTC1000", AssetClass: "crypto"}}, MarketOverrides: []MarketOverride{{Exchange: "gtrade", RawSymbol: "BTC1000/USD", MarketType: "perpetual", CanonicalSymbol: "BTC1000/USD", AssetClass: "crypto", AssetID: "crypto:gtrade:ladder:btc1000", UnderlyingID: "crypto:gtrade:ladder:btc1000", ComparisonKey: "crypto:gtrade:ladder:btc1000/USD", ComparisonStatus: ComparisonAmbiguous, UnitMultiplier: 1, UnitAlias: "BTC1000"}}}
+	reg.Normalize()
+	reg.Normalize()
+	m := NewResolver(reg).Resolve(ResolveRequest{Exchange: "gtrade", Symbol: "BTC1000/USD", MarketTypeHint: "perpetual"}).Market
+	if m == nil || m.CanonicalSymbol != "BTC1000/USD" || m.UnitMultiplier != 1 || m.AssetID != "crypto:gtrade:ladder:btc1000" {
+		t.Fatal(m)
+	}
+}

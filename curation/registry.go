@@ -8,7 +8,7 @@ import (
 	"github.com/solobat/market-kit/identity"
 )
 
-const GeneratedRegistryVersion = 18
+const GeneratedRegistryVersion = 19
 
 var (
 	stableAssets = map[string]bool{
@@ -121,7 +121,7 @@ func BuildGeneratedRegistry(items []discovery.ImportedMarket) identity.Registry 
 			baseClass = "unknown"
 		}
 		if !forex && !gateIndex && !bitgetRWA {
-			if !collisionSet[base] && !delisted {
+			if !collisionSet[base] && !delisted && !isGTradeLadder(exchange, marketType, symbol) {
 				ensureAsset(assets, base, baseClass)
 			}
 			ensureAsset(assets, quote, classifyGeneratedAsset(item, quote))
@@ -279,6 +279,7 @@ func BuildGeneratedRegistry(items []discovery.ImportedMarket) identity.Registry 
 			override.SettlementAsset = ""
 			override.ContractType += "_unverified"
 		}
+		guardGTradeLadder(&override)
 		overrides[overrideKey(override)] = override
 	}
 

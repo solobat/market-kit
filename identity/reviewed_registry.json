@@ -24048,9 +24048,12 @@
       "asset_id": "equity:bitget:reality:rhesayusdt",
       "underlying_id": "equity:bitget:reality:rhesayusdt",
       "comparison_key": "equity:bitget:reality:rhesayusdt/USDT",
-      "comparison_status": "ambiguous",
-      "contract_type": "reality_stock_token",
-      "unit_multiplier": 1
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_reality_stock_token",
+      "unit_multiplier": 1,
+      "unit_alias": "RHESAY",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "canonical_symbol": "HESM/USDT",
@@ -56285,17 +56288,32 @@
       "settlement_asset": "USD"
     },
     {
+      "canonical_symbol": "EWY_24_5/USD",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USD",
+      "exchange": "extended",
+      "raw_symbol": "EWY_24_5-USD",
+      "market_type": "perpetual",
+      "asset_id": "equity:extended:restricted:ewy_24_5-usd",
+      "underlying_id": "equity:extended:restricted:ewy_24_5-usd",
+      "comparison_key": "equity:extended:restricted:ewy_24_5-usd/USD",
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_perpetual"
+    },
+    {
       "exchange": "extended",
       "raw_symbol": "EWY_24_5/USD",
       "market_type": "perpetual",
       "canonical_symbol": "EWY_24_5/USD",
       "asset_class": "rwa_stock",
-      "asset_id": "equity:ticker:ewy_24_5",
-      "underlying_id": "equity:ticker:ewy_24_5",
-      "comparison_key": "equity:ticker:ewy_24_5/USD",
-      "comparison_status": "eligible",
+      "asset_id": "equity:extended:restricted:ewy_24_5-usd",
+      "underlying_id": "equity:extended:restricted:ewy_24_5-usd",
+      "comparison_key": "equity:extended:restricted:ewy_24_5-usd/USD",
+      "comparison_status": "prohibited",
       "instrument_kind": "equity_perpetual",
-      "settlement_asset": "USD"
+      "settlement_asset": "USD",
+      "contract_type": "restricted_perpetual"
     },
     {
       "exchange": "extended",
@@ -61989,6 +62007,42 @@
       "contract_type": "multi_collateral_cfd"
     },
     {
+      "canonical_symbol": "BNB1000/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "BNB1000",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "BNB1000/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:ladder:bnb1000",
+      "underlying_id": "crypto:gtrade:ladder:bnb1000",
+      "comparison_key": "crypto:gtrade:ladder:bnb1000/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
+    },
+    {
+      "canonical_symbol": "BTC1000/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "BTC1000",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "BTC1000/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:ladder:btc1000",
+      "underlying_id": "crypto:gtrade:ladder:btc1000",
+      "comparison_key": "crypto:gtrade:ladder:btc1000/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
+    },
+    {
       "exchange": "gtrade",
       "raw_symbol": "CAD/CHF",
       "market_type": "perpetual",
@@ -62040,6 +62094,24 @@
       "instrument_kind": "crypto_cfd",
       "contract_type": "multi_collateral_cfd",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "ETH1000/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "ETH1000",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "ETH1000/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:ladder:eth1000",
+      "underlying_id": "crypto:gtrade:ladder:eth1000",
+      "comparison_key": "crypto:gtrade:ladder:eth1000/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
     },
     {
       "exchange": "gtrade",
@@ -62287,6 +62359,24 @@
       "comparison_status": "eligible",
       "instrument_kind": "commodity_perpetual",
       "settlement_asset": "USD"
+    },
+    {
+      "canonical_symbol": "HYPE1000/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "HYPE1000",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "HYPE1000/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:ladder:hype1000",
+      "underlying_id": "crypto:gtrade:ladder:hype1000",
+      "comparison_key": "crypto:gtrade:ladder:hype1000/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
     },
     {
       "exchange": "gtrade",
@@ -62601,6 +62691,24 @@
       "comparison_status": "eligible",
       "instrument_kind": "commodity_perpetual",
       "settlement_asset": "USD"
+    },
+    {
+      "canonical_symbol": "XRP1000/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "XRP1000",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "XRP1000/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:ladder:xrp1000",
+      "underlying_id": "crypto:gtrade:ladder:xrp1000",
+      "comparison_key": "crypto:gtrade:ladder:xrp1000/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
     },
     {
       "canonical_symbol": "HXMR/USDC",
