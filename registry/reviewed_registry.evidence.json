@@ -142334,7 +142334,1676 @@
           "deployerFeeScale": "1.0"
         }
       }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895587+00:00",
+      "key": [
+        "binance",
+        "MOVRUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "MOVRUSDT",
+        "pair": "MOVRUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797238800000,
+        "onboardDate": 1703593800000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "MOVR",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 6,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Layer-1",
+          "Crypto"
+        ],
+        "triggerProtect": "0.1500",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.15",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.000100",
+            "minPrice": "0.000100",
+            "maxPrice": "200"
+          },
+          {
+            "stepSize": "0.01",
+            "maxQty": "500000",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "maxQty": "70000",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.8500",
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.1500",
+            "multiplierDecimal": "4"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895608+00:00",
+      "key": [
+        "binance",
+        "HEIUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "HEIUSDT",
+        "pair": "HEIUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797238800000,
+        "onboardDate": 1739437200000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "HEI",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 6,
+        "quantityPrecision": 1,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Infrastructure",
+          "Crypto"
+        ],
+        "triggerProtect": "0.1500",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.15",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.000010",
+            "tickSize": "0.000010",
+            "maxPrice": "200"
+          },
+          {
+            "minQty": "0.1",
+            "maxQty": "3000000",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.1"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.1",
+            "minQty": "0.1",
+            "maxQty": "700000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.1500",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.8500",
+            "multiplierDecimal": "4"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895621+00:00",
+      "key": [
+        "aster",
+        "ASTEROIDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "ASTEROIDUSDT",
+        "filters": [
+          {
+            "minPrice": "0.00000001",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00000001"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1200000000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "10000000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9000",
+            "multiplierUp": "1.1000",
+            "ltMultiplierDown": "0.9000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.1000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1776521622031,
+        "pair": "ASTEROIDUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797238800000,
+        "onboardDate": 1776528000000,
+        "status": "SETTLING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "ASTEROID",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 8,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "name": "",
+        "channel": "{}",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "1000.00",
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.1000",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.10"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895634+00:00",
+      "key": [
+        "aster",
+        "METAUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "METAUSDT",
+        "filters": [
+          {
+            "minPrice": "0.010000",
+            "maxPrice": "3000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.010000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "4000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "700",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9800",
+            "multiplierUp": "1.0200",
+            "ltMultiplierDown": "0.9800",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0200"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1752581217203,
+        "pair": "METAUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1752562800000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "META",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 6,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Meta",
+          "Stock",
+          "Facebook",
+          "脸书",
+          "股票",
+          "臉書",
+          "股票"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0200",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.02"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895651+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895663+00:00",
+      "key": [
+        "aster",
+        "METAUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "METAUSD1",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "4000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "700",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1790222225962,
+        "pair": "METAUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1790233200000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "META",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "AOS2",
+          "USD1-RWA"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Meta",
+          "Stock",
+          "Facebook",
+          "脸书",
+          "股票",
+          "臉書",
+          "股票"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895680+00:00",
+      "key": [
+        "bitget",
+        "RHESAYUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbol": "RHESAYUSDT",
+        "category": "SPOT",
+        "baseCoin": "rHESAY",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Hermes International SA",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": null,
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797260192860"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895692+00:00",
+      "key": [
+        "popdex",
+        "BCHUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "20046",
+        "symbol": "BCHUSDT",
+        "baseToken": "BCH",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.01",
+        "maxQty": "5400",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffffd",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "40046",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0001000000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "50046",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Crypto"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895705+00:00",
+      "key": [
+        "popdex",
+        "INJUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "20047",
+        "symbol": "INJUSDT",
+        "baseToken": "INJ",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.001",
+        "lotSize": "0.1",
+        "minQty": "1",
+        "maxQty": "190000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "3",
+        "baseTokenPrecision": "1",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffffd",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "40047",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0001000000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "50047",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Crypto"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895716+00:00",
+      "key": [
+        "popdex",
+        "ASTERUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "20048",
+        "symbol": "ASTERUSDT",
+        "baseToken": "ASTER",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.0001",
+        "lotSize": "1",
+        "minQty": "10",
+        "maxQty": "2500000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "4",
+        "baseTokenPrecision": "0",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffffd",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "40048",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0001000000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "50048",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Crypto"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895728+00:00",
+      "key": [
+        "popdex",
+        "FARTCOINUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "20049",
+        "symbol": "FARTCOINUSDT",
+        "baseToken": "FARTCOIN",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.00001",
+        "lotSize": "1",
+        "minQty": "100",
+        "maxQty": "17000000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "5",
+        "baseTokenPrecision": "0",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffffd",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "40049",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0001000000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "50049",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Crypto"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895740+00:00",
+      "key": [
+        "popdex",
+        "BEUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21148",
+        "symbol": "BEUSDT",
+        "baseToken": "BE",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.01",
+        "maxQty": "4900",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41148",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51148",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895752+00:00",
+      "key": [
+        "popdex",
+        "CRWVUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21149",
+        "symbol": "CRWVUSDT",
+        "baseToken": "CRWV",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.1",
+        "maxQty": "21000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41149",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51149",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895763+00:00",
+      "key": [
+        "popdex",
+        "KIOXIAUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21150",
+        "symbol": "KIOXIAUSDT",
+        "baseToken": "KIOXIA",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.01",
+        "maxQty": "16000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41150",
+        "defaultLeverage": "5",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51150",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895775+00:00",
+      "key": [
+        "popdex",
+        "KORUUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21151",
+        "symbol": "KORUUSDT",
+        "baseToken": "KORU",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.001",
+        "lotSize": "0.1",
+        "minQty": "0.1",
+        "maxQty": "130000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "3",
+        "baseTokenPrecision": "1",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41151",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51151",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895787+00:00",
+      "key": [
+        "popdex",
+        "LITEUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21152",
+        "symbol": "LITEUSDT",
+        "baseToken": "LITE",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.01",
+        "maxQty": "1700",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41152",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51152",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895799+00:00",
+      "key": [
+        "popdex",
+        "MRVLUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21153",
+        "symbol": "MRVLUSDT",
+        "baseToken": "MRVL",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.01",
+        "maxQty": "6600",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41153",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51153",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895811+00:00",
+      "key": [
+        "popdex",
+        "SNXXUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21154",
+        "symbol": "SNXXUSDT",
+        "baseToken": "SNXX",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.001",
+        "lotSize": "0.1",
+        "minQty": "0.1",
+        "maxQty": "56000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "3",
+        "baseTokenPrecision": "1",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41154",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51154",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895823+00:00",
+      "key": [
+        "popdex",
+        "SOXSUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21155",
+        "symbol": "SOXSUSDT",
+        "baseToken": "SOXS",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.1",
+        "maxQty": "21000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41155",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51155",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895835+00:00",
+      "key": [
+        "popdex",
+        "SQQQUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21156",
+        "symbol": "SQQQUSDT",
+        "baseToken": "SQQQ",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.1",
+        "maxQty": "22000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41156",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51156",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895846+00:00",
+      "key": [
+        "popdex",
+        "TQQQUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.popdex.xyz/api/v1/config/symbols?category=Futures",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "symbolId": "21157",
+        "symbol": "TQQQUSDT",
+        "baseToken": "TQQQ",
+        "baseTokenId": "0",
+        "quoteToken": "USDT",
+        "quoteTokenId": "1",
+        "category": "Futures",
+        "status": "Trading",
+        "settlementToken": "USDT",
+        "settlementTokenId": "1",
+        "tickSize": "0.01",
+        "lotSize": "0.01",
+        "minQty": "0.1",
+        "maxQty": "21000",
+        "minNotional": "10",
+        "maxNotional": "1000000",
+        "pricePrecision": "2",
+        "baseTokenPrecision": "2",
+        "quoteTokenPrecision": "6",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "feeAccount": "0xf56ab6cfd114d2d0765bd85746871246a9ff53b3",
+        "insuranceFundAccount": "0xfffffffffffffffffffffffffffffffffffffff7",
+        "pnlAccount": "0x000000000000000000000000000000000000eeee",
+        "fundingInterval": "1",
+        "indexPriceId": "41157",
+        "defaultLeverage": "20",
+        "fundingBaseRate": "0.0000500000",
+        "fundingCap": "0.0225000000",
+        "fundingFloor": "-0.0225000000",
+        "fundingPriceClamp": "0.0005000000",
+        "markPriceId": "51157",
+        "tradingOpenTime": "1797235200000",
+        "settlementTime": null,
+        "delistTime": null,
+        "delistTwapPrice": null,
+        "assetClass": "Rwa"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895858+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "76.866420",
+          "dailyVolumeBase": "0.54",
+          "dailyPriceChange": "-0.777",
+          "dailyPriceChangePercentage": "-0.0054",
+          "dailyLow": "141.856",
+          "dailyHigh": "142.633",
+          "lastPrice": "141.856",
+          "askPrice": "122.593838658861",
+          "bidPrice": "122.593838658861",
+          "markPrice": "122.593838658861",
+          "indexPrice": "122.825164099253",
+          "fundingRate": "-0.002786",
+          "nextFundingRate": 1797300000000,
+          "openInterest": "1782671.601468",
+          "openInterestBase": "14538.40",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0092"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0133"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0196"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-2790.9058"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-50.7132"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-0.5346"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
+    },
+    {
+      "reviewedAt": "2026-12-15T01:09:24.895870+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact current native lifecycle state; retain independent product identity, class hint, quote/settlement and explicit units. Active trading does not certify cross-platform comparison or cash share equivalence.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "ACTIVE",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "76.866420",
+          "dailyVolumeBase": "0.54",
+          "dailyPriceChange": "-0.777",
+          "dailyPriceChangePercentage": "-0.0054",
+          "dailyLow": "141.856",
+          "dailyHigh": "142.633",
+          "lastPrice": "141.856",
+          "askPrice": "122.593838658861",
+          "bidPrice": "122.593838658861",
+          "markPrice": "122.593838658861",
+          "indexPrice": "122.825164099253",
+          "fundingRate": "-0.002786",
+          "nextFundingRate": 1797300000000,
+          "openInterest": "1782671.601468",
+          "openInterestBase": "14538.40",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0092"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0133"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0196"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-2790.9058"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-50.7132"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-0.5346"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-14"
+  "lastUpdatedAt": "2026-12-15"
 }
