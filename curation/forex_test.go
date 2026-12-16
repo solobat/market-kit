@@ -60,3 +60,15 @@ func TestBybitNativeForexOutranksGenericStock(t *testing.T) {
 		}
 	}
 }
+
+func TestBinanceNativeFXOutranksTradfiStockHint(t *testing.T) {
+	row := discovery.ImportedMarket{PlatformID: "binance", VenueType: "cex", MarketType: "perpetual", Symbol: "EURUSDUSDC", BaseAsset: "EURUSD", QuoteAsset: "USDC", AssetClassHint: "equity", InstrumentMetadata: &discovery.InstrumentMetadata{Source: "binance", SourceURL: "https://fapi.binance.com/fapi/v1/exchangeInfo", SymbolType: "FX", ContractType: "TRADIFI_PERPETUAL", SettlementAsset: "USDC", NativeTradingStatus: "PENDING_TRADING"}}
+	got := identity.NewResolver(BuildGeneratedRegistry([]discovery.ImportedMarket{row})).Resolve(identity.ResolveRequest{Exchange: "binance", Symbol: row.Symbol, MarketTypeHint: "perpetual"}).Market
+	if got == nil || got.AssetClass != "unknown" || got.InstrumentKind != "fx_perpetual" || got.ComparisonStatus != identity.ComparisonProhibited || got.SettlementAsset != "USDC" || got.ExpiryAtMs != 0 {
+		t.Fatalf("native FX boundary: %+v", got)
+	}
+	row.InstrumentMetadata.Source = "consumer"
+	if isForexMarket(row) {
+		t.Fatal("consumer FX accepted as official")
+	}
+}

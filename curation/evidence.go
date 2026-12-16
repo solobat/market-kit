@@ -95,6 +95,9 @@ func isForexMarket(row discovery.ImportedMarket) bool {
 	switch strings.ToLower(strings.TrimSpace(row.PlatformID)) {
 	case "gtrade":
 		return group == "forex" || group == "forex-minor" || group == "forex-exotic"
+	case "binance":
+		m := row.InstrumentMetadata
+		return normalizeGeneratedMarketType(row.MarketType) == "perpetual" && m != nil && m.Source == "binance" && strings.SplitN(m.SourceURL, "?", 2)[0] == "https://fapi.binance.com/fapi/v1/exchangeInfo" && strings.EqualFold(m.ContractType, "TRADIFI_PERPETUAL") && strings.EqualFold(m.SymbolType, "FX")
 	case "bybit":
 		m := row.InstrumentMetadata
 		return normalizeGeneratedMarketType(row.MarketType) == "perpetual" && m != nil && m.Source == "bybit" && strings.EqualFold(m.ContractType, "LinearPerpetual") && strings.EqualFold(m.SymbolType, "forex")

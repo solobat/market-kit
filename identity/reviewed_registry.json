@@ -573,6 +573,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "DIS/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "aster",
+      "raw_symbol": "DISUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:aster:pre-settle:disusdt",
+      "underlying_id": "equity:aster:pre-settle:disusdt",
+      "comparison_key": "equity:aster:pre-settle:disusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pre_settlement_perpetual"
+    },
+    {
       "exchange": "aster",
       "raw_symbol": "DUSDT",
       "market_type": "perpetual",
@@ -1263,9 +1277,9 @@
       "asset_id": "equity:aster:pre-settle:strcusdt",
       "underlying_id": "equity:aster:pre-settle:strcusdt",
       "comparison_key": "equity:aster:pre-settle:strcusdt/USDT",
-      "comparison_status": "ambiguous",
+      "comparison_status": "prohibited",
       "instrument_kind": "equity_perpetual",
-      "contract_type": "equity_perpetual",
+      "contract_type": "pre_settlement_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1,
       "unit_alias": "STRC",
@@ -2554,6 +2568,20 @@
       "contract_type": "tradifi_perpetual"
     },
     {
+      "canonical_symbol": "EURUSD/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "fx_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "binance",
+      "raw_symbol": "EURUSDUSDC",
+      "market_type": "perpetual",
+      "asset_id": "fx:binance:prelaunch:eurusdusdc",
+      "underlying_id": "fx:binance:prelaunch:eurusdusdc",
+      "comparison_key": "fx:binance:prelaunch:eurusdusdc/USDC",
+      "comparison_status": "prohibited",
+      "contract_type": "prelaunch_tradifi_perpetual"
+    },
+    {
       "exchange": "binance",
       "raw_symbol": "FIOUSDT",
       "market_type": "perpetual",
@@ -2743,6 +2771,20 @@
       "contract_type": "prelaunch_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "GBPUSD/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "fx_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "binance",
+      "raw_symbol": "GBPUSDUSDC",
+      "market_type": "perpetual",
+      "asset_id": "fx:binance:prelaunch:gbpusdusdc",
+      "underlying_id": "fx:binance:prelaunch:gbpusdusdc",
+      "comparison_key": "fx:binance:prelaunch:gbpusdusdc/USDC",
+      "comparison_status": "prohibited",
+      "contract_type": "prelaunch_tradifi_perpetual"
     },
     {
       "exchange": "binance",
@@ -4213,6 +4255,20 @@
       "contract_type": "settling_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "USDJPY/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "fx_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "binance",
+      "raw_symbol": "USDJPYUSDC",
+      "market_type": "perpetual",
+      "asset_id": "fx:binance:prelaunch:usdjpyusdc",
+      "underlying_id": "fx:binance:prelaunch:usdjpyusdc",
+      "comparison_key": "fx:binance:prelaunch:usdjpyusdc/USDC",
+      "comparison_status": "prohibited",
+      "contract_type": "prelaunch_tradifi_perpetual"
     },
     {
       "exchange": "binance",
@@ -54455,6 +54511,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "NATGAS/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "commodity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "NATGASUSDT",
+      "market_type": "perpetual",
+      "asset_id": "commodity:bybit:unit-review:natgasusdt",
+      "underlying_id": "commodity:bybit:unit-review:natgasusdt",
+      "comparison_key": "commodity:bybit:unit-review:natgasusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "commodity_perpetual"
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "NMRUSDT",
       "market_type": "perpetual",
@@ -55250,6 +55320,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "XCU/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "commodity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XCUUSDT",
+      "market_type": "perpetual",
+      "asset_id": "commodity:bybit:unit-review:xcuusdt",
+      "underlying_id": "commodity:bybit:unit-review:xcuusdt",
+      "comparison_key": "commodity:bybit:unit-review:xcuusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "commodity_perpetual"
+    },
+    {
       "exchange": "bybit",
       "raw_symbol": "XLIUSDT",
       "market_type": "perpetual",
@@ -55263,6 +55347,34 @@
       "contract_type": "linear_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "XPD/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "commodity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XPDUSDT",
+      "market_type": "perpetual",
+      "asset_id": "commodity:bybit:unit-review:xpdusdt",
+      "underlying_id": "commodity:bybit:unit-review:xpdusdt",
+      "comparison_key": "commodity:bybit:unit-review:xpdusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "commodity_perpetual"
+    },
+    {
+      "canonical_symbol": "XPT/USDT",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "commodity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "bybit",
+      "raw_symbol": "XPTUSDT",
+      "market_type": "perpetual",
+      "asset_id": "commodity:bybit:unit-review:xptusdt",
+      "underlying_id": "commodity:bybit:unit-review:xptusdt",
+      "comparison_key": "commodity:bybit:unit-review:xptusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "commodity_perpetual"
     },
     {
       "exchange": "bybit",
@@ -56770,6 +56882,34 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "LYN/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USD",
+      "exchange": "extended",
+      "raw_symbol": "LYN-USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:extended:restricted:lyn-usd",
+      "underlying_id": "crypto:extended:restricted:lyn-usd",
+      "comparison_key": "crypto:extended:restricted:lyn-usd/USD",
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_perpetual"
+    },
+    {
+      "canonical_symbol": "LYN/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USD",
+      "exchange": "extended",
+      "raw_symbol": "LYN/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:extended:restricted:lyn-usd",
+      "underlying_id": "crypto:extended:restricted:lyn-usd",
+      "comparison_key": "crypto:extended:restricted:lyn-usd/USD",
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_perpetual"
+    },
+    {
       "exchange": "extended",
       "raw_symbol": "LYTE-USD",
       "market_type": "perpetual",
@@ -57148,6 +57288,34 @@
       "comparison_status": "eligible",
       "instrument_kind": "equity_perpetual",
       "settlement_asset": "USD"
+    },
+    {
+      "canonical_symbol": "PNUT/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USD",
+      "exchange": "extended",
+      "raw_symbol": "PNUT-USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:extended:restricted:pnut-usd",
+      "underlying_id": "crypto:extended:restricted:pnut-usd",
+      "comparison_key": "crypto:extended:restricted:pnut-usd/USD",
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_perpetual"
+    },
+    {
+      "canonical_symbol": "PNUT/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USD",
+      "exchange": "extended",
+      "raw_symbol": "PNUT/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:extended:restricted:pnut-usd",
+      "underlying_id": "crypto:extended:restricted:pnut-usd",
+      "comparison_key": "crypto:extended:restricted:pnut-usd/USD",
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_perpetual"
     },
     {
       "exchange": "extended",
@@ -61227,6 +61395,34 @@
       "contract_type": "gmx_multi_pool_perpetual_unverified"
     },
     {
+      "canonical_symbol": "EWY/USD",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "EWY/USD",
+      "market_type": "perpetual",
+      "asset_id": "equity:gmx:unit-review:ewy",
+      "underlying_id": "equity:gmx:unit-review:ewy",
+      "comparison_key": "equity:gmx:unit-review:ewy/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "rwa_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "XPD/USD",
+      "asset_class": "rwa_commodity",
+      "instrument_kind": "commodity_perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "PALLADIUM/USD",
+      "market_type": "perpetual",
+      "asset_id": "commodity:gmx:unit-review:palladium",
+      "underlying_id": "commodity:gmx:unit-review:palladium",
+      "comparison_key": "commodity:gmx:unit-review:palladium/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "rwa_perpetual_unverified"
+    },
+    {
       "canonical_symbol": "PLATINUM/USD",
       "asset_class": "rwa_commodity",
       "instrument_kind": "commodity_perpetual",
@@ -61267,6 +61463,20 @@
       "comparison_key": "crypto:gmx:42161:pool-agnostic:uni/USD",
       "comparison_status": "ambiguous",
       "contract_type": "gmx_multi_pool_perpetual_unverified"
+    },
+    {
+      "canonical_symbol": "US100/USD",
+      "asset_class": "unknown",
+      "instrument_kind": "index_perpetual",
+      "settlement_asset": "",
+      "exchange": "gmx",
+      "raw_symbol": "US100/USD",
+      "market_type": "perpetual",
+      "asset_id": "index:gmx:unit-review:us100",
+      "underlying_id": "index:gmx:unit-review:us100",
+      "comparison_key": "index:gmx:unit-review:us100/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "rwa_perpetual_unverified"
     },
     {
       "canonical_symbol": "VVV/USD",

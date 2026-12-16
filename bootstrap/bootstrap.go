@@ -306,6 +306,7 @@ func fetchBinance(ctx context.Context, client *http.Client) ([]discovery.Importe
 		metadata.ObservedAt = seenAt
 		metadata.NativeTradingStatus = item.Status
 		metadata.ContractType = item.ContractType
+		metadata.SymbolType = item.UnderlyingType
 		metadata.SettlementAsset = item.MarginAsset
 		quarter := strings.TrimSuffix(strings.ToUpper(item.ContractType), "_DELIVERING")
 		if quarter == "CURRENT_QUARTER" || quarter == "NEXT_QUARTER" {
@@ -402,6 +403,9 @@ func binanceFuturesClassification(contractType string, underlyingType string, un
 	}
 
 	switch {
+	case underlyingType == "FX":
+		assetClassHint = "unknown"
+		underlyingCategory = "fx"
 	case strings.Contains(contractType, "TRADIFI"), underlyingType == "EQUITY", containsFold(subTypes, "TradFi"):
 		assetClassHint = "equity"
 		underlyingCategory = "equity"

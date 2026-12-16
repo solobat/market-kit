@@ -8,7 +8,7 @@ import (
 	"github.com/solobat/market-kit/identity"
 )
 
-const GeneratedRegistryVersion = 19
+const GeneratedRegistryVersion = 20
 
 var (
 	stableAssets = map[string]bool{
