@@ -145328,7 +145328,1746 @@
         "netRateLong": "-808281922525163029019574664790",
         "netRateShort": "168244313524013925220621104000"
       }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.494962+00:00",
+      "key": [
+        "binance",
+        "PNUTUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "PNUTUSDT",
+        "pair": "PNUTUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797420600000,
+        "onboardDate": 1731328200000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "PNUT",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Meme",
+          "Crypto"
+        ],
+        "triggerProtect": "0.1500",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.15",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.0000100",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.0000100",
+            "maxPrice": "200"
+          },
+          {
+            "stepSize": "1",
+            "maxQty": "13000000",
+            "minQty": "1",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000000",
+            "minQty": "1",
+            "stepSize": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.8500",
+            "multiplierUp": "1.1500"
+          },
+          {
+            "positionControlSide": "BOTH",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.494986+00:00",
+      "key": [
+        "binance",
+        "PNUTUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "PNUTUSDC",
+        "pair": "PNUTUSDC",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797420600000,
+        "onboardDate": 1741341600000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "PNUT",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "USDC",
+          "Crypto"
+        ],
+        "triggerProtect": "0.3000",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.30",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100",
+            "maxPrice": "200",
+            "minPrice": "0.0000100"
+          },
+          {
+            "minQty": "1",
+            "filterType": "LOT_SIZE",
+            "stepSize": "1",
+            "maxQty": "13000000"
+          },
+          {
+            "stepSize": "1",
+            "minQty": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.7000",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.3000"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "BOTH"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.494999+00:00",
+      "key": [
+        "binance",
+        "TSMCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "TSMCUSDT",
+        "pair": "TSMCUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797474600000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "TSMC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "22000"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "7500",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495012+00:00",
+      "key": [
+        "binance",
+        "JDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "JDUSDT",
+        "pair": "JDUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797474900000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "JD",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "HK_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "120000",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "40000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495025+00:00",
+      "key": [
+        "binance",
+        "RBLXUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "RBLXUSDT",
+        "pair": "RBLXUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797499800000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "RBLX",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "maxPrice": "20000",
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "25000",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "8500",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495037+00:00",
+      "key": [
+        "binance",
+        "FTNTUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "FTNTUSDT",
+        "pair": "FTNTUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797500100000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "FTNT",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "8300"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2700",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495049+00:00",
+      "key": [
+        "binance",
+        "IVVUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive status. HK_EQUITY JD and TW_EQUITY TSMC remain independent venue products, no US ADR/share-ratio equivalence. Perpetual delivery sentinel not expiry; no spot status propagation.",
+      "official": {
+        "symbol": "IVVUSDT",
+        "pair": "IVVUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797500400000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "IVV",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01000",
+            "tickSize": "0.01000",
+            "maxPrice": "20000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "maxQty": "650",
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495061+00:00",
+      "key": [
+        "aster",
+        "LYNUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native exact lifecycle phase; restoring trading retains independent ambiguous share-unit identity. Generic COIN does not certify issuer/share units.",
+      "official": {
+        "symbol": "LYNUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "12000000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1200000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.3000",
+            "multiplierUp": "1.7000",
+            "ltMultiplierDown": "0.9000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.1000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1759745946228,
+        "pair": "LYNUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797411600000,
+        "onboardDate": 1759734000000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "LYN",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "name": "",
+        "channel": "{}",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "1000.00",
+        "tags": [],
+        "settlePlan": 1797411600000,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.50"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495074+00:00",
+      "key": [
+        "aster",
+        "GUAUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native exact lifecycle phase; restoring trading retains independent ambiguous share-unit identity. Generic COIN does not certify issuer/share units.",
+      "official": {
+        "symbol": "GUAUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "8000000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "800000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.7000",
+            "multiplierUp": "1.3000",
+            "ltMultiplierDown": "0.8000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.2000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1764767253266,
+        "pair": "GUAUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797411600000,
+        "onboardDate": 1764770400000,
+        "status": "SETTLING",
+        "maintMarginPercent": "12.5000",
+        "requiredMarginPercent": "25.0000",
+        "baseAsset": "GUA",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "name": "",
+        "channel": "",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "1000.00",
+        "tags": [],
+        "settlePlan": 1797411600000,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495086+00:00",
+      "key": [
+        "aster",
+        "PNUTUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native exact lifecycle phase; restoring trading retains independent ambiguous share-unit identity. Generic COIN does not certify issuer/share units.",
+      "official": {
+        "symbol": "PNUTUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "13000000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1300000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.1000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1767958123476,
+        "pair": "PNUTUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797411600000,
+        "onboardDate": 1767967200000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "PNUT",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "name": "",
+        "channel": "",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "1000.00",
+        "tags": [],
+        "settlePlan": 1797411600000,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495100+00:00",
+      "key": [
+        "aster",
+        "DISUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native exact lifecycle phase; restoring trading retains independent ambiguous share-unit identity. Generic COIN does not certify issuer/share units.",
+      "official": {
+        "symbol": "DISUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "20000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1779717331530,
+        "pair": "DISUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1779721200000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "DIS",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Disney",
+          "Stock",
+          "股票",
+          "迪士尼",
+          "迪士",
+          "股票",
+          "迪士尼",
+          "迪"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495113+00:00",
+      "key": [
+        "aster",
+        "CRMUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native exact lifecycle phase; restoring trading retains independent ambiguous share-unit identity. Generic COIN does not certify issuer/share units.",
+      "official": {
+        "symbol": "CRMUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1781281394457,
+        "pair": "CRMUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1781533800000,
+        "status": "PRE_SETTLE",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "CRM",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Salesforce",
+          "Stock",
+          "股票",
+          "Salesforce",
+          "销售云",
+          "股票",
+          "Salesforce",
+          "銷售雲"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495126+00:00",
+      "key": [
+        "extended",
+        "LYN-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact DELISTED, no inferred expiry timestamp or global asset retirement.",
+      "official": {
+        "name": "LYN-USD",
+        "type": "PERPETUAL",
+        "uiName": "LYN-USD",
+        "category": "Crypto",
+        "subCategory": "DeFi",
+        "assetName": "LYN",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Everlyn AI",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "2350.069800",
+          "dailyVolumeBase": "479200",
+          "dailyPriceChange": "-0.003483",
+          "dailyPriceChangePercentage": "-0.5223",
+          "dailyLow": "0.003186",
+          "dailyHigh": "0.006695",
+          "lastPrice": "0.003186",
+          "askPrice": "0.00318631",
+          "bidPrice": "0.00318631",
+          "markPrice": "0.00318631",
+          "indexPrice": "0.00317508",
+          "fundingRate": "0.000075",
+          "nextFundingRate": 1797469200000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0003"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0084"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-5119427.1652"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-37872.2168"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-31.3010"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "1000",
+          "minOrderSizeChange": "100",
+          "minPriceChange": "0.000001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4c594e2d3000000000000000000000",
+          "syntheticResolution": 1,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784646261440
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495139+00:00",
+      "key": [
+        "extended",
+        "LYN/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact DELISTED, no inferred expiry timestamp or global asset retirement.",
+      "official": {
+        "name": "LYN-USD",
+        "type": "PERPETUAL",
+        "uiName": "LYN-USD",
+        "category": "Crypto",
+        "subCategory": "DeFi",
+        "assetName": "LYN",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Everlyn AI",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "2350.069800",
+          "dailyVolumeBase": "479200",
+          "dailyPriceChange": "-0.003483",
+          "dailyPriceChangePercentage": "-0.5223",
+          "dailyLow": "0.003186",
+          "dailyHigh": "0.006695",
+          "lastPrice": "0.003186",
+          "askPrice": "0.00318631",
+          "bidPrice": "0.00318631",
+          "markPrice": "0.00318631",
+          "indexPrice": "0.00317508",
+          "fundingRate": "0.000075",
+          "nextFundingRate": 1797469200000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0003"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0.0084"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-5119427.1652"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-37872.2168"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-31.3010"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "1000",
+          "minOrderSizeChange": "100",
+          "minPriceChange": "0.000001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4c594e2d3000000000000000000000",
+          "syntheticResolution": 1,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784646261440
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495151+00:00",
+      "key": [
+        "extended",
+        "PNUT-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact DELISTED, no inferred expiry timestamp or global asset retirement.",
+      "official": {
+        "name": "PNUT-USD",
+        "type": "PERPETUAL",
+        "uiName": "PNUT-USD",
+        "category": "Crypto",
+        "subCategory": "Meme",
+        "assetName": "PNUT",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Peanut the Squirrel",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "87.206524",
+          "dailyVolumeBase": "9200",
+          "dailyPriceChange": "0.000000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.009478",
+          "dailyHigh": "0.009478",
+          "lastPrice": "0.009478",
+          "askPrice": "0.00947897",
+          "bidPrice": "0.00947897",
+          "markPrice": "0.00947897",
+          "indexPrice": "0.00938304",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797469200000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0022"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-361617.6502"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "1000",
+          "minOrderSizeChange": "100",
+          "minPriceChange": "0.000001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x504e55542d30000000000000000000",
+          "syntheticResolution": 1,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784641406680
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495163+00:00",
+      "key": [
+        "extended",
+        "PNUT/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact DELISTED, no inferred expiry timestamp or global asset retirement.",
+      "official": {
+        "name": "PNUT-USD",
+        "type": "PERPETUAL",
+        "uiName": "PNUT-USD",
+        "category": "Crypto",
+        "subCategory": "Meme",
+        "assetName": "PNUT",
+        "assetPrecision": 0,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "Peanut the Squirrel",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "DELISTED",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "87.206524",
+          "dailyVolumeBase": "9200",
+          "dailyPriceChange": "0.000000",
+          "dailyPriceChangePercentage": "0.0000",
+          "dailyLow": "0.009478",
+          "dailyHigh": "0.009478",
+          "lastPrice": "0.009478",
+          "askPrice": "0.00947897",
+          "bidPrice": "0.00947897",
+          "markPrice": "0.00947897",
+          "indexPrice": "0.00938304",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797469200000,
+          "openInterest": "0.000000",
+          "openInterestBase": "0",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "0.0022"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-361617.6502"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "1000",
+          "minOrderSizeChange": "100",
+          "minPriceChange": "0.000001",
+          "maxMarketOrderValue": "50000",
+          "maxLimitOrderValue": "200000",
+          "maxPositionValue": "250000",
+          "maxLeverage": "5.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "500000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "250000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "750000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1250000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x504e55542d30000000000000000000",
+          "syntheticResolution": 1,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": false,
+        "referenceMarket": "null",
+        "createdAt": 1784641406680
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495175+00:00",
+      "key": [
+        "gate",
+        "ZIL_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+      "note": "Exact spot untradable excludes active comparison; no futures/other venue implication.",
+      "official": {
+        "id": "ZIL_USDT",
+        "base": "ZIL",
+        "base_name": "Zilliqa",
+        "quote": "USDT",
+        "quote_name": "Tether",
+        "trade_quotes": [],
+        "fee": "0.2",
+        "min_base_amount": "1",
+        "min_quote_amount": "3",
+        "max_quote_amount": "5000000",
+        "amount_precision": 0,
+        "precision": 7,
+        "trade_status": "untradable",
+        "sell_start": 0,
+        "buy_start": 0,
+        "type": "normal",
+        "trade_url": "https://www.gate.com/trade/ZIL_USDT",
+        "st_tag": false,
+        "up_rate": "0.4",
+        "down_rate": "0.4",
+        "slippage": "0.1",
+        "market_order_max_stock": "29855202",
+        "market_order_max_money": "100000"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495187+00:00",
+      "key": [
+        "hyperliquid",
+        "io:U",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Active native listing and independent unit review; do not retain stale delisted phase or infer equivalent cash shares/global ticker.",
+      "official": {
+        "dex": "io",
+        "market": {
+          "szDecimals": 2,
+          "name": "io:U",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-16T17:53:18.414708460",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-17T01:00:56.495199+00:00",
+      "key": [
+        "qfex",
+        "APP-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/md/contracts",
+      "note": "Current native perpetual directory corroborates active reference; preserve existing collateral evidence, separate issuer/share-unit verification still absent. No price-based equivalence.",
+      "official": {
+        "ticker_id": "APP-USD",
+        "base_currency": "APP",
+        "target_currency": "USD",
+        "last_price": "448.7",
+        "base_volume": "20.654",
+        "target_volume": "9199.84925",
+        "product_type": "Perpetual",
+        "open_interest": "39.316",
+        "open_interest_usd": "17640.062619530843",
+        "long_open_interest": "19.658",
+        "long_open_interest_usd": "8820.031309765422",
+        "short_open_interest": "19.658",
+        "short_open_interest_usd": "8820.031309765422",
+        "index_price": "448.67388899",
+        "index_currency": "USD",
+        "funding_rate": "0",
+        "funding_interval_minutes": 60,
+        "next_funding_rate": "0",
+        "next_funding_rate_timestamp": 1797469198
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-16"
+  "lastUpdatedAt": "2026-12-17"
 }
