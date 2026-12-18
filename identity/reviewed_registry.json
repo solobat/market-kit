@@ -554,8 +554,8 @@
       "asset_id": "crypto:aster:pre-settle:crmusdt",
       "underlying_id": "crypto:aster:pre-settle:crmusdt",
       "comparison_key": "crypto:aster:pre-settle:crmusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "pre_settlement_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "CSOPSKHYNIX2L/USDT",
@@ -2766,8 +2766,8 @@
       "asset_id": "equity:binance:prelaunch:ftntusdt",
       "underlying_id": "equity:binance:prelaunch:ftntusdt",
       "comparison_key": "equity:binance:prelaunch:ftntusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "prelaunch_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "exchange": "binance",
@@ -2885,6 +2885,20 @@
       "contract_type": "settling_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "GUA/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "GUAUSDT",
+      "market_type": "perpetual",
+      "asset_id": "crypto:binance:settling:guausdt",
+      "underlying_id": "crypto:binance:settling:guausdt",
+      "comparison_key": "crypto:binance:settling:guausdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "settling_perpetual"
     },
     {
       "exchange": "binance",
@@ -3148,8 +3162,8 @@
       "asset_id": "equity:binance:prelaunch:ivvusdt",
       "underlying_id": "equity:binance:prelaunch:ivvusdt",
       "comparison_key": "equity:binance:prelaunch:ivvusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "prelaunch_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "JD/USDT",
@@ -3162,8 +3176,8 @@
       "asset_id": "equity:binance:prelaunch:jdusdt",
       "underlying_id": "equity:binance:prelaunch:jdusdt",
       "comparison_key": "equity:binance:prelaunch:jdusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "prelaunch_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "JNJ/USDT",
@@ -3299,6 +3313,20 @@
       "contract_type": "settling_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "LYN/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "binance",
+      "raw_symbol": "LYNUSDT",
+      "market_type": "perpetual",
+      "asset_id": "crypto:binance:settling:lynusdt",
+      "underlying_id": "crypto:binance:settling:lynusdt",
+      "comparison_key": "crypto:binance:settling:lynusdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "settling_perpetual"
     },
     {
       "exchange": "binance",
@@ -3932,8 +3960,8 @@
       "asset_id": "equity:binance:prelaunch:rblxusdt",
       "underlying_id": "equity:binance:prelaunch:rblxusdt",
       "comparison_key": "equity:binance:prelaunch:rblxusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "prelaunch_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "exchange": "binance",
@@ -4378,8 +4406,8 @@
       "asset_id": "equity:binance:prelaunch:tsmcusdt",
       "underlying_id": "equity:binance:prelaunch:tsmcusdt",
       "comparison_key": "equity:binance:prelaunch:tsmcusdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "prelaunch_perpetual"
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "TTWOB/USDT",
@@ -12539,6 +12567,20 @@
       "contract_type": "reality_stock_token",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "BUG/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RBUGUSDT",
+      "market_type": "spot",
+      "asset_id": "equity:bitget:reality:rbugusdt",
+      "underlying_id": "equity:bitget:reality:rbugusdt",
+      "comparison_key": "equity:bitget:reality:rbugusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "reality_stock_token"
     },
     {
       "canonical_symbol": "BULL/USDT",
@@ -23945,6 +23987,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "HACK/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RHACKUSDT",
+      "market_type": "spot",
+      "asset_id": "equity:bitget:reality:rhackusdt",
+      "underlying_id": "equity:bitget:reality:rhackusdt",
+      "comparison_key": "equity:bitget:reality:rhackusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "reality_stock_token"
+    },
+    {
       "canonical_symbol": "HALO/USDT",
       "asset_class": "rwa_stock",
       "instrument_kind": "tokenized_equity",
@@ -26166,6 +26222,20 @@
       "comparison_status": "ambiguous",
       "contract_type": "reality_stock_token",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "IHAK/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RIHAKUSDT",
+      "market_type": "spot",
+      "asset_id": "equity:bitget:reality:rihakusdt",
+      "underlying_id": "equity:bitget:reality:rihakusdt",
+      "comparison_key": "equity:bitget:reality:rihakusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "reality_stock_token"
     },
     {
       "canonical_symbol": "IHG/USDT",
@@ -39287,6 +39357,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "QTUM/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RQTUMUSDT",
+      "market_type": "spot",
+      "asset_id": "equity:bitget:reality:rqtumusdt",
+      "underlying_id": "equity:bitget:reality:rqtumusdt",
+      "comparison_key": "equity:bitget:reality:rqtumusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "reality_stock_token"
+    },
+    {
       "exchange": "bitget",
       "raw_symbol": "RQTWOUSDT",
       "market_type": "spot",
@@ -42915,6 +42999,20 @@
       "contract_type": "reality_stock_token",
       "settlement_asset": "USDT",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "SMDS/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "RSMDSUSDT",
+      "market_type": "spot",
+      "asset_id": "equity:bitget:reality:rsmdsusdt",
+      "underlying_id": "equity:bitget:reality:rsmdsusdt",
+      "comparison_key": "equity:bitget:reality:rsmdsusdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "reality_stock_token"
     },
     {
       "canonical_symbol": "SMG/USDT",
@@ -66922,8 +67020,8 @@
       "instrument_kind": "perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1,
-      "comparison_status": "ambiguous",
-      "contract_type": "perpetual",
+      "comparison_status": "prohibited",
+      "contract_type": "inactive_perpetual",
       "unit_alias": "ASELS",
       "canonical_price_multiplier": 1,
       "canonical_quantity_multiplier": 1
@@ -67675,8 +67773,11 @@
       "instrument_kind": "perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1,
-      "comparison_status": "ambiguous",
-      "contract_type": "external_perpetual"
+      "comparison_status": "prohibited",
+      "contract_type": "inactive_perpetual",
+      "unit_alias": "TUR30",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "lighter",

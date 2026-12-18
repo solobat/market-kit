@@ -147067,7 +147067,1069 @@
         "next_funding_rate": "0",
         "next_funding_rate_timestamp": 1797469198
       }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800340+00:00",
+      "key": [
+        "binance",
+        "LYNUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native SETTLING excludes comparison, no spot or other-venue propagation or dated-future expiry inference.",
+      "official": {
+        "symbol": "LYNUSDT",
+        "pair": "LYNUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797498000000,
+        "onboardDate": 1759735800000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "LYN",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Alpha",
+          "Crypto"
+        ],
+        "triggerProtect": "0.25",
+        "liquidationFee": "0.020000",
+        "marketTakeBound": "0.25",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "tickSize": "0.0000100",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "200"
+          },
+          {
+            "stepSize": "1",
+            "minQty": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "20000000"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "3000000",
+            "minQty": "1"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.2500",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.7500"
+          },
+          {
+            "positionControlSide": "BOTH",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800362+00:00",
+      "key": [
+        "binance",
+        "GUAUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact native SETTLING excludes comparison, no spot or other-venue propagation or dated-future expiry inference.",
+      "official": {
+        "symbol": "GUAUSDT",
+        "pair": "GUAUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1797498000000,
+        "onboardDate": 1766312100000,
+        "status": "SETTLING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "GUA",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "Alpha",
+          "Crypto"
+        ],
+        "triggerProtect": "0.2000",
+        "liquidationFee": "0.020000",
+        "marketTakeBound": "0.20",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "200",
+            "tickSize": "0.0000100"
+          },
+          {
+            "minQty": "1",
+            "stepSize": "1",
+            "maxQty": "8000000",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "1",
+            "maxQty": "1100000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.8000",
+            "multiplierUp": "1.2000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "BOTH"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800377+00:00",
+      "key": [
+        "binance",
+        "TSMCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native active status removes prelaunch exclusion only. Independent venue identity remains; HK JD/TW TSMC not interchangeable with US ADR, issuer share/unit ratios unverified.",
+      "official": {
+        "symbol": "TSMCUSDT",
+        "pair": "TSMCUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797474600000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "TSMC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "TW_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "maxQty": "22000"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "7500",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800391+00:00",
+      "key": [
+        "binance",
+        "JDUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native active status removes prelaunch exclusion only. Independent venue identity remains; HK JD/TW TSMC not interchangeable with US ADR, issuer share/unit ratios unverified.",
+      "official": {
+        "symbol": "JDUSDT",
+        "pair": "JDUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797474900000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "JD",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "HK_EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "maxQty": "120000",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "maxQty": "40000",
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800404+00:00",
+      "key": [
+        "binance",
+        "RBLXUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native active status removes prelaunch exclusion only. Independent venue identity remains; HK JD/TW TSMC not interchangeable with US ADR, issuer share/unit ratios unverified.",
+      "official": {
+        "symbol": "RBLXUSDT",
+        "pair": "RBLXUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797499800000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "RBLX",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01",
+            "maxQty": "25000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "8500"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800418+00:00",
+      "key": [
+        "binance",
+        "FTNTUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native active status removes prelaunch exclusion only. Independent venue identity remains; HK JD/TW TSMC not interchangeable with US ADR, issuer share/unit ratios unverified.",
+      "official": {
+        "symbol": "FTNTUSDT",
+        "pair": "FTNTUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797500100000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "FTNT",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "8300",
+            "minQty": "0.01"
+          },
+          {
+            "maxQty": "2700",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800431+00:00",
+      "key": [
+        "binance",
+        "IVVUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Native active status removes prelaunch exclusion only. Independent venue identity remains; HK JD/TW TSMC not interchangeable with US ADR, issuer share/unit ratios unverified.",
+      "official": {
+        "symbol": "IVVUSDT",
+        "pair": "IVVUSDT",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797500400000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "IVV",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "650",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800444+00:00",
+      "key": [
+        "aster",
+        "CRMUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Restored trading, retain independent ambiguous share-unit identity; generic COIN not issuer evidence.",
+      "official": {
+        "symbol": "CRMUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1781281394457,
+        "pair": "CRMUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1781533800000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "CRM",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Salesforce",
+          "Stock",
+          "股票",
+          "Salesforce",
+          "销售云",
+          "股票",
+          "Salesforce",
+          "銷售雲"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800462+00:00",
+      "key": [
+        "lighter",
+        "TUR30",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "Exact native inactive market id exclusion. Preserve historical explicit quote/collateral fields, current asset_id0 alone does not newly prove USDC; no reference/settlement inference from price.",
+      "official": {
+        "symbol": "TUR30",
+        "market_id": 4647,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "inactive",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "0.0300",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "1000000.000000",
+        "supported_size_decimals": 4,
+        "supported_price_decimals": 2,
+        "supported_quote_decimals": 6,
+        "created_at": "1792578124398",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "6.184478",
+        "open_interest_limit": "7556.0089",
+        "open_interest_usd": "163696.948182",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "external"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800480+00:00",
+      "key": [
+        "lighter",
+        "ASELS",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "Exact native inactive market id exclusion. Preserve historical explicit quote/collateral fields, current asset_id0 alone does not newly prove USDC; no reference/settlement inference from price.",
+      "official": {
+        "symbol": "ASELS",
+        "market_id": 10635,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "inactive",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "1.50",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "500000.000000",
+        "supported_size_decimals": 2,
+        "supported_price_decimals": 4,
+        "supported_quote_decimals": 6,
+        "created_at": "1794823329887",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.349246",
+        "open_interest_limit": "151073.37",
+        "open_interest_usd": "23117.640478",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800492+00:00",
+      "key": [
+        "bitget",
+        "RQTUMUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Reality wrapper and per-market stock/ETF metadata, ISIN where present. Do not merge wrapper with cash shares, crypto QTUM or other products; no physical unit ratio inferred. RSMDS missing ISIN remains issuer/security review pending.",
+      "official": {
+        "symbol": "RQTUMUSDT",
+        "category": "SPOT",
+        "baseCoin": "rQTUM",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Defiance Quantum ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US26922A4206",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797403863857"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800505+00:00",
+      "key": [
+        "bitget",
+        "RBUGUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Reality wrapper and per-market stock/ETF metadata, ISIN where present. Do not merge wrapper with cash shares, crypto QTUM or other products; no physical unit ratio inferred. RSMDS missing ISIN remains issuer/security review pending.",
+      "official": {
+        "symbol": "RBUGUSDT",
+        "category": "SPOT",
+        "baseCoin": "rBUG",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Global X Cybersecurity ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US37954Y3844",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797403863906"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800517+00:00",
+      "key": [
+        "bitget",
+        "RHACKUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Reality wrapper and per-market stock/ETF metadata, ISIN where present. Do not merge wrapper with cash shares, crypto QTUM or other products; no physical unit ratio inferred. RSMDS missing ISIN remains issuer/security review pending.",
+      "official": {
+        "symbol": "RHACKUSDT",
+        "category": "SPOT",
+        "baseCoin": "rHACK",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Etf Managers Trust",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US0321086649",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797403863946"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800528+00:00",
+      "key": [
+        "bitget",
+        "RIHAKUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Reality wrapper and per-market stock/ETF metadata, ISIN where present. Do not merge wrapper with cash shares, crypto QTUM or other products; no physical unit ratio inferred. RSMDS missing ISIN remains issuer/security review pending.",
+      "official": {
+        "symbol": "RIHAKUSDT",
+        "category": "SPOT",
+        "baseCoin": "rIHAK",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Ishares Cybersecurity And Tech Etf ",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US46435U1354",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797403863985"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-18T00:58:01.800540+00:00",
+      "key": [
+        "bitget",
+        "RSMDSUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native Reality wrapper and per-market stock/ETF metadata, ISIN where present. Do not merge wrapper with cash shares, crypto QTUM or other products; no physical unit ratio inferred. RSMDS missing ISIN remains issuer/security review pending.",
+      "official": {
+        "symbol": "RSMDSUSDT",
+        "category": "SPOT",
+        "baseCoin": "rSMDS",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "DS Smith",
+        "instrumentType": "stock",
+        "marketRegion": "US",
+        "isin": null,
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "20",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797403864026"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-17"
+  "lastUpdatedAt": "2026-12-18"
 }
