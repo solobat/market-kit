@@ -1,6 +1,6 @@
 import json,collections,concurrent.futures,urllib.request,time,datetime,pathlib,re,hashlib
 import argparse
-from security_metadata import read_catalog, compare_catalogs, extended_categories, variational_name_hints, native_market_statuses, expired_contract_review, source_identity_conflicts
+from security_metadata import variational_pair_gaps, read_catalog, compare_catalogs, extended_categories, variational_name_hints, native_market_statuses, expired_contract_review, source_identity_conflicts
 parser=argparse.ArgumentParser(description="Read-only full market-kit online identity audit; flags are review leads, not automatic merge decisions.")
 parser.add_argument('--inventory', required=True)
 parser.add_argument('--registry', required=True)
@@ -111,6 +111,18 @@ for i,batch in enumerate(batches):
   summary[k[0]]['markets']+=1;summary[k[0]][(result or {}).get('status','api_error')]+=1
   if flags:summary[k[0]]['flagged']+=1
   for f in set(flags):summary[k[0]][f]+=1
+# Resolved symbols can still be excluded from Radar before sampling.
+pair_gaps = variational_pair_gaps(rows)
+for row in rows:
+ gap = pair_gaps.get(tuple(row['key']))
+ if gap:
+  if not row['flags']: summary['variational']['flagged'] += 1
+  row['variationalPairGap'] = gap
+  row['flags'].append('variational_pair_identity_review')
+  summary['variational']['variational_pair_identity_review'] += 1
+(ROOT/'variational-pair-review.json').write_text(json.dumps([
+ dict(symbol=k[1], name=variational_hints.get(k[1], {}).get('name'), **gap)
+ for k, gap in pair_gaps.items()], ensure_ascii=False, indent=2))
 # Cross-platform fragmentation by explicit aliases and same source base; flags are review leads, not confirmed equivalence.
 families=collections.defaultdict(list)
 for row in rows:

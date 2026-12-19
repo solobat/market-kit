@@ -54879,6 +54879,19 @@
     },
     {
       "exchange": "bybit",
+      "raw_symbol": "OUSDT",
+      "market_type": "perpetual",
+      "canonical_symbol": "O/USDT",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:o",
+      "underlying_id": "crypto:ticker:o",
+      "comparison_key": "crypto:ticker:o/USDT",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT"
+    },
+    {
+      "exchange": "bybit",
       "raw_symbol": "OXYUSDT",
       "market_type": "perpetual",
       "canonical_symbol": "OXY/USDT",
@@ -74401,6 +74414,19 @@
       "contract_type": "perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "exchange": "variational",
+      "raw_symbol": "O",
+      "market_type": "perpetual",
+      "canonical_symbol": "O/USDC",
+      "asset_class": "crypto",
+      "asset_id": "crypto:ticker:o",
+      "underlying_id": "crypto:ticker:o",
+      "comparison_key": "crypto:ticker:o/USDC",
+      "comparison_status": "eligible",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC"
     },
     {
       "canonical_symbol": "OKLO/USDC",

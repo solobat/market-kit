@@ -158,3 +158,34 @@ def source_identity_conflicts(rows):
             if value and value not in ('unknown', 'unclassified'):
                 bucket.add(value)
     return any(len(bucket) > 1 for bucket in values)
+
+
+def variational_pair_gaps(rows):
+    """Report blocked perpetual pairs even when both symbols resolve successfully.
+
+    A shared ticker only selects candidates for review. Never infer equivalence
+    or overwrite classifications from names, prices or tickers.
+    """
+    markets = {tuple(row['key']): (row.get('result') or {}).get('market') or {}
+               for row in rows if row['key'][2] == 'perpetual'}
+    gaps = {}
+    for key, var in markets.items():
+        venue, symbol, _ = key
+        if venue != 'variational' or not symbol:
+            continue
+        # Explicit TradFi restrictions are reviewed separately, outside crypto coverage.
+        if var.get('assetClass') not in (None, '', 'unknown', 'crypto'):
+            continue
+        for exchange in ('bybit', 'binance'):
+            other_key = (exchange, symbol + 'USDT', 'perpetual')
+            if other_key not in markets:
+                continue
+            other = markets[other_key]
+            blocked = [k[0] for k, m in ((key, var), (other_key, other))
+                       if m.get('comparisonStatus') != 'eligible' or not m.get('comparisonKey')
+                       or not m.get('underlyingId') or m.get('assetClass') in (None, '', 'unknown')]
+            if blocked or var.get('underlyingId') != other.get('underlyingId'):
+                gaps[key] = dict(counterpart=list(other_key), blocked=blocked,
+                                 underlyingIds=[var.get('underlyingId'), other.get('underlyingId')])
+            break
+    return gaps

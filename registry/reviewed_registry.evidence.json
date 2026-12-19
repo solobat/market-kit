@@ -149782,6 +149782,26 @@
           "tags": []
         }
       }
+    },
+    {
+      "key": [
+        "variational",
+        "O",
+        "perpetual"
+      ],
+      "source": "https://omni-client-api.prod.ap-northeast-1.variational.io/metadata/stats",
+      "observedAt": "2026-12-19",
+      "note": "O, o1 exchange, 3600s funding interval. Exact O1 Exchange perpetual only. Bitget ROUSDT equity remains separate."
+    },
+    {
+      "key": [
+        "bybit",
+        "OUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear&symbol=OUSDT",
+      "observedAt": "2026-12-19",
+      "note": "OUSDT, O1 Exchange, Trading LinearPerpetual, base O, quote and settlement USDT. Exact O1 Exchange perpetual only. Bitget ROUSDT equity remains separate."
     }
   ],
   "lastUpdatedAt": "2026-12-19"
