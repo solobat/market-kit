@@ -403,6 +403,9 @@ func binanceFuturesClassification(contractType string, underlyingType string, un
 	}
 
 	switch {
+	case underlyingType == "COMMODITY":
+		assetClassHint = "commodity"
+		underlyingCategory = "commodity"
 	case underlyingType == "FX":
 		assetClassHint = "unknown"
 		underlyingCategory = "fx"

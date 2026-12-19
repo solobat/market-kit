@@ -8,7 +8,7 @@ import (
 	"github.com/solobat/market-kit/identity"
 )
 
-const GeneratedRegistryVersion = 20
+const GeneratedRegistryVersion = 21
 
 var (
 	stableAssets = map[string]bool{
@@ -851,6 +851,13 @@ func classifyGeneratedAsset(item discovery.ImportedMarket, asset string) string 
 	}
 	if stableAssets[asset] {
 		return "fiat_stable"
+	}
+	// Exact native commodity identity outranks the generic TradFi equity tag.
+	if strings.EqualFold(item.PlatformID, "binance") && item.InstrumentMetadata != nil {
+		m := item.InstrumentMetadata
+		if m.Source == "binance" && strings.SplitN(m.SourceURL, "?", 2)[0] == "https://fapi.binance.com/fapi/v1/exchangeInfo" && m.ContractType == "TRADIFI_PERPETUAL" && m.SymbolType == "COMMODITY" {
+			return "rwa_commodity"
+		}
 	}
 	// Explicit venue identity must beat ticker-only fallback lists. Generic crypto
 	// labels remain weaker than known RWA tickers (some venues label every perp crypto).

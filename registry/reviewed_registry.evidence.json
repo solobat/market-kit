@@ -148129,7 +148129,1660 @@
         "isReality": "yes",
         "launchTime": "1797403864026"
       }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305675+00:00",
+      "key": [
+        "binance",
+        "EURUSDUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove stale prelaunch contract phase; FX unit/reference boundary remains independently prohibited under current FX policy; unknown class/fx instrument and USDC preserved.",
+      "official": {
+        "symbol": "EURUSDUSDC",
+        "pair": "EURUSDUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797582600000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "EURUSD",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "FX",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0100",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.01",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.00001",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "200",
+            "tickSize": "0.00001"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "750000",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "250000",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0100",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9900",
+            "filterType": "PERCENT_PRICE"
+          },
+          {
+            "positionControlSide": "NONE",
+            "filterType": "POSITION_RISK_CONTROL"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305697+00:00",
+      "key": [
+        "binance",
+        "GBPUSDUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove stale prelaunch contract phase; FX unit/reference boundary remains independently prohibited under current FX policy; unknown class/fx instrument and USDC preserved.",
+      "official": {
+        "symbol": "GBPUSDUSDC",
+        "pair": "GBPUSDUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797582900000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "GBPUSD",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "FX",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0100",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.01",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "200",
+            "tickSize": "0.00001",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00001"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "750000",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "maxQty": "250000",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9900",
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0100"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305708+00:00",
+      "key": [
+        "binance",
+        "USDJPYUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove stale prelaunch contract phase; FX unit/reference boundary remains independently prohibited under current FX policy; unknown class/fx instrument and USDC preserved.",
+      "official": {
+        "symbol": "USDJPYUSDC",
+        "pair": "USDJPYUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797583200000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "USDJPY",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 4,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "FX",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0100",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.01",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "200",
+            "tickSize": "0.0010",
+            "minPrice": "0.0010"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.001",
+            "maxQty": "4500",
+            "minQty": "0.001"
+          },
+          {
+            "stepSize": "0.001",
+            "maxQty": "1500",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.001"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9900",
+            "multiplierUp": "1.0100"
+          },
+          {
+            "filterType": "POSITION_RISK_CONTROL",
+            "positionControlSide": "NONE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305718+00:00",
+      "key": [
+        "binance",
+        "XAGUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch; official commodity/equity class, no spot/dated expiry inference. SNDK split units and SOXL leverage not fixed cash share ratios; no canonical multiplier guessed.",
+      "official": {
+        "symbol": "XAGUSDC",
+        "pair": "XAGUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797845400000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "XAG",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 4,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COMMODITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.0100",
+            "tickSize": "0.0100",
+            "maxPrice": "2000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.001",
+            "stepSize": "0.001",
+            "maxQty": "1000000"
+          },
+          {
+            "maxQty": "100000",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.001",
+            "minQty": "0.001"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305728+00:00",
+      "key": [
+        "binance",
+        "XAUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch; official commodity/equity class, no spot/dated expiry inference. SNDK split units and SOXL leverage not fixed cash share ratios; no canonical multiplier guessed.",
+      "official": {
+        "symbol": "XAUUSDC",
+        "pair": "XAUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797845700000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "XAU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 2,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COMMODITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0200",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.02",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "200000",
+            "tickSize": "0.01"
+          },
+          {
+            "stepSize": "0.001",
+            "filterType": "LOT_SIZE",
+            "minQty": "0.001",
+            "maxQty": "10000"
+          },
+          {
+            "minQty": "0.001",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1000",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9800",
+            "multiplierUp": "1.0200",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305738+00:00",
+      "key": [
+        "binance",
+        "SOXLUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch; official commodity/equity class, no spot/dated expiry inference. SNDK split units and SOXL leverage not fixed cash share ratios; no canonical multiplier guessed.",
+      "official": {
+        "symbol": "SOXLUSDC",
+        "pair": "SOXLUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797846000000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SOXL",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.01000",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "maxQty": "50000",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "5000"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305747+00:00",
+      "key": [
+        "binance",
+        "SNDKUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch; official commodity/equity class, no spot/dated expiry inference. SNDK split units and SOXL leverage not fixed cash share ratios; no canonical multiplier guessed.",
+      "official": {
+        "symbol": "SNDKUSDC",
+        "pair": "SNDKUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797846300000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SNDK",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "28000",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "5500"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305765+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Restored trading, independent unit review persists.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305780+00:00",
+      "key": [
+        "bitget",
+        "RGLTRUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native limit_open restriction on this Reality wrapper only; no global commodity/ETF reclassification.",
+      "official": {
+        "symbol": "RGLTRUSDT",
+        "category": "SPOT",
+        "baseCoin": "rGLTR",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "abrdn Phys Precious Metals ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US0032631006",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "4",
+        "quotePrecision": "6",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "25000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1792464916992"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305791+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5-USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact REDUCE_ONLY_OI restriction; independent venue product and units remain.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "1051661.492840",
+          "dailyVolumeBase": "8282.42",
+          "dailyPriceChange": "6.900",
+          "dailyPriceChangePercentage": "0.0546",
+          "dailyLow": "125.020",
+          "dailyHigh": "133.300",
+          "lastPrice": "133.300",
+          "askPrice": "135.371",
+          "bidPrice": "134.602",
+          "markPrice": "126.102615399999",
+          "indexPrice": "125.878082090357",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797645600000,
+          "openInterest": "2067972.032383",
+          "openInterestBase": "16433.88",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-30.3949"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0063"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-46.7870"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-5.2745"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-0.4941"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305804+00:00",
+      "key": [
+        "extended",
+        "EWY_24_5/USD",
+        "perpetual"
+      ],
+      "source": "https://api.starknet.extended.exchange/api/v1/info/markets",
+      "note": "Exact REDUCE_ONLY_OI restriction; independent venue product and units remain.",
+      "official": {
+        "name": "EWY_24_5-USD",
+        "type": "PERPETUAL",
+        "uiName": "EWY-USD",
+        "category": "RWA",
+        "subCategory": "ETF/Index",
+        "assetName": "EWY_24_5",
+        "assetPrecision": 2,
+        "collateralAssetName": "USD",
+        "collateralAssetPrecision": 6,
+        "description": "MSCI South Korea ETF",
+        "active": true,
+        "isRfq": true,
+        "isOffHours": false,
+        "status": "REDUCE_ONLY_OI",
+        "tradingHours": "CONTINUOUS",
+        "marketStats": {
+          "dailyVolume": "1051661.492840",
+          "dailyVolumeBase": "8282.42",
+          "dailyPriceChange": "6.900",
+          "dailyPriceChangePercentage": "0.0546",
+          "dailyLow": "125.020",
+          "dailyHigh": "133.300",
+          "lastPrice": "133.300",
+          "askPrice": "135.371",
+          "bidPrice": "134.602",
+          "markPrice": "126.102615399999",
+          "indexPrice": "125.878082090357",
+          "fundingRate": "0.000000",
+          "nextFundingRate": 1797645600000,
+          "openInterest": "2067972.032383",
+          "openInterestBase": "16433.88",
+          "deleverageLevels": {
+            "shortPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-30.3949"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "0"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "0.0001"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "0.0063"
+              }
+            ],
+            "longPositions": [
+              {
+                "level": 1,
+                "rankingLowerBound": "-46.7870"
+              },
+              {
+                "level": 2,
+                "rankingLowerBound": "-5.2745"
+              },
+              {
+                "level": 3,
+                "rankingLowerBound": "-0.4941"
+              },
+              {
+                "level": 4,
+                "rankingLowerBound": "-0.0002"
+              }
+            ]
+          }
+        },
+        "tradingConfig": {
+          "minOrderSize": "0.1",
+          "minOrderSizeChange": "0.01",
+          "minPriceChange": "0.001",
+          "maxMarketOrderValue": "150000",
+          "maxLimitOrderValue": "750000",
+          "maxPositionValue": "1000000",
+          "maxLeverage": "10.00",
+          "hourlyFundingRateCap": "1",
+          "openInterestLimit": "2000000",
+          "maxNumOrders": "200",
+          "limitPriceCap": "0.15",
+          "limitPriceFloor": "0.15",
+          "riskFactorConfig": [
+            {
+              "upperBound": "500000",
+              "riskFactor": "0.1",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1000000",
+              "riskFactor": "0.2",
+              "isAvailableForUsers": true
+            },
+            {
+              "upperBound": "1500000",
+              "riskFactor": "0.3",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2000000",
+              "riskFactor": "0.4",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "2500000",
+              "riskFactor": "0.5",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3000000",
+              "riskFactor": "0.6",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "3500000",
+              "riskFactor": "0.7",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4000000",
+              "riskFactor": "0.8",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "4500000",
+              "riskFactor": "0.9",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "5000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            },
+            {
+              "upperBound": "1000000000",
+              "riskFactor": "1",
+              "isAvailableForUsers": false
+            }
+          ],
+          "uPnlWithdrawable": false,
+          "postWithdrawalMarginFactor": "0"
+        },
+        "l2Config": {
+          "type": "STARKX",
+          "collateralId": "0x1",
+          "syntheticId": "0x4557595f32345f3500000000000000",
+          "syntheticResolution": 1000,
+          "collateralResolution": 1000000
+        },
+        "visibleOnUi": true,
+        "referenceMarket": "us_equity",
+        "createdAt": 1774516641657
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305814+00:00",
+      "key": [
+        "hyperliquid",
+        "io:MSFT",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Active native listing does not certify equivalent cash units; independent product identity.",
+      "official": {
+        "dex": "io",
+        "market": {
+          "szDecimals": 3,
+          "name": "io:MSFT",
+          "maxLeverage": 25,
+          "marginTableId": 25,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-18T17:47:08.061877116",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305825+00:00",
+      "key": [
+        "bybit",
+        "BTCUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "BTCUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "BTC",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "1",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.1",
+            "maxPrice": "1999999.8",
+            "tickSize": "0.1"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "10.000",
+            "minOrderQty": "0.001",
+            "qtyStep": "0.001",
+            "postOnlyMaxOrderQty": "10.000",
+            "maxMktOrderQty": "10.000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "BTCUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1571,
+          "fullName": "Bitcoin",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305840+00:00",
+      "key": [
+        "bybit",
+        "DOGEUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "DOGEUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "DOGE",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "5",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.00001",
+            "maxPrice": "199.99998",
+            "tickSize": "0.00001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "1000000",
+            "minOrderQty": "1",
+            "qtyStep": "1",
+            "postOnlyMaxOrderQty": "1000000",
+            "maxMktOrderQty": "200000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "DOGEUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1576,
+          "fullName": "Dogecoin",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305852+00:00",
+      "key": [
+        "bybit",
+        "ETHUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "ETHUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "ETH",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "150.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "150.00",
+            "maxMktOrderQty": "150.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "ETHUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1572,
+          "fullName": "Ethereum",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305863+00:00",
+      "key": [
+        "bybit",
+        "HYPEUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "HYPEUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "HYPE",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "712.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "712.00",
+            "maxMktOrderQty": "356.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.1",
+            "priceLimitRatioY": "0.2"
+          },
+          "displayName": "HYPEUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1578,
+          "fullName": "Hyperliquid",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305874+00:00",
+      "key": [
+        "bybit",
+        "MNTUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "MNTUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "MNT",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "25.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "156000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "156000.0",
+            "maxMktOrderQty": "31200.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "MNTUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1575,
+          "fullName": "Mantle",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305885+00:00",
+      "key": [
+        "bybit",
+        "SOLUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "SOLUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "SOL",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "2",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.01",
+            "maxPrice": "199999.98",
+            "tickSize": "0.01"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "1000.00",
+            "minOrderQty": "0.01",
+            "qtyStep": "0.01",
+            "postOnlyMaxOrderQty": "1000.00",
+            "maxMktOrderQty": "200.00",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "SOLUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1573,
+          "fullName": "Solana",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305896+00:00",
+      "key": [
+        "bybit",
+        "XAUTUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "XAUTUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "XAUT",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "1",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.1",
+            "maxPrice": "1999999.8",
+            "tickSize": "0.1"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "25.000",
+            "minOrderQty": "0.001",
+            "qtyStep": "0.001",
+            "postOnlyMaxOrderQty": "25.000",
+            "maxMktOrderQty": "5.000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "XAUTUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1577,
+          "fullName": "Tether Gold",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-19T01:09:36.305907+00:00",
+      "key": [
+        "bybit",
+        "XRPUSDT-18DEC26",
+        "future"
+      ],
+      "source": "https://api.bybit.com/v5/market/instruments-info?category=linear",
+      "note": "Historical official exact expiry Dec18 now passed; retain dated future/settlement/expiry identity. Current directory absence alone is not delisting proof; expiry timestamp independently establishes expired comparison exclusion.",
+      "official": {
+        "historicalCatalog": "full-2026-12-18",
+        "market": {
+          "symbol": "XRPUSDT-18DEC26",
+          "contractType": "LinearFutures",
+          "status": "Trading",
+          "baseCoin": "XRP",
+          "quoteCoin": "USDT",
+          "launchTime": "1795766400000",
+          "deliveryTime": "1797580800000",
+          "deliveryFeeRate": "0",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "50.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "83000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "83000.0",
+            "maxMktOrderQty": "16600.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 0,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0",
+          "lowerFundingRate": "0",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.05",
+            "priceLimitRatioY": "0.1"
+          },
+          "displayName": "XRPUSDT-18DEC26",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 1574,
+          "fullName": "XRP",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        }
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-18"
+  "lastUpdatedAt": "2026-12-19"
 }

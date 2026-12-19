@@ -849,3 +849,5 @@ Registry generation keeps these products prohibited even when weaker consumer me
 Generated schema 19 isolates gTrade BTC1000/ETH1000/XRP1000/BNB1000/HYPE1000 top-ladder CFDs. The suffix does not certify a 1000-token bundle. These products keep independent comparison identities and selected collateral unknown; they emit no global scaled-token aliases. Explicit neutral product units also preserve their display during normalization.
 
 Generated schema 20 retains Binance native FX metadata before generic TradFi equity hints. FX perpetuals keep independent prohibited comparison identities and USDC settlement; delivery sentinels are not expiry. Deploy the binary to enable this discovery-generation guard.
+
+Generated schema 21 classifies Binance native COMMODITY before generic TradFi equity hints. This fixes the category only; contract units, settlement and cross-venue comparison still need exact evidence. The guard runs at catalog generation cadence.

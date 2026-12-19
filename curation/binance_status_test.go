@@ -30,3 +30,11 @@ func TestBinanceNonTradingConflictingCollateralStaysProhibited(t *testing.T) {
 		}
 	}
 }
+
+func TestBinanceCommodityOutranksGenericTradfiTag(t *testing.T) {
+	row := discovery.ImportedMarket{PlatformID: "binance", VenueType: "cex", MarketType: "perpetual", Symbol: "NEWCOMUSDC", BaseAsset: "NEWCOM", QuoteAsset: "USDC", AssetClassHint: "commodity", Tags: []string{"underlying-subtype:TradFi"}, InstrumentMetadata: &discovery.InstrumentMetadata{Source: "binance", SourceURL: "https://fapi.binance.com/fapi/v1/exchangeInfo", SymbolType: "COMMODITY", ContractType: "TRADIFI_PERPETUAL", NativeTradingStatus: "PENDING_TRADING", SettlementAsset: "USDC"}}
+	got := identity.NewResolver(BuildGeneratedRegistry([]discovery.ImportedMarket{row})).Resolve(identity.ResolveRequest{Exchange: "binance", Symbol: row.Symbol, MarketTypeHint: "perpetual"}).Market
+	if got == nil || got.AssetClass != "rwa_commodity" || got.InstrumentKind != "commodity_perpetual" || got.ComparisonStatus != identity.ComparisonProhibited || got.SettlementAsset != "USDC" {
+		t.Fatalf("commodity identity: %+v", got)
+	}
+}
