@@ -17,7 +17,7 @@ func TestOKXNativeStockContractUnitsStayVenueScoped(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(rows) != 4 || rows[0].InstrumentMetadata.ContractValue != "0.1" || rows[0].InstrumentMetadata.ContractValueCurrency != "XLV" || rows[2].InstrumentMetadata != nil {
+	if len(rows) != 4 || rows[0].InstrumentMetadata.ContractValue != "0.1" || rows[0].InstrumentMetadata.ContractValueCurrency != "XLV" || rows[2].InstrumentMetadata == nil || rows[2].InstrumentMetadata.ContractType != "linear_swap" || rows[2].InstrumentMetadata.SettlementAsset != "USDT" {
 		t.Fatal(rows)
 	}
 	generic := rows[0]

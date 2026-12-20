@@ -779,10 +779,16 @@ func fetchOKXType(ctx context.Context, client *http.Client, instType, marketType
 		}
 		var metadata *discovery.InstrumentMetadata
 		classHint := ""
-		if instType == "SWAP" && item.InstCategory == "3" && (item.CTType == "linear" || item.CTType == "inverse") {
-			classHint = "stock"
+		if instType == "SWAP" && (item.CTType == "linear" || item.CTType == "inverse") {
+			if item.InstCategory == "3" {
+				classHint = "stock"
+			}
 			metadata = &discovery.InstrumentMetadata{Source: "okx", SourceURL: url, ObservedAt: seenAt, SymbolType: item.InstCategory, ContractType: item.CTType + "_swap", SettlementAsset: strings.TrimSpace(item.SettleCcy), ContractValue: item.CTVal, ContractValueCurrency: item.CTValCcy, ContractMultiplier: item.CTMult}
 		}
+		if metadata == nil {
+			metadata = &discovery.InstrumentMetadata{Source: "okx", SourceURL: url, ObservedAt: seenAt}
+		}
+		metadata.NativeTradingStatus = item.State
 		st := sourceBool(item.ST, item.IsST)
 		preDelisting := sourceBool(item.PreDelisting, item.InDelisting)
 		out = append(out, discovery.ImportedMarket{

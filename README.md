@@ -851,3 +851,5 @@ Generated schema 19 isolates gTrade BTC1000/ETH1000/XRP1000/BNB1000/HYPE1000 top
 Generated schema 20 retains Binance native FX metadata before generic TradFi equity hints. FX perpetuals keep independent prohibited comparison identities and USDC settlement; delivery sentinels are not expiry. Deploy the binary to enable this discovery-generation guard.
 
 Generated schema 21 classifies Binance native COMMODITY before generic TradFi equity hints. This fixes the category only; contract units, settlement and cross-venue comparison still need exact evidence. The guard runs at catalog generation cadence.
+
+Generated schema 22 retains OKX native swap collateral and contract values for crypto as well as stocks. Inverse swaps keep scoped ambiguous identities and native settlement; contract face value is not a canonical price/quantity multiplier. Native preopen spot products are prohibited from comparison. Both guards run at catalog generation cadence.
