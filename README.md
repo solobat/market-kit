@@ -853,3 +853,5 @@ Generated schema 20 retains Binance native FX metadata before generic TradFi equ
 Generated schema 21 classifies Binance native COMMODITY before generic TradFi equity hints. This fixes the category only; contract units, settlement and cross-venue comparison still need exact evidence. The guard runs at catalog generation cadence.
 
 Generated schema 22 retains OKX native swap collateral and contract values for crypto as well as stocks. Inverse swaps keep scoped ambiguous identities and native settlement; contract face value is not a canonical price/quantity multiplier. Native preopen spot products are prohibited from comparison. Both guards run at catalog generation cadence.
+
+Generated schema 23 isolates the reviewed gTrade 1000BONK/USD (altcoins) and POLDEGEN/USD (crypto-degen) CFDs. Their names do not certify cross-venue token quantities or selected collateral. Product units remain neutral, comparisons ambiguous, and global bundle aliases are not created from these products. Existing verified bundles on other venues remain unchanged.

@@ -150964,7 +150964,276 @@
         "uly": "",
         "upcChg": []
       }
+    },
+    {
+      "reviewedAt": "2026-12-21T01:03:39.361719+00:00",
+      "key": [
+        "aster",
+        "AVGOUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native PRE_SETTLE excludes active comparison. Generic COIN does not certify issuer/share units; no cross-venue or spot propagation.",
+      "official": {
+        "symbol": "AVGOUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "5000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "500",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1779285210079,
+        "pair": "AVGOUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1779288300000,
+        "status": "PRE_SETTLE",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "AVGO",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "Semiconductor"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Broadcom",
+          "Stock",
+          "股票",
+          "博通",
+          "博通",
+          "股票",
+          "博通",
+          "博"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-21T01:03:39.361751+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Native PRE_SETTLE excludes active comparison. Generic COIN does not certify issuer/share units; no cross-venue or spot propagation.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "PRE_SETTLE",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-21T01:03:39.361767+00:00",
+      "key": [
+        "gtrade",
+        "1000BONK/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native CFD product and group; cross-venue unit ratio and selected collateral not certified. Neutral1 is within this independent product, not a token equivalence. Do not retry known blocked USD fallback or display cleanup online; current observed display/settlement retained and local desired separately recorded.",
+      "official": {
+        "pair": {
+          "from": "1000BONK",
+          "to": "USD",
+          "spreadP": "0",
+          "groupIndex": "10",
+          "feeIndex": "11"
+        },
+        "group": {
+          "name": "altcoins",
+          "minLeverage": "1100",
+          "maxLeverage": "150000"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-21T01:03:39.361788+00:00",
+      "key": [
+        "gtrade",
+        "POLDEGEN/USD",
+        "perpetual"
+      ],
+      "source": "https://backend-arbitrum.gains.trade/trading-variables",
+      "note": "Exact native CFD product and group; cross-venue unit ratio and selected collateral not certified. Neutral1 is within this independent product, not a token equivalence. Do not retry known blocked USD fallback or display cleanup online; current observed display/settlement retained and local desired separately recorded.",
+      "official": {
+        "pair": {
+          "from": "POLDEGEN",
+          "to": "USD",
+          "spreadP": "100000000",
+          "groupIndex": "11",
+          "feeIndex": "10"
+        },
+        "group": {
+          "name": "crypto-degen",
+          "minLeverage": "500000",
+          "maxLeverage": "500001"
+        },
+        "collateralEvidence": "official-gtrade.json#/collaterals"
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-20"
+  "lastUpdatedAt": "2026-12-21"
 }

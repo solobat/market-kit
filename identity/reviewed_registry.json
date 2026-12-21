@@ -331,6 +331,20 @@
       "contract_type": "settling_perpetual"
     },
     {
+      "canonical_symbol": "AVGO/USDT",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "aster",
+      "raw_symbol": "AVGOUSDT",
+      "market_type": "perpetual",
+      "asset_id": "equity:aster:pre-settle:avgousdt",
+      "underlying_id": "equity:aster:pre-settle:avgousdt",
+      "comparison_key": "equity:aster:pre-settle:avgousdt/USDT",
+      "comparison_status": "prohibited",
+      "contract_type": "pre_settlement_perpetual"
+    },
+    {
       "exchange": "aster",
       "raw_symbol": "AVLUSDT",
       "market_type": "perpetual",
@@ -1333,9 +1347,9 @@
       "asset_id": "equity:aster:pre-settle:strcusdt",
       "underlying_id": "equity:aster:pre-settle:strcusdt",
       "comparison_key": "equity:aster:pre-settle:strcusdt/USDT",
-      "comparison_status": "ambiguous",
+      "comparison_status": "prohibited",
       "instrument_kind": "equity_perpetual",
-      "contract_type": "equity_perpetual",
+      "contract_type": "pre_settlement_perpetual",
       "settlement_asset": "USDT",
       "unit_multiplier": 1,
       "unit_alias": "STRC",
@@ -62590,6 +62604,24 @@
       "comparison_key": "crypto:grvt:w/USDT"
     },
     {
+      "canonical_symbol": "1000BONK/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "unit_multiplier": 1,
+      "unit_alias": "1000BONK",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1,
+      "exchange": "gtrade",
+      "raw_symbol": "1000BONK/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:unit-review:1000bonk",
+      "underlying_id": "crypto:gtrade:unit-review:1000bonk",
+      "comparison_key": "crypto:gtrade:unit-review:1000bonk/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd"
+    },
+    {
       "exchange": "gtrade",
       "raw_symbol": "AMZN_1/USD",
       "market_type": "perpetual",
@@ -63144,6 +63176,24 @@
       "instrument_kind": "equity_cfd",
       "contract_type": "multi_collateral_cfd",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "POLDEGEN/USD",
+      "asset_class": "crypto",
+      "instrument_kind": "cfd",
+      "settlement_asset": "",
+      "exchange": "gtrade",
+      "raw_symbol": "POLDEGEN/USD",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gtrade:unit-review:poldegen",
+      "underlying_id": "crypto:gtrade:unit-review:poldegen",
+      "comparison_key": "crypto:gtrade:unit-review:poldegen/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "multi_collateral_cfd",
+      "unit_alias": "POLDEGEN",
+      "unit_multiplier": 1,
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "gtrade",
