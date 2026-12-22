@@ -151233,7 +151233,1637 @@
         },
         "collateralEvidence": "official-gtrade.json#/collaterals"
       }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638708+00:00",
+      "key": [
+        "binance",
+        "XAGUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only; native active does not certify cross-venue share/metal units, split adjustments or leverage equivalence.",
+      "official": {
+        "symbol": "XAGUSDC",
+        "pair": "XAGUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797845400000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "XAG",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 4,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COMMODITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0100",
+            "maxPrice": "2000",
+            "minPrice": "0.0100"
+          },
+          {
+            "minQty": "0.001",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1000000",
+            "stepSize": "0.001"
+          },
+          {
+            "maxQty": "100000",
+            "minQty": "0.001",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.001"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638734+00:00",
+      "key": [
+        "binance",
+        "XAUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only; native active does not certify cross-venue share/metal units, split adjustments or leverage equivalence.",
+      "official": {
+        "symbol": "XAUUSDC",
+        "pair": "XAUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797845700000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "XAU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 2,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COMMODITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0200",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.02",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "200000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01",
+            "tickSize": "0.01"
+          },
+          {
+            "minQty": "0.001",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.001",
+            "maxQty": "10000"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1000",
+            "minQty": "0.001",
+            "stepSize": "0.001"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.9800",
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0200",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638747+00:00",
+      "key": [
+        "binance",
+        "SOXLUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only; native active does not certify cross-venue share/metal units, split adjustments or leverage equivalence.",
+      "official": {
+        "symbol": "SOXLUSDC",
+        "pair": "SOXLUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797846000000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SOXL",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "50000",
+            "stepSize": "0.01"
+          },
+          {
+            "maxQty": "5000",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638760+00:00",
+      "key": [
+        "binance",
+        "SNDKUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only; native active does not certify cross-venue share/metal units, split adjustments or leverage equivalence.",
+      "official": {
+        "symbol": "SNDKUSDC",
+        "pair": "SNDKUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1797846300000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SNDK",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.01000",
+            "tickSize": "0.01000"
+          },
+          {
+            "maxQty": "28000",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "5500",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638772+00:00",
+      "key": [
+        "binance",
+        "INTCUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "INTCUSDC",
+        "pair": "INTCUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018200000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "INTC",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "100000"
+          },
+          {
+            "stepSize": "0.01",
+            "maxQty": "10000",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638787+00:00",
+      "key": [
+        "binance",
+        "MUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "MUUSDC",
+        "pair": "MUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018500000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "MU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER"
+          },
+          {
+            "maxQty": "10000",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "maxQty": "1000",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638805+00:00",
+      "key": [
+        "binance",
+        "NVDAUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "NVDAUSDC",
+        "pair": "NVDAUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018800000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "NVDA",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000"
+          },
+          {
+            "maxQty": "30000",
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "3000",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638817+00:00",
+      "key": [
+        "binance",
+        "SKHYUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "SKHYUSDC",
+        "pair": "SKHYUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019100000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SKHY",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "maxQty": "30000",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "maxQty": "2300",
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638828+00:00",
+      "key": [
+        "binance",
+        "SPCXUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "SPCXUSDC",
+        "pair": "SPCXUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019400000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SPCX",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "tickSize": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "300000",
+            "stepSize": "0.01"
+          },
+          {
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30000",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638839+00:00",
+      "key": [
+        "binance",
+        "KORUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Exact pending launch exclusion; preserve venue-specific security/product units. SKHY not automatically Korean common stock/ADR-equivalent, KORU leverage not share ratio, SPCX issuer/contract units unverified. No spot propagation or sentinel expiry.",
+      "official": {
+        "symbol": "KORUUSDC",
+        "pair": "KORUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019700000,
+        "status": "PENDING_TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "KORU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.00100",
+            "tickSize": "0.00100",
+            "maxPrice": "20000"
+          },
+          {
+            "maxQty": "400000",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "40000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDecimal": "4",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "DCA"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638851+00:00",
+      "key": [
+        "aster",
+        "AVGOUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Restore native trading phase while independent share-unit identity stays ambiguous.",
+      "official": {
+        "symbol": "AVGOUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "5000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "500",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1779285210079,
+        "pair": "AVGOUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1779288300000,
+        "status": "TRADING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "AVGO",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "Semiconductor"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Broadcom",
+          "Stock",
+          "股票",
+          "博通",
+          "博通",
+          "股票",
+          "博通",
+          "博"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638868+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Restore native trading phase while independent share-unit identity stays ambiguous.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638885+00:00",
+      "key": [
+        "bitget",
+        "RGLTRUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Restored online Reality wrapper, still not equivalent to cash ETF shares or commodity products; preserve existing unit boundaries.",
+      "official": {
+        "symbol": "RGLTRUSDT",
+        "category": "SPOT",
+        "baseCoin": "rGLTR",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "abrdn Phys Precious Metals ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US0032631006",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "1000000",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1797863828394"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638896+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:NU",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Current native listing active; no global ticker/cash-share equivalence. Independent units remain unverified.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 1,
+          "name": "xyz:NU",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-10-28T10:38:09.763842595",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638907+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:U",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Current native listing active; no global ticker/cash-share equivalence. Independent units remain unverified.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 1,
+          "name": "xyz:U",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-21T10:02:24.957036381",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638922+00:00",
+      "key": [
+        "okx",
+        "USDT-BRL1",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Remove preopen phase; preserve raw BRL1 quote and independent venue pair, not BRL alias or certified cash units.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "USDT",
+        "category": "1",
+        "contTdSwTime": "1797858000000",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "0.02",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "5",
+        "initPxLmtPct": "0.1",
+        "instCategory": "1",
+        "instFamily": "",
+        "instId": "USDT-BRL1",
+        "instIdCode": 616886,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797854400000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.001",
+        "maxIcebergSz": "999999999999999.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "999999999999999",
+        "maxMktAmt": "1000000",
+        "maxMktSz": "1000000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.05",
+        "maxStopSz": "1000000",
+        "maxTriggerSz": "999999999999999.0000000000000000",
+        "maxTwapSz": "999999999999999.0000000000000000",
+        "method": "",
+        "minSz": "1",
+        "openType": "pre_quote",
+        "optType": "",
+        "posLmtAmt": "",
+        "posLmtPct": "",
+        "preMktSwTime": "",
+        "quoteCcy": "BRL1",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.001",
+        "tradeQuoteCcyList": [
+          "BRL1"
+        ],
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638934+00:00",
+      "key": [
+        "okx",
+        "XJD-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Native preopen only; omitted security category/issuer fields do not prove a cash-security/crypto identity. Retain unknown class and exact raw pair.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "",
+        "futureSettlement": false,
+        "initPxLmtPct": "",
+        "instCategory": "",
+        "instFamily": "",
+        "instId": "XJD-USDT",
+        "instIdCode": null,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797921000000",
+        "lotSz": "",
+        "maxIcebergSz": "",
+        "maxLmtAmt": "",
+        "maxLmtSz": "",
+        "maxMktAmt": "",
+        "maxMktSz": "",
+        "maxPxLmtPct": "",
+        "maxStopSz": "",
+        "maxTriggerSz": "",
+        "maxTwapSz": "",
+        "minSz": "",
+        "openType": "",
+        "optType": "",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "ruleType": "",
+        "settleCcy": "",
+        "state": "preopen",
+        "stk": "",
+        "tickSz": "",
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638945+00:00",
+      "key": [
+        "okx",
+        "XOXY-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Native preopen only; omitted security category/issuer fields do not prove a cash-security/crypto identity. Retain unknown class and exact raw pair.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "",
+        "futureSettlement": false,
+        "initPxLmtPct": "",
+        "instCategory": "",
+        "instFamily": "",
+        "instId": "XOXY-USDT",
+        "instIdCode": null,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797924600000",
+        "lotSz": "",
+        "maxIcebergSz": "",
+        "maxLmtAmt": "",
+        "maxLmtSz": "",
+        "maxMktAmt": "",
+        "maxMktSz": "",
+        "maxPxLmtPct": "",
+        "maxStopSz": "",
+        "maxTriggerSz": "",
+        "maxTwapSz": "",
+        "minSz": "",
+        "openType": "",
+        "optType": "",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "ruleType": "",
+        "settleCcy": "",
+        "state": "preopen",
+        "stk": "",
+        "tickSz": "",
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638956+00:00",
+      "key": [
+        "okx",
+        "XTENCENT-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Native preopen only; omitted security category/issuer fields do not prove a cash-security/crypto identity. Retain unknown class and exact raw pair.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "",
+        "futureSettlement": false,
+        "initPxLmtPct": "",
+        "instCategory": "",
+        "instFamily": "",
+        "instId": "XTENCENT-USDT",
+        "instIdCode": null,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797919200000",
+        "lotSz": "",
+        "maxIcebergSz": "",
+        "maxLmtAmt": "",
+        "maxLmtSz": "",
+        "maxMktAmt": "",
+        "maxMktSz": "",
+        "maxPxLmtPct": "",
+        "maxStopSz": "",
+        "maxTriggerSz": "",
+        "maxTwapSz": "",
+        "minSz": "",
+        "openType": "",
+        "optType": "",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "ruleType": "",
+        "settleCcy": "",
+        "state": "preopen",
+        "stk": "",
+        "tickSz": "",
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638971+00:00",
+      "key": [
+        "okx",
+        "XMELI-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Native preopen only; omitted security category/issuer fields do not prove a cash-security/crypto identity. Retain unknown class and exact raw pair.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "",
+        "futureSettlement": false,
+        "initPxLmtPct": "",
+        "instCategory": "",
+        "instFamily": "",
+        "instId": "XMELI-USDT",
+        "instIdCode": null,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797922800000",
+        "lotSz": "",
+        "maxIcebergSz": "",
+        "maxLmtAmt": "",
+        "maxLmtSz": "",
+        "maxMktAmt": "",
+        "maxMktSz": "",
+        "maxPxLmtPct": "",
+        "maxStopSz": "",
+        "maxTriggerSz": "",
+        "maxTwapSz": "",
+        "minSz": "",
+        "openType": "",
+        "optType": "",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "ruleType": "",
+        "settleCcy": "",
+        "state": "preopen",
+        "stk": "",
+        "tickSz": "",
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638982+00:00",
+      "key": [
+        "okx",
+        "CATERPILLAR-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SWAP",
+      "note": "Official stock category/linear contract/settleCcy prove class and collateral, not cross-venue issuer share units. Face value1 is not canonical price/quantity alias.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "1",
+        "ctType": "linear",
+        "ctVal": "1",
+        "ctValCcy": "CATERPILLAR",
+        "expTime": "",
+        "floatPxLmtPct": "0.02",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "4",
+        "initPxLmtPct": "0.04",
+        "instCategory": "3",
+        "instFamily": "CATERPILLAR-USDT",
+        "instId": "CATERPILLAR-USDT-SWAP",
+        "instIdCode": 623256,
+        "instType": "SWAP",
+        "lever": "20",
+        "listTime": "1797848100000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.01",
+        "maxIcebergSz": "100000000.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "100000000",
+        "maxMktAmt": "",
+        "maxMktSz": "200",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.03",
+        "maxStopSz": "200",
+        "maxTriggerSz": "100000000.0000000000000000",
+        "maxTwapSz": "100000000.0000000000000000",
+        "method": "",
+        "minSz": "0.01",
+        "openType": "fix_price",
+        "optType": "",
+        "posLmtAmt": "350000",
+        "posLmtPct": "25",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "USDT",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.01",
+        "tradeQuoteCcyList": [],
+        "uly": "CATERPILLAR-USDT",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-22T01:06:37.638994+00:00",
+      "key": [
+        "okx",
+        "VT-USDT-SWAP",
+        "perpetual"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SWAP",
+      "note": "Official stock category/linear contract/settleCcy prove class and collateral, not cross-venue issuer share units. Face value1 is not canonical price/quantity alias.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "",
+        "category": "1",
+        "contTdSwTime": "",
+        "ctMult": "1",
+        "ctType": "linear",
+        "ctVal": "1",
+        "ctValCcy": "VT",
+        "expTime": "",
+        "floatPxLmtPct": "0.02",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "4",
+        "initPxLmtPct": "0.04",
+        "instCategory": "3",
+        "instFamily": "VT-USDT",
+        "instId": "VT-USDT-SWAP",
+        "instIdCode": 623269,
+        "instType": "SWAP",
+        "lever": "10",
+        "listTime": "1797847200000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.01",
+        "maxIcebergSz": "100000000.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "100000000",
+        "maxMktAmt": "",
+        "maxMktSz": "1000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.03",
+        "maxStopSz": "1000",
+        "maxTriggerSz": "100000000.0000000000000000",
+        "maxTwapSz": "100000000.0000000000000000",
+        "method": "",
+        "minSz": "0.01",
+        "openType": "fix_price",
+        "optType": "",
+        "posLmtAmt": "350000",
+        "posLmtPct": "25",
+        "preMktSwTime": "",
+        "quoteCcy": "",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "USDT",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.01",
+        "tradeQuoteCcyList": [],
+        "uly": "VT-USDT",
+        "upcChg": []
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-21"
+  "lastUpdatedAt": "2026-12-22"
 }
