@@ -27290,9 +27290,12 @@
       "asset_id": "equity:bitget:reality:rireusdt",
       "underlying_id": "equity:bitget:reality:rireusdt",
       "comparison_key": "equity:bitget:reality:rireusdt/USDT",
-      "comparison_status": "ambiguous",
-      "contract_type": "reality_stock_token",
-      "unit_multiplier": 1
+      "comparison_status": "prohibited",
+      "contract_type": "restricted_reality_stock_token",
+      "unit_multiplier": 1,
+      "unit_alias": "RIRE",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "bitget",
@@ -52862,6 +52865,20 @@
       "contract_type": "equity_perpetual"
     },
     {
+      "canonical_symbol": "STRATO/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "bitget",
+      "raw_symbol": "STRATOUSDT",
+      "market_type": "spot",
+      "asset_id": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+      "underlying_id": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+      "comparison_key": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
       "canonical_symbol": "STRN/USDT",
       "asset_class": "unknown",
       "instrument_kind": "spot",
@@ -59316,6 +59333,34 @@
       "contract_type": "delisted_perpetual"
     },
     {
+      "canonical_symbol": "CLO/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "CLO_USDT",
+      "market_type": "perpetual",
+      "asset_id": "crypto:gate:perpetual-unit-review:clo_usdt",
+      "underlying_id": "crypto:gate:perpetual-unit-review:clo_usdt",
+      "comparison_key": "crypto:gate:perpetual-unit-review:clo_usdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "direct_perpetual"
+    },
+    {
+      "canonical_symbol": "CLO/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "CLO_USDT",
+      "market_type": "spot",
+      "asset_id": "crypto:bsc:0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+      "underlying_id": "crypto:bsc:0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+      "comparison_key": "crypto:bsc:0x81d3a238b02827f62b9f390f947d36d4a5bf89d2/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
       "exchange": "gate",
       "raw_symbol": "CMOC_USDT",
       "market_type": "perpetual",
@@ -60991,6 +61036,34 @@
       "comparison_key": "crypto:gate:delisted:star_usdt/USDT",
       "comparison_status": "prohibited",
       "contract_type": "delisted_perpetual"
+    },
+    {
+      "canonical_symbol": "STAR/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "STAR_USDT",
+      "market_type": "spot",
+      "asset_id": "crypto:bsc:0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "underlying_id": "crypto:bsc:0x8fce7206e3043dd360f115afa956ee31b90b787c",
+      "comparison_key": "crypto:bsc:0x8fce7206e3043dd360f115afa956ee31b90b787c/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
+    },
+    {
+      "canonical_symbol": "STRATO/USDT",
+      "asset_class": "crypto",
+      "instrument_kind": "spot",
+      "settlement_asset": "USDT",
+      "exchange": "gate",
+      "raw_symbol": "STRATO_USDT",
+      "market_type": "spot",
+      "asset_id": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+      "underlying_id": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+      "comparison_key": "crypto:ethereum:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "spot"
     },
     {
       "canonical_symbol": "STRN/USDT",
@@ -66552,6 +66625,20 @@
       "unit_multiplier": 1
     },
     {
+      "canonical_symbol": "XYZ:ADVANTEST/USDC",
+      "asset_class": "unknown",
+      "instrument_kind": "perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "xyz:ADVANTEST",
+      "market_type": "perpetual",
+      "asset_id": "unknown:hyperliquid:unit-review:xyz:advantest",
+      "underlying_id": "unknown:hyperliquid:unit-review:xyz:advantest",
+      "comparison_key": "unknown:hyperliquid:unit-review:xyz:advantest/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "perpetual"
+    },
+    {
       "exchange": "hyperliquid",
       "raw_symbol": "xyz:ALUMINIUM",
       "market_type": "perpetual",
@@ -66572,14 +66659,17 @@
       "market_type": "perpetual",
       "canonical_symbol": "AMEC/USDC",
       "asset_class": "rwa_stock",
-      "asset_id": "equity:hyperliquid:delisted:xyz:amec",
-      "underlying_id": "equity:ticker:amec",
-      "comparison_key": "equity:hyperliquid:delisted:xyz:amec/USDC",
-      "comparison_status": "prohibited",
+      "asset_id": "equity:hyperliquid:unit-review:xyz:amec",
+      "underlying_id": "equity:hyperliquid:unit-review:xyz:amec",
+      "comparison_key": "equity:hyperliquid:unit-review:xyz:amec/USDC",
+      "comparison_status": "ambiguous",
       "instrument_kind": "equity_perpetual",
-      "contract_type": "delisted_perpetual",
+      "contract_type": "equity_perpetual",
       "settlement_asset": "USDC",
-      "unit_multiplier": 1
+      "unit_multiplier": 1,
+      "unit_alias": "XYZ:AMEC",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "canonical_symbol": "APP/USDC",
@@ -66701,14 +66791,17 @@
       "market_type": "perpetual",
       "canonical_symbol": "XYZ:IBIDEN/USDC",
       "asset_class": "unknown",
-      "asset_id": "unknown:hyperliquid:delisted:xyz:ibiden",
-      "underlying_id": "unknown:ticker:xyz:ibiden",
-      "comparison_key": "unknown:hyperliquid:delisted:xyz:ibiden/USDC",
-      "comparison_status": "prohibited",
+      "asset_id": "unknown:hyperliquid:unit-review:xyz:ibiden",
+      "underlying_id": "unknown:hyperliquid:unit-review:xyz:ibiden",
+      "comparison_key": "unknown:hyperliquid:unit-review:xyz:ibiden/USDC",
+      "comparison_status": "ambiguous",
       "instrument_kind": "perpetual",
-      "contract_type": "delisted_perpetual",
+      "contract_type": "perpetual",
       "settlement_asset": "USDC",
-      "unit_multiplier": 1
+      "unit_multiplier": 1,
+      "unit_alias": "XYZ:IBIDEN",
+      "canonical_price_multiplier": 1,
+      "canonical_quantity_multiplier": 1
     },
     {
       "exchange": "hyperliquid",
@@ -67008,6 +67101,20 @@
       "comparison_key": "unknown:hyperliquid:unit-review:xyz:stx/USDC",
       "comparison_status": "ambiguous",
       "contract_type": "unverified_perpetual"
+    },
+    {
+      "canonical_symbol": "TENCENT/USDC",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "hyperliquid",
+      "raw_symbol": "xyz:TENCENT",
+      "market_type": "perpetual",
+      "asset_id": "equity:hyperliquid:unit-review:xyz:tencent",
+      "underlying_id": "equity:hyperliquid:unit-review:xyz:tencent",
+      "comparison_key": "equity:hyperliquid:unit-review:xyz:tencent/USDC",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "TQQQ/USDC",
@@ -69518,17 +69625,17 @@
     },
     {
       "canonical_symbol": "XJD/USDT",
-      "asset_class": "unknown",
+      "asset_class": "rwa_stock",
       "instrument_kind": "spot",
       "settlement_asset": "USDT",
       "exchange": "okx",
       "raw_symbol": "XJD-USDT",
       "market_type": "spot",
-      "asset_id": "unknown:okx:preopen:xjd-usdt",
-      "underlying_id": "unknown:okx:preopen:xjd-usdt",
-      "comparison_key": "unknown:okx:preopen:xjd-usdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "preopen_spot"
+      "asset_id": "equity:okx:spot-unit-review:xjd-usdt",
+      "underlying_id": "equity:okx:spot-unit-review:xjd-usdt",
+      "comparison_key": "equity:okx:spot-unit-review:xjd-usdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "stock_spot_unverified"
     },
     {
       "canonical_symbol": "XJNJ/USDC",
@@ -69589,17 +69696,17 @@
     },
     {
       "canonical_symbol": "XMELI/USDT",
-      "asset_class": "unknown",
+      "asset_class": "rwa_stock",
       "instrument_kind": "spot",
       "settlement_asset": "USDT",
       "exchange": "okx",
       "raw_symbol": "XMELI-USDT",
       "market_type": "spot",
-      "asset_id": "unknown:okx:preopen:xmeli-usdt",
-      "underlying_id": "unknown:okx:preopen:xmeli-usdt",
-      "comparison_key": "unknown:okx:preopen:xmeli-usdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "preopen_spot"
+      "asset_id": "equity:okx:spot-unit-review:xmeli-usdt",
+      "underlying_id": "equity:okx:spot-unit-review:xmeli-usdt",
+      "comparison_key": "equity:okx:spot-unit-review:xmeli-usdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "stock_spot_unverified"
     },
     {
       "canonical_symbol": "XMSFT/USDC",
@@ -69617,17 +69724,17 @@
     },
     {
       "canonical_symbol": "XOXY/USDT",
-      "asset_class": "unknown",
+      "asset_class": "rwa_stock",
       "instrument_kind": "spot",
       "settlement_asset": "USDT",
       "exchange": "okx",
       "raw_symbol": "XOXY-USDT",
       "market_type": "spot",
-      "asset_id": "unknown:okx:preopen:xoxy-usdt",
-      "underlying_id": "unknown:okx:preopen:xoxy-usdt",
-      "comparison_key": "unknown:okx:preopen:xoxy-usdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "preopen_spot"
+      "asset_id": "equity:okx:spot-unit-review:xoxy-usdt",
+      "underlying_id": "equity:okx:spot-unit-review:xoxy-usdt",
+      "comparison_key": "equity:okx:spot-unit-review:xoxy-usdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "stock_spot_unverified"
     },
     {
       "canonical_symbol": "XPLTR/USDC",
@@ -69673,17 +69780,17 @@
     },
     {
       "canonical_symbol": "XTENCENT/USDT",
-      "asset_class": "unknown",
+      "asset_class": "rwa_stock",
       "instrument_kind": "spot",
       "settlement_asset": "USDT",
       "exchange": "okx",
       "raw_symbol": "XTENCENT-USDT",
       "market_type": "spot",
-      "asset_id": "unknown:okx:preopen:xtencent-usdt",
-      "underlying_id": "unknown:okx:preopen:xtencent-usdt",
-      "comparison_key": "unknown:okx:preopen:xtencent-usdt/USDT",
-      "comparison_status": "prohibited",
-      "contract_type": "preopen_spot"
+      "asset_id": "equity:okx:spot-unit-review:xtencent-usdt",
+      "underlying_id": "equity:okx:spot-unit-review:xtencent-usdt",
+      "comparison_key": "equity:okx:spot-unit-review:xtencent-usdt/USDT",
+      "comparison_status": "ambiguous",
+      "contract_type": "stock_spot_unverified"
     },
     {
       "canonical_symbol": "XTSM/USDC",
@@ -70752,6 +70859,20 @@
       "instrument_kind": "equity_perpetual",
       "settlement_asset": "USDC",
       "unit_multiplier": 1
+    },
+    {
+      "canonical_symbol": "API/USD",
+      "asset_class": "rwa_stock",
+      "instrument_kind": "equity_perpetual",
+      "settlement_asset": "USDC",
+      "exchange": "qfex",
+      "raw_symbol": "API-USD",
+      "market_type": "perpetual",
+      "asset_id": "equity:qfex:unit-review:api-usd",
+      "underlying_id": "equity:qfex:unit-review:api-usd",
+      "comparison_key": "equity:qfex:unit-review:api-usd/USD",
+      "comparison_status": "ambiguous",
+      "contract_type": "equity_perpetual"
     },
     {
       "canonical_symbol": "APP/USD",

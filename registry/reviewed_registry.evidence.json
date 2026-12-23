@@ -152863,7 +152863,861 @@
         "uly": "VT-USDT",
         "upcChg": []
       }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659121+00:00",
+      "key": [
+        "bitget",
+        "RIREUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Immediate fresh native limit_open; exact Reality wrapper restriction, no global issuer/commodity reclassification.",
+      "official": {
+        "symbol": "RIREUSDT",
+        "category": "SPOT",
+        "baseCoin": "rIRE",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Defiance Daily Target 2X Long IREN ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US88636Y8883",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "limit_open",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1791540316622"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659153+00:00",
+      "key": [
+        "qfex",
+        "API-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Official equity category and native perpetual/collateral, not issuer/share unit equivalence or crypto API. USD reference differs from USDC margin.",
+      "official": {
+        "reference": {
+          "clobPairId": "393",
+          "symbol": "API-USD",
+          "underlier_price": "4.24696464",
+          "price_change_24h": "",
+          "default_max_leverage": 10,
+          "isolated_only": true,
+          "tick_size": "0.01",
+          "lot_size": "0.1",
+          "min_price": "4.03461641",
+          "max_price": "4.45931287",
+          "min_quantity": "1",
+          "max_quantity": "10000000",
+          "base_asset": "API",
+          "quote_asset": "USD",
+          "margin_asset": "USDC",
+          "order_time_in_force": [
+            "GTC",
+            "IOC",
+            "FOK"
+          ],
+          "order_types": [
+            "LIMIT",
+            "MARKET",
+            "ALO"
+          ],
+          "market_hours": {
+            "friday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "monday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "saturday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "sunday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "thursday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "13:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "13:00:00",
+                "close": "16:59:59"
+              },
+              {
+                "session": "weekend",
+                "open": "17:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "tuesday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "tz": "America/New_York",
+            "wednesday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ]
+          },
+          "status": "ACTIVE",
+          "product_category": "EQUITY",
+          "open_interest_limits": {
+            "concentration_threshold": "10000000",
+            "max_participant_pct": 10
+          }
+        },
+        "contract": {
+          "ticker_id": "API-USD",
+          "base_currency": "API",
+          "target_currency": "USD",
+          "last_price": "4.32",
+          "base_volume": "32406.773",
+          "target_volume": "131389.18227",
+          "product_type": "Perpetual",
+          "open_interest": "64707.146",
+          "open_interest_usd": "274808.96101731743",
+          "long_open_interest": "32353.573",
+          "long_open_interest_usd": "137404.48050865871",
+          "short_open_interest": "32353.573",
+          "short_open_interest_usd": "137404.48050865871",
+          "index_price": "4.24696464",
+          "index_currency": "USD",
+          "funding_rate": "0",
+          "funding_interval_minutes": 60,
+          "next_funding_rate": "0",
+          "next_funding_rate_timestamp": 1797987595
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659170+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:IBIDEN",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or ticker-only identity, retain exact venue product and current class hint; active does not certify jurisdiction/share units. Unknown class stays unknown.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 2,
+          "name": "xyz:IBIDEN",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-06-29T15:03:39.631650333",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659187+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:AMEC",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or ticker-only identity, retain exact venue product and current class hint; active does not certify jurisdiction/share units. Unknown class stays unknown.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 1,
+          "name": "xyz:AMEC",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-21T10:02:24.957036381",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659197+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:TENCENT",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or ticker-only identity, retain exact venue product and current class hint; active does not certify jurisdiction/share units. Unknown class stays unknown.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 1,
+          "name": "xyz:TENCENT",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-02T16:02:56.628092974",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659209+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:ADVANTEST",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or ticker-only identity, retain exact venue product and current class hint; active does not certify jurisdiction/share units. Unknown class stays unknown.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 2,
+          "name": "xyz:ADVANTEST",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-21T10:02:24.957036381",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659218+00:00",
+      "key": [
+        "gate",
+        "CLO_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currencies/CLO",
+      "note": "Exact current Gate currency name and BSC address identify this token; no global ticker/project equivalence or other-venue contract-unit proof. Disabled withdrawals retained as evidence, not delisting. Generic tokenized_security_info underlying alone is not equity proof.",
+      "official": {
+        "currency": "CLO",
+        "name": "Clovis Network",
+        "delisted": false,
+        "withdraw_disabled": true,
+        "withdraw_delayed": false,
+        "deposit_disabled": false,
+        "trade_disabled": false,
+        "fixed_rate": "",
+        "chain": "BSC",
+        "chains": [
+          {
+            "name": "BSC",
+            "addr": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+            "withdraw_disabled": true,
+            "withdraw_delayed": false,
+            "deposit_disabled": false
+          }
+        ],
+        "total_supply": "1000000000",
+        "market_cap": "11454061.854443705",
+        "tokenized_security_info": {
+          "underlying": "CLO",
+          "current_multiplier": ""
+        },
+        "category": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659229+00:00",
+      "key": [
+        "gate",
+        "STAR_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currencies/STAR",
+      "note": "Exact current Gate currency name and BSC address identify this token; no global ticker/project equivalence or other-venue contract-unit proof. Disabled withdrawals retained as evidence, not delisting. Generic tokenized_security_info underlying alone is not equity proof.",
+      "official": {
+        "currency": "STAR",
+        "name": "Starpower",
+        "delisted": false,
+        "withdraw_disabled": true,
+        "withdraw_delayed": false,
+        "deposit_disabled": false,
+        "trade_disabled": false,
+        "fixed_rate": "",
+        "chain": "BSC",
+        "chains": [
+          {
+            "name": "BSC",
+            "addr": "0x8fce7206e3043dd360f115afa956ee31b90b787c",
+            "withdraw_disabled": true,
+            "withdraw_delayed": false,
+            "deposit_disabled": false
+          }
+        ],
+        "total_supply": "1000000000",
+        "market_cap": "64295.37958532741",
+        "tokenized_security_info": {
+          "underlying": "STAR",
+          "current_multiplier": ""
+        },
+        "category": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659239+00:00",
+      "key": [
+        "gate",
+        "CLO_USDT",
+        "perpetual"
+      ],
+      "source": "https://api.gateio.ws/api/v4/futures/usdt/contracts",
+      "note": "Current direct perpetual remains separate from same-name spot and cross-venue ticker. quanto_multiplier10 is contract face/count evidence, not canonical token alias or certified unit comparison.",
+      "official": {
+        "funding_rate_indicative": "0.0001",
+        "mark_price_round": "0.00001",
+        "funding_offset": 0,
+        "in_delisting": false,
+        "risk_limit_base": "5000",
+        "interest_rate": "0.0003",
+        "index_price": "0.04344",
+        "order_price_round": "0.00001",
+        "order_size_min": 1,
+        "enable_decimal": false,
+        "ref_rebate_rate": "0.2",
+        "name": "CLO_USDT",
+        "ref_discount_rate": "0",
+        "order_price_deviate": "0.2",
+        "maintenance_rate": "0.025",
+        "mark_type": "index",
+        "funding_interval": 28800,
+        "type": "direct",
+        "risk_limit_step": "4995000",
+        "enable_bonus": true,
+        "enable_credit": true,
+        "leverage_min": "1",
+        "funding_rate": "0.0001",
+        "last_price": "0.04346",
+        "mark_price": "0.04346",
+        "order_size_max": 30000,
+        "funding_next_apply": 1798012800,
+        "short_users": 191,
+        "config_change_time": 1797839756,
+        "create_time": 1760439978,
+        "trade_size": 442142198,
+        "position_size": 403041,
+        "long_users": 171,
+        "quanto_multiplier": "10",
+        "funding_impact_value": "5000",
+        "leverage_max": "20",
+        "cross_leverage_default": "10",
+        "risk_limit_max": "5000000",
+        "maker_fee_rate": "-0.0001",
+        "taker_fee_rate": "0.00075",
+        "orders_limit": 100,
+        "trade_id": 9830260,
+        "orderbook_id": 2298967029,
+        "funding_cap_ratio": "0.75",
+        "voucher_leverage": "0",
+        "is_pre_market": false,
+        "status": "trading",
+        "launch_time": 1760441400,
+        "enable_circuit_breaker": false,
+        "funding_rate_limit": "0.02",
+        "market_order_slip_ratio": "0.05",
+        "market_order_size_max": "20000",
+        "contract_type": ""
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659248+00:00",
+      "key": [
+        "gate",
+        "STRATO_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currencies/STRATO",
+      "note": "Both official spot currency directories give same Ethereum contract; classify exact spot as crypto with contract-based identity, no global alias. Quote/credit-unit and transfer conditions not fully certified; keep ambiguous; withdrawals currently disabled.",
+      "official": {
+        "gateCurrency": {
+          "currency": "STRATO",
+          "name": "Strato",
+          "delisted": false,
+          "withdraw_disabled": true,
+          "withdraw_delayed": false,
+          "deposit_disabled": false,
+          "trade_disabled": false,
+          "fixed_rate": "",
+          "chain": "ETH",
+          "chains": [
+            {
+              "name": "ETH",
+              "addr": "0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+              "withdraw_disabled": true,
+              "withdraw_delayed": false,
+              "deposit_disabled": false
+            }
+          ],
+          "total_supply": "100000000",
+          "market_cap": "18737950.0",
+          "tokenized_security_info": {
+            "underlying": "STRATO",
+            "current_multiplier": ""
+          },
+          "category": []
+        },
+        "bitgetCurrency": {
+          "code": "00000",
+          "msg": "success",
+          "requestTime": 1797987838427,
+          "data": [
+            {
+              "coinId": "5839",
+              "coin": "STRATO",
+              "transfer": "true",
+              "chains": [
+                {
+                  "chain": "ERC20",
+                  "needTag": "false",
+                  "withdrawable": "false",
+                  "rechargeable": "true",
+                  "withdrawFee": "1.185242",
+                  "extraWithdrawFee": "0",
+                  "depositConfirm": "12",
+                  "withdrawConfirm": "64",
+                  "minDepositAmount": "0.011852",
+                  "minWithdrawAmount": "11.852413",
+                  "browserUrl": "https://etherscan.io/tx/",
+                  "contractAddress": "0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+                  "withdrawStep": "0",
+                  "withdrawMinScale": "6",
+                  "congestion": "normal"
+                }
+              ],
+              "areaCoin": "no"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659258+00:00",
+      "key": [
+        "bitget",
+        "STRATOUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v2/spot/public/coins?coin=STRATO",
+      "note": "Both official spot currency directories give same Ethereum contract; classify exact spot as crypto with contract-based identity, no global alias. Quote/credit-unit and transfer conditions not fully certified; keep ambiguous; withdrawals currently disabled.",
+      "official": {
+        "gateCurrency": {
+          "currency": "STRATO",
+          "name": "Strato",
+          "delisted": false,
+          "withdraw_disabled": true,
+          "withdraw_delayed": false,
+          "deposit_disabled": false,
+          "trade_disabled": false,
+          "fixed_rate": "",
+          "chain": "ETH",
+          "chains": [
+            {
+              "name": "ETH",
+              "addr": "0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+              "withdraw_disabled": true,
+              "withdraw_delayed": false,
+              "deposit_disabled": false
+            }
+          ],
+          "total_supply": "100000000",
+          "market_cap": "18737950.0",
+          "tokenized_security_info": {
+            "underlying": "STRATO",
+            "current_multiplier": ""
+          },
+          "category": []
+        },
+        "bitgetCurrency": {
+          "code": "00000",
+          "msg": "success",
+          "requestTime": 1797987838427,
+          "data": [
+            {
+              "coinId": "5839",
+              "coin": "STRATO",
+              "transfer": "true",
+              "chains": [
+                {
+                  "chain": "ERC20",
+                  "needTag": "false",
+                  "withdrawable": "false",
+                  "rechargeable": "true",
+                  "withdrawFee": "1.185242",
+                  "extraWithdrawFee": "0",
+                  "depositConfirm": "12",
+                  "withdrawConfirm": "64",
+                  "minDepositAmount": "0.011852",
+                  "minWithdrawAmount": "11.852413",
+                  "browserUrl": "https://etherscan.io/tx/",
+                  "contractAddress": "0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6",
+                  "withdrawStep": "0",
+                  "withdrawMinScale": "6",
+                  "congestion": "normal"
+                }
+              ],
+              "areaCoin": "no"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659270+00:00",
+      "key": [
+        "okx",
+        "XJD-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Now live with official category3 and exact base/quote. Preserve separate stock-related spot product, not inferred issuer share ratio or cross-venue cash security. Remove preopen phase only; scope remains ambiguous.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "XJD",
+        "category": "1",
+        "contTdSwTime": "1797924600000",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "0.01",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "12",
+        "initPxLmtPct": "0.02",
+        "instCategory": "3",
+        "instFamily": "",
+        "instId": "XJD-USDT",
+        "instIdCode": 623340,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797921000000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.0001",
+        "maxIcebergSz": "99999999999999.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "99999999999999",
+        "maxMktAmt": "1000000",
+        "maxMktSz": "1000000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.02",
+        "maxStopSz": "1000000",
+        "maxTriggerSz": "99999999999999.0000000000000000",
+        "maxTwapSz": "99999999999999.0000000000000000",
+        "method": "",
+        "minSz": "0.1",
+        "openType": "pre_quote",
+        "optType": "",
+        "posLmtAmt": "",
+        "posLmtPct": "",
+        "preMktSwTime": "",
+        "quoteCcy": "USDT",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.001",
+        "tradeQuoteCcyList": [
+          "USDT"
+        ],
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659280+00:00",
+      "key": [
+        "okx",
+        "XMELI-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Now live with official category3 and exact base/quote. Preserve separate stock-related spot product, not inferred issuer share ratio or cross-venue cash security. Remove preopen phase only; scope remains ambiguous.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "XMELI",
+        "category": "1",
+        "contTdSwTime": "1797926400000",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "0.01",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "12",
+        "initPxLmtPct": "0.02",
+        "instCategory": "3",
+        "instFamily": "",
+        "instId": "XMELI-USDT",
+        "instIdCode": 623341,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797922800000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.000001",
+        "maxIcebergSz": "999999999999.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "999999999999",
+        "maxMktAmt": "1000000",
+        "maxMktSz": "1000000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.02",
+        "maxStopSz": "1000000",
+        "maxTriggerSz": "999999999999.0000000000000000",
+        "maxTwapSz": "999999999999.0000000000000000",
+        "method": "",
+        "minSz": "0.001",
+        "openType": "pre_quote",
+        "optType": "",
+        "posLmtAmt": "",
+        "posLmtPct": "",
+        "preMktSwTime": "",
+        "quoteCcy": "USDT",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.1",
+        "tradeQuoteCcyList": [
+          "USDT"
+        ],
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659290+00:00",
+      "key": [
+        "okx",
+        "XOXY-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Now live with official category3 and exact base/quote. Preserve separate stock-related spot product, not inferred issuer share ratio or cross-venue cash security. Remove preopen phase only; scope remains ambiguous.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "XOXY",
+        "category": "1",
+        "contTdSwTime": "1797928200000",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "0.01",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "12",
+        "initPxLmtPct": "0.02",
+        "instCategory": "3",
+        "instFamily": "",
+        "instId": "XOXY-USDT",
+        "instIdCode": 623342,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797924600000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.0001",
+        "maxIcebergSz": "99999999999999.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "99999999999999",
+        "maxMktAmt": "1000000",
+        "maxMktSz": "1000000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.02",
+        "maxStopSz": "1000000",
+        "maxTriggerSz": "99999999999999.0000000000000000",
+        "maxTwapSz": "99999999999999.0000000000000000",
+        "method": "",
+        "minSz": "0.1",
+        "openType": "pre_quote",
+        "optType": "",
+        "posLmtAmt": "",
+        "posLmtPct": "",
+        "preMktSwTime": "",
+        "quoteCcy": "USDT",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.001",
+        "tradeQuoteCcyList": [
+          "USDT"
+        ],
+        "uly": "",
+        "upcChg": []
+      }
+    },
+    {
+      "reviewedAt": "2026-12-23T01:06:56.659300+00:00",
+      "key": [
+        "okx",
+        "XTENCENT-USDT",
+        "spot"
+      ],
+      "source": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+      "note": "Now live with official category3 and exact base/quote. Preserve separate stock-related spot product, not inferred issuer share ratio or cross-venue cash security. Remove preopen phase only; scope remains ambiguous.",
+      "official": {
+        "alias": "",
+        "auctionEndTime": "",
+        "baseCcy": "XTENCENT",
+        "category": "1",
+        "contTdSwTime": "1797922800000",
+        "ctMult": "",
+        "ctType": "",
+        "ctVal": "",
+        "ctValCcy": "",
+        "expTime": "",
+        "floatPxLmtPct": "0.01",
+        "freq": "",
+        "futureSettlement": false,
+        "groupId": "12",
+        "initPxLmtPct": "0.02",
+        "instCategory": "3",
+        "instFamily": "",
+        "instId": "XTENCENT-USDT",
+        "instIdCode": 623339,
+        "instType": "SPOT",
+        "lever": "",
+        "listTime": "1797919200000",
+        "longPosRemainingQuota": "",
+        "lotSz": "0.0001",
+        "maxIcebergSz": "99999999999999.0000000000000000",
+        "maxLmtAmt": "20000000",
+        "maxLmtSz": "99999999999999",
+        "maxMktAmt": "1000000",
+        "maxMktSz": "1000000",
+        "maxPlatOICoinLmt": "",
+        "maxPlatOILmt": "",
+        "maxPxLmtPct": "0.02",
+        "maxStopSz": "1000000",
+        "maxTriggerSz": "99999999999999.0000000000000000",
+        "maxTwapSz": "99999999999999.0000000000000000",
+        "method": "",
+        "minSz": "0.1",
+        "openType": "pre_quote",
+        "optType": "",
+        "posLmtAmt": "",
+        "posLmtPct": "",
+        "preMktSwTime": "",
+        "quoteCcy": "USDT",
+        "rpiMinLevel": "2",
+        "rpiMinPxBand": "20",
+        "ruleType": "normal",
+        "seriesId": "",
+        "settleCcy": "",
+        "shortPosRemainingQuota": "",
+        "state": "live",
+        "stk": "",
+        "tickSz": "0.001",
+        "tradeQuoteCcyList": [
+          "USDT"
+        ],
+        "uly": "",
+        "upcChg": []
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-22"
+  "lastUpdatedAt": "2026-12-23"
 }
