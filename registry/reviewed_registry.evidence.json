@@ -153717,7 +153717,3134 @@
         "uly": "",
         "upcChg": []
       }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051254+00:00",
+      "key": [
+        "binance",
+        "INTCUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "INTCUSDC",
+        "pair": "INTCUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018200000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "INTC",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "100000",
+            "stepSize": "0.01"
+          },
+          {
+            "maxQty": "10000",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01"
+          },
+          {
+            "filterType": "MAX_NUM_ORDERS",
+            "limit": 200
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051281+00:00",
+      "key": [
+        "binance",
+        "MUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "MUUSDC",
+        "pair": "MUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018500000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "MU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000",
+            "maxPrice": "20000",
+            "minPrice": "0.01000"
+          },
+          {
+            "maxQty": "10000",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "1000"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051293+00:00",
+      "key": [
+        "binance",
+        "NVDAUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "NVDAUSDC",
+        "pair": "NVDAUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798018800000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "NVDA",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "minPrice": "0.01000",
+            "maxPrice": "20000"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "30000",
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "3000",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051305+00:00",
+      "key": [
+        "binance",
+        "SKHYUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "SKHYUSDC",
+        "pair": "SKHYUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019100000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SKHY",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "tickSize": "0.01000",
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "minPrice": "0.01000"
+          },
+          {
+            "minQty": "0.01",
+            "stepSize": "0.01",
+            "maxQty": "30000",
+            "filterType": "LOT_SIZE"
+          },
+          {
+            "maxQty": "2300",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "filterType": "MARKET_LOT_SIZE"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "multiplierUp": "1.0300",
+            "filterType": "PERCENT_PRICE",
+            "multiplierDown": "0.9700",
+            "multiplierDecimal": "4"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051319+00:00",
+      "key": [
+        "binance",
+        "SPCXUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "SPCXUSDC",
+        "pair": "SPCXUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019400000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "SPCX",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "filterType": "PRICE_FILTER",
+            "maxPrice": "20000",
+            "tickSize": "0.01000",
+            "minPrice": "0.01000"
+          },
+          {
+            "filterType": "LOT_SIZE",
+            "minQty": "0.01",
+            "maxQty": "300000",
+            "stepSize": "0.01"
+          },
+          {
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "maxQty": "30000"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "filterType": "MIN_NOTIONAL",
+            "notional": "5"
+          },
+          {
+            "filterType": "PERCENT_PRICE",
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051331+00:00",
+      "key": [
+        "binance",
+        "KORUUSDC",
+        "perpetual"
+      ],
+      "source": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+      "note": "Remove prelaunch phase only. Independent share/ADR/leverage/pre-IPO product units remain unverified; no cross-venue automatic comparison.",
+      "official": {
+        "symbol": "KORUUSDC",
+        "pair": "KORUUSDC",
+        "contractType": "TRADIFI_PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1798019700000,
+        "status": "TRADING",
+        "maintMarginPercent": "2.5000",
+        "requiredMarginPercent": "5.0000",
+        "baseAsset": "KORU",
+        "quoteAsset": "USDC",
+        "marginAsset": "USDC",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "EQUITY",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "triggerProtect": "0.0300",
+        "liquidationFee": "0.015000",
+        "marketTakeBound": "0.03",
+        "maxMoveOrderLimit": 10000,
+        "filters": [
+          {
+            "maxPrice": "20000",
+            "minPrice": "0.00100",
+            "tickSize": "0.00100",
+            "filterType": "PRICE_FILTER"
+          },
+          {
+            "stepSize": "0.01",
+            "minQty": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "400000"
+          },
+          {
+            "minQty": "0.01",
+            "maxQty": "40000",
+            "filterType": "MARKET_LOT_SIZE",
+            "stepSize": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDecimal": "4",
+            "multiplierUp": "1.0300",
+            "multiplierDown": "0.9700",
+            "filterType": "PERCENT_PRICE"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "FOK",
+          "GTX",
+          "GTD"
+        ],
+        "permissionSets": [
+          "GRID",
+          "COPY",
+          "RPI",
+          "DCA",
+          "PSB"
+        ]
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051341+00:00",
+      "key": [
+        "aster",
+        "FUTUUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "FUTUUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0100",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0100"
+          },
+          {
+            "stepSize": "0.010",
+            "filterType": "LOT_SIZE",
+            "maxQty": "500",
+            "minQty": "0.010"
+          },
+          {
+            "stepSize": "0.010",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.010"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1779448785462,
+        "pair": "FUTUUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1779449400000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "FUTU",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 4,
+        "quantityPrecision": 3,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Futu",
+          "Stock",
+          "股票",
+          "富途证券",
+          "富途",
+          "股票",
+          "富途證券",
+          "富途"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051356+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "PRE_SETTLE",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051366+00:00",
+      "key": [
+        "aster",
+        "TMXUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "TMXUSDT",
+        "filters": [
+          {
+            "minPrice": "0.0000100",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.0000100"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "LOT_SIZE",
+            "maxQty": "2000000",
+            "minQty": "1"
+          },
+          {
+            "stepSize": "1",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "20000",
+            "minQty": "1"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9000",
+            "multiplierUp": "1.1000",
+            "ltMultiplierDown": "0.9000",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.1000"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1787657909970,
+        "pair": "TMXUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1787661000000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "TMX",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 7,
+        "quantityPrecision": 0,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [],
+        "symbolType": 0,
+        "tradingMode": 0,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "{}",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "1000.00",
+        "tags": [
+          "TermMax"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.1000",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.10"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051375+00:00",
+      "key": [
+        "aster",
+        "GPROUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "GPROUSD1",
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "maxPrice": "2000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "2000000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "100000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1788364604337,
+        "pair": "GPROUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1788372600000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "GPRO",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "AOS2",
+          "USD1-RWA"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "GoPro",
+          "Stock",
+          "股票",
+          "GoPro",
+          "运动相机",
+          "股票",
+          "GoPro",
+          "運動相機"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051385+00:00",
+      "key": [
+        "aster",
+        "BNCUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "BNCUSD1",
+        "filters": [
+          {
+            "minPrice": "0.00100",
+            "maxPrice": "2000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.00100"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "100000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1789735858279,
+        "pair": "BNCUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1789739400000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "BNC",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "AOS2",
+          "USD1-RWA"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051394+00:00",
+      "key": [
+        "aster",
+        "OURAUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "OURAUSD1",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "200",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "30000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "15000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1790151293528,
+        "pair": "OURAUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1790153700000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "OURA",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "pre-launch",
+          "STOCK",
+          "AOS2",
+          "USD1-RWA"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "{}",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051404+00:00",
+      "key": [
+        "aster",
+        "ACNUSD1",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Exact native inactive phase. USD1 base/quote/margin explicitly supplied by native record; formerly unresolved USD1 products retain unknown category, not same-name stock/crypto guesses. No synthetic expiry.",
+      "official": {
+        "symbol": "ACNUSD1",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "20000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "10000",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "2000",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9700",
+            "multiplierUp": "1.0300",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1790874677788,
+        "pair": "ACNUSD1",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 1798016400000,
+        "onboardDate": 1790877000000,
+        "status": "SETTLING",
+        "maintMarginPercent": "16.6600",
+        "requiredMarginPercent": "33.3300",
+        "baseAsset": "ACN",
+        "quoteAsset": "USD1",
+        "marginAsset": "USD1",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK",
+          "AOS2",
+          "USD1-RWA"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051413+00:00",
+      "key": [
+        "lighter",
+        "ANSEM",
+        "perpetual"
+      ],
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/orderBooks",
+      "note": "Exact native inactive market id. Existing observed canonical quote/settlement preserved for exclusion only; quote_asset_id0 has no current assetDetails mapping, so this does not independently certify USDC or USDG and no0->3 inference is made.",
+      "official": {
+        "symbol": "ANSEM",
+        "market_id": 219,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "inactive",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "40.0",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "5000000.000000",
+        "supported_size_decimals": 1,
+        "supported_price_decimals": 5,
+        "supported_quote_decimals": 6,
+        "created_at": "1785337042413",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "599520383.6",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051426+00:00",
+      "key": [
+        "lighter-robinhood",
+        "ANSEM",
+        "perpetual"
+      ],
+      "source": "https://api.rh.lighter.xyz/api/v1/orderBooks",
+      "note": "Exact native inactive market id. Existing observed canonical quote/settlement preserved for exclusion only; quote_asset_id0 has no current assetDetails mapping, so this does not independently certify USDC or USDG and no0->3 inference is made.",
+      "official": {
+        "symbol": "ANSEM",
+        "market_id": 39,
+        "market_type": "perp",
+        "base_asset_id": 0,
+        "quote_asset_id": 0,
+        "status": "inactive",
+        "taker_fee": "0.0000",
+        "is_taker_fee_enabled": true,
+        "maker_fee": "0.0000",
+        "is_maker_fee_enabled": true,
+        "liquidation_fee": "1.0000",
+        "min_base_amount": "30.0",
+        "min_quote_amount": "10.000000",
+        "order_quote_limit": "5000000.000000",
+        "supported_size_decimals": 1,
+        "supported_price_decimals": 5,
+        "supported_quote_decimals": 6,
+        "created_at": "1786729073837",
+        "multiplier": "1.000000000000000000",
+        "start_timestamp": 0,
+        "end_timestamp": 0,
+        "open_interest": "0.000000",
+        "open_interest_limit": "598444045.4",
+        "open_interest_usd": "0.000000",
+        "outcome": 0,
+        "operator_account_index": 1,
+        "fee_collector_account_index": 0,
+        "settlement_cap": 0,
+        "settlement_type": 0,
+        "settlement_price": 0,
+        "default_price": 0,
+        "is_frozen": false,
+        "market_deployer": "lighter"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051443+00:00",
+      "key": [
+        "bitget",
+        "RIREUSDT",
+        "spot"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=SPOT",
+      "note": "Native restored online; keep independent Reality wrapper and unit review.",
+      "official": {
+        "symbol": "RIREUSDT",
+        "category": "SPOT",
+        "baseCoin": "rIRE",
+        "quoteCoin": "USDT",
+        "symbolType": "stock",
+        "fullName": "Defiance Daily Target 2X Long IREN ETF",
+        "instrumentType": "etf",
+        "marketRegion": "US",
+        "isin": "US88636Y8883",
+        "buyLimitPriceRatio": "0.1",
+        "sellLimitPriceRatio": "0.1",
+        "minOrderQty": "0",
+        "maxOrderQty": "0",
+        "pricePrecision": "2",
+        "quantityPrecision": "0",
+        "quotePrecision": "2",
+        "minOrderAmount": "10",
+        "maxMarketOrderAmount": "500000.0",
+        "maxSymbolOrderNum": "",
+        "maxProductOrderNum": "400",
+        "status": "online",
+        "maintainTime": "",
+        "areaSymbol": "yes",
+        "maxPositionNum": "200",
+        "isReality": "yes",
+        "launchTime": "1798034812065"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051455+00:00",
+      "key": [
+        "qfex",
+        "CRL-USD",
+        "perpetual"
+      ],
+      "source": "https://api.qfex.com/refdata",
+      "note": "Official equity/Perpetual with USDC margin;USD reference does not prove selected units or cash shares.",
+      "official": {
+        "reference": {
+          "clobPairId": "394",
+          "symbol": "CRL-USD",
+          "underlier_price": "356.495",
+          "price_change_24h": "",
+          "default_max_leverage": 10,
+          "isolated_only": false,
+          "tick_size": "0.01",
+          "lot_size": "0.001",
+          "min_price": "329.757875",
+          "max_price": "383.232125",
+          "min_quantity": "0.01",
+          "max_quantity": "10000000",
+          "base_asset": "CRL",
+          "quote_asset": "USD",
+          "margin_asset": "USDC",
+          "order_time_in_force": [
+            "GTC",
+            "IOC",
+            "FOK"
+          ],
+          "order_types": [
+            "LIMIT",
+            "MARKET",
+            "ALO"
+          ],
+          "market_hours": {
+            "friday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "monday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "saturday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "sunday": [
+              {
+                "session": "weekend",
+                "open": "00:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "thursday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "13:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "13:00:00",
+                "close": "16:59:59"
+              },
+              {
+                "session": "weekend",
+                "open": "17:00:00",
+                "close": "23:59:59"
+              }
+            ],
+            "tuesday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ],
+            "tz": "America/New_York",
+            "wednesday": [
+              {
+                "session": "pre_market",
+                "open": "04:00:00",
+                "close": "09:30:00"
+              },
+              {
+                "session": "open",
+                "open": "09:30:00",
+                "close": "16:00:00"
+              },
+              {
+                "session": "post_market",
+                "open": "16:00:00",
+                "close": "19:59:59"
+              }
+            ]
+          },
+          "status": "ACTIVE",
+          "product_category": "EQUITY",
+          "open_interest_limits": {
+            "concentration_threshold": "10000000",
+            "max_participant_pct": 10
+          }
+        },
+        "contract": {
+          "ticker_id": "CRL-USD",
+          "base_currency": "CRL",
+          "target_currency": "USD",
+          "last_price": "356.5",
+          "base_volume": "203.90800000000002",
+          "target_volume": "71519.42025",
+          "product_type": "Perpetual",
+          "open_interest": "332.2",
+          "open_interest_usd": "118427.639",
+          "long_open_interest": "166.1",
+          "long_open_interest_usd": "59213.8195",
+          "short_open_interest": "166.1",
+          "short_open_interest_usd": "59213.8195",
+          "index_price": "356.495",
+          "index_currency": "USD",
+          "funding_rate": "0.00000049",
+          "funding_interval_minutes": 60,
+          "next_funding_rate": "0",
+          "next_funding_rate_timestamp": 1798073995
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051468+00:00",
+      "key": [
+        "hyperliquid",
+        "io:LMT",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or global ticker join. Native active does not certify issuer jurisdiction/share/pre-IPO units; preserve existing class hint or unknown.",
+      "official": {
+        "dex": "io",
+        "market": {
+          "szDecimals": 3,
+          "name": "io:LMT",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-23T15:34:43.971424469",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051478+00:00",
+      "key": [
+        "hyperliquid",
+        "io:BA",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or global ticker join. Native active does not certify issuer jurisdiction/share/pre-IPO units; preserve existing class hint or unknown.",
+      "official": {
+        "dex": "io",
+        "market": {
+          "szDecimals": 2,
+          "name": "io:BA",
+          "maxLeverage": 10,
+          "marginTableId": 10,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-23T15:34:27.071702677",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051488+00:00",
+      "key": [
+        "hyperliquid",
+        "io:ANDURIL",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Remove stale delisted phase or global ticker join. Native active does not certify issuer jurisdiction/share/pre-IPO units; preserve existing class hint or unknown.",
+      "official": {
+        "dex": "io",
+        "market": {
+          "szDecimals": 3,
+          "name": "io:ANDURIL",
+          "maxLeverage": 3,
+          "marginTableId": 3,
+          "onlyIsolated": true,
+          "marginMode": "strictIsolated",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-23T15:34:11.092119183",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051499+00:00",
+      "key": [
+        "gate",
+        "PG_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+      "note": "Official Procter & Gamble reference pair admits trade_bases PGG/PGON/PGX; do not assume wrapper/cash share quantities or globally join the common underlying.",
+      "official": {
+        "id": "PG_USDT",
+        "base": "PG",
+        "base_name": "Procter & Gamble Company",
+        "quote": "USDT",
+        "quote_name": "Tether",
+        "trade_bases": [
+          "PGG",
+          "PGON",
+          "PGX"
+        ],
+        "fee": "0.2",
+        "min_base_amount": "0.001",
+        "min_quote_amount": "3",
+        "max_quote_amount": "5000000",
+        "amount_precision": 3,
+        "precision": 2,
+        "trade_status": "tradable",
+        "sell_start": 1577808000,
+        "buy_start": 1798018200,
+        "type": "normal",
+        "trade_url": "https://www.gate.com/trade/PG_USDT",
+        "st_tag": false,
+        "up_rate": "0.4",
+        "down_rate": "0.4",
+        "slippage": "0.05",
+        "market_order_max_stock": "0",
+        "market_order_max_money": "0"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051509+00:00",
+      "key": [
+        "gate",
+        "ADAPAD_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "ADAPAD_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051520+00:00",
+      "key": [
+        "gate",
+        "ZKL_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "ZKL_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051530+00:00",
+      "key": [
+        "gate",
+        "PBTC35A_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "PBTC35A_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051541+00:00",
+      "key": [
+        "gate",
+        "FOXY_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "FOXY_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051552+00:00",
+      "key": [
+        "gate",
+        "DUREV_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "DUREV_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051566+00:00",
+      "key": [
+        "gate",
+        "ARCH_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "ARCH_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051576+00:00",
+      "key": [
+        "gate",
+        "AOG_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "AOG_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051586+00:00",
+      "key": [
+        "gate",
+        "FLY_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "FLY_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051600+00:00",
+      "key": [
+        "gate",
+        "SMB_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "SMB_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051667+00:00",
+      "key": [
+        "gate",
+        "SWAY_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "SWAY_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051693+00:00",
+      "key": [
+        "gate",
+        "NFE_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "NFE_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051717+00:00",
+      "key": [
+        "gate",
+        "MART_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "MART_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051729+00:00",
+      "key": [
+        "gate",
+        "3ULL_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "3ULL_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051739+00:00",
+      "key": [
+        "gate",
+        "LOA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "LOA_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051749+00:00",
+      "key": [
+        "gate",
+        "CWS_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "CWS_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051760+00:00",
+      "key": [
+        "gate",
+        "ES_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "ES_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051771+00:00",
+      "key": [
+        "gate",
+        "SUSD_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "SUSD_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051781+00:00",
+      "key": [
+        "gate",
+        "BIFIF_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "BIFIF_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051790+00:00",
+      "key": [
+        "gate",
+        "ALPA_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "ALPA_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051800+00:00",
+      "key": [
+        "gate",
+        "D2T_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "D2T_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051812+00:00",
+      "key": [
+        "gate",
+        "PLANET_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "PLANET_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051822+00:00",
+      "key": [
+        "gate",
+        "BTS_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "BTS_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051832+00:00",
+      "key": [
+        "gate",
+        "DHV_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "DHV_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051841+00:00",
+      "key": [
+        "gate",
+        "HOPPY_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "HOPPY_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051851+00:00",
+      "key": [
+        "gate",
+        "SHIRO_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "SHIRO_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051862+00:00",
+      "key": [
+        "gate",
+        "NODE_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "NODE_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051873+00:00",
+      "key": [
+        "gate",
+        "STIK_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "STIK_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051883+00:00",
+      "key": [
+        "gate",
+        "RVV_USDT",
+        "spot"
+      ],
+      "source": "https://www.gate.com/announcements/article/103234",
+      "note": "Exact official28-pair trading suspension has passed, corroborated by current catalog absence. Preserve spot and existing class/unit hints; do not retire global assets or other venues.",
+      "official": {
+        "notice": {
+          "source": "https://www.gate.com/announcements/article/103234",
+          "publishedAt": "2026-12-09T09:05:00Z",
+          "tradingSuspensionAt": "2026-12-23T03:00:00Z",
+          "pairs": [
+            "ADAPAD_USDT",
+            "ZKL_USDT",
+            "PBTC35A_USDT",
+            "FOXY_USDT",
+            "DUREV_USDT",
+            "ARCH_USDT",
+            "AOG_USDT",
+            "FLY_USDT",
+            "SMB_USDT",
+            "SWAY_USDT",
+            "NFE_USDT",
+            "MART_USDT",
+            "3ULL_USDT",
+            "LOA_USDT",
+            "CWS_USDT",
+            "ES_USDT",
+            "SUSD_USDT",
+            "BIFIF_USDT",
+            "ALPA_USDT",
+            "D2T_USDT",
+            "PLANET_USDT",
+            "BTS_USDT",
+            "DHV_USDT",
+            "HOPPY_USDT",
+            "SHIRO_USDT",
+            "NODE_USDT",
+            "STIK_USDT",
+            "RVV_USDT"
+          ],
+          "observedAt": "2026-12-24T01:08:17.720706+00:00",
+          "summary": "Official notice ends specified spot trading after venue review; wallet storage/withdrawal lifecycle is separate."
+        },
+        "pair": "RVV_USDT"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-24T01:08:21.051893+00:00",
+      "key": [
+        "gate",
+        "DEEPSEEK_USDT",
+        "spot"
+      ],
+      "source": "https://api.gateio.ws/api/v4/spot/currencies/DEEPSEEK",
+      "note": "Native stock-related currency trade_disabled=true, not global delisted. Invalid placeholder chain addr is not an ERC20 address. Keep this unavailable spot separate from new native stocks perpetual; no crypto/issuer conversion inferred.",
+      "official": {
+        "currency": "DEEPSEEK",
+        "name": "DeepSeek",
+        "delisted": false,
+        "withdraw_disabled": true,
+        "withdraw_delayed": false,
+        "deposit_disabled": true,
+        "trade_disabled": true,
+        "fixed_rate": "",
+        "chain": "ETH",
+        "chains": [
+          {
+            "name": "ETH",
+            "addr": "invalid-DEEPSEEK-8701186-380",
+            "withdraw_disabled": true,
+            "withdraw_delayed": false,
+            "deposit_disabled": true
+          }
+        ],
+        "tokenized_security_info": {
+          "underlying": "DEEPSEEK",
+          "current_multiplier": ""
+        },
+        "category": [
+          "stocks"
+        ]
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-23"
+  "lastUpdatedAt": "2026-12-24"
 }
