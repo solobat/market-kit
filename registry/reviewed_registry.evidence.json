@@ -156844,7 +156844,1027 @@
           "stocks"
         ]
       }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414291+00:00",
+      "key": [
+        "bybit",
+        "BOBAUSDT",
+        "perpetual"
+      ],
+      "source": "https://announcements.bybit.com/en/article/delisting-of-bobausdt-perpetual-contract--art0ef3c035117a/?category=delistings",
+      "note": "Official exact perpetual termination Dec24 10UTC has passed,corroborated by historical native time and current official mirror absence. Remains perpetual;not a dated future;no spot propagation.",
+      "official": {
+        "symbol": "BOBAUSDT",
+        "publishedAt": "2026-12-22",
+        "terminatedAt": "2026-12-24T10:00:00Z",
+        "historical": {
+          "symbol": "BOBAUSDT",
+          "contractType": "LinearPerpetual",
+          "status": "Trading",
+          "baseCoin": "BOBA",
+          "quoteCoin": "USDT",
+          "launchTime": "1649231761000",
+          "deliveryTime": "1798106400000",
+          "deliveryFeeRate": "",
+          "priceScale": "5",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "5.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.00001",
+            "maxPrice": "199.99998",
+            "tickSize": "0.00001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "600000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "600000.0",
+            "maxMktOrderQty": "120000.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 480,
+          "settleCoin": "USDT",
+          "copyTrading": "both",
+          "upperFundingRate": "0.05",
+          "lowerFundingRate": "-0.05",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.3",
+            "priceLimitRatioY": "0.6"
+          },
+          "displayName": "BOBAUSDT",
+          "symbolType": "innovation",
+          "forbidUplWithdrawal": false,
+          "symbolId": 192,
+          "fullName": "Boba Network",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": [
+            "ST"
+          ]
+        },
+        "currentMirror": "official-bybit-linear.json",
+        "observedAt": "2026-12-25T01:10:37.184341+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414319+00:00",
+      "key": [
+        "bybit",
+        "HEIUSDT",
+        "perpetual"
+      ],
+      "source": "https://announcements.bybit.com/en/article/delisting-of-heiusdt-perpetual-contract--arte0e94adf41fe/?category=delistings",
+      "note": "Official exact perpetual termination Dec24 10UTC has passed,corroborated by historical native time and current official mirror absence. Remains perpetual;not a dated future;no spot propagation.",
+      "official": {
+        "symbol": "HEIUSDT",
+        "publishedAt": "2026-12-22",
+        "terminatedAt": "2026-12-24T10:00:00Z",
+        "historical": {
+          "symbol": "HEIUSDT",
+          "contractType": "LinearPerpetual",
+          "status": "Trading",
+          "baseCoin": "HEI",
+          "quoteCoin": "USDT",
+          "launchTime": "1739525015000",
+          "deliveryTime": "1798106400000",
+          "deliveryFeeRate": "",
+          "priceScale": "5",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "5.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.00001",
+            "maxPrice": "199.99998",
+            "tickSize": "0.00001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "165000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "165000.0",
+            "maxMktOrderQty": "33000.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 60,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0.025",
+          "lowerFundingRate": "-0.025",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.15",
+            "priceLimitRatioY": "0.3"
+          },
+          "displayName": "HEIUSDT",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 2224,
+          "fullName": "Heima",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": [
+            "ST"
+          ]
+        },
+        "currentMirror": "official-bybit-linear.json",
+        "observedAt": "2026-12-25T01:10:37.184485+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414331+00:00",
+      "key": [
+        "bybit",
+        "MOVRUSDT",
+        "perpetual"
+      ],
+      "source": "https://announcements.bybit.com/en/article/delisting-of-movrusdt-perpetual-contract--artb671785622e6/?category=delistings",
+      "note": "Official exact perpetual termination Dec24 10UTC has passed,corroborated by historical native time and current official mirror absence. Remains perpetual;not a dated future;no spot propagation.",
+      "official": {
+        "symbol": "MOVRUSDT",
+        "publishedAt": "2026-12-22",
+        "terminatedAt": "2026-12-24T10:00:00Z",
+        "historical": {
+          "symbol": "MOVRUSDT",
+          "contractType": "LinearPerpetual",
+          "status": "Trading",
+          "baseCoin": "MOVR",
+          "quoteCoin": "USDT",
+          "launchTime": "1700719762000",
+          "deliveryTime": "1798106400000",
+          "deliveryFeeRate": "",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "20.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "60000.0",
+            "minOrderQty": "0.1",
+            "qtyStep": "0.1",
+            "postOnlyMaxOrderQty": "60000.0",
+            "maxMktOrderQty": "12000.0",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 240,
+          "settleCoin": "USDT",
+          "copyTrading": "both",
+          "upperFundingRate": "0.025",
+          "lowerFundingRate": "-0.025",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.15",
+            "priceLimitRatioY": "0.3"
+          },
+          "displayName": "MOVRUSDT",
+          "symbolType": "",
+          "forbidUplWithdrawal": false,
+          "symbolId": 395,
+          "fullName": "Moonriver",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": []
+        },
+        "currentMirror": "official-bybit-linear.json",
+        "observedAt": "2026-12-25T01:10:37.184490+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414343+00:00",
+      "key": [
+        "bybit",
+        "NESAUSDT",
+        "perpetual"
+      ],
+      "source": "https://announcements.bybit.com/en/article/delisting-of-nesausdt-perpetual-contract--artc584263b34e4/?category=delistings",
+      "note": "Official exact perpetual termination Dec24 10UTC has passed,corroborated by historical native time and current official mirror absence. Remains perpetual;not a dated future;no spot propagation.",
+      "official": {
+        "symbol": "NESAUSDT",
+        "publishedAt": "2026-12-22",
+        "terminatedAt": "2026-12-24T10:00:00Z",
+        "historical": {
+          "symbol": "NESAUSDT",
+          "contractType": "LinearPerpetual",
+          "status": "Trading",
+          "baseCoin": "NESA",
+          "quoteCoin": "USDT",
+          "launchTime": "1786612087000",
+          "deliveryTime": "1798106400000",
+          "deliveryFeeRate": "",
+          "priceScale": "4",
+          "leverageFilter": {
+            "minLeverage": "1",
+            "maxLeverage": "20.00",
+            "leverageStep": "0.01"
+          },
+          "priceFilter": {
+            "minPrice": "0.0001",
+            "maxPrice": "1999.9998",
+            "tickSize": "0.0001"
+          },
+          "lotSizeFilter": {
+            "maxOrderQty": "108000",
+            "minOrderQty": "1",
+            "qtyStep": "1",
+            "postOnlyMaxOrderQty": "108000",
+            "maxMktOrderQty": "27000",
+            "minNotionalValue": "5"
+          },
+          "unifiedMarginTrade": true,
+          "fundingInterval": 240,
+          "settleCoin": "USDT",
+          "copyTrading": "none",
+          "upperFundingRate": "0.025",
+          "lowerFundingRate": "-0.025",
+          "isPreListing": false,
+          "preListingInfo": null,
+          "riskParameters": {
+            "priceLimitRatioX": "0.1",
+            "priceLimitRatioY": "0.2"
+          },
+          "displayName": "NESAUSDT",
+          "symbolType": "innovation",
+          "forbidUplWithdrawal": true,
+          "symbolId": 2858,
+          "fullName": "Nesa",
+          "marketRegion": "",
+          "underlyingTicker": "",
+          "tags": [
+            "ST"
+          ]
+        },
+        "currentMirror": "official-bybit-linear.json",
+        "observedAt": "2026-12-25T01:10:37.184493+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414358+00:00",
+      "key": [
+        "bybit",
+        "A8USDT",
+        "spot"
+      ],
+      "source": "https://announcements.bybit.com/en/article/bybit-to-delist-4-token-s-on-dec-23-2026--art4a45e4ca63db/?category=delistings",
+      "note": "Official exact spot trading end Dec23 08UTC has passed,current native spot absence corroborates. Keep raw SATSUSDT distinct from any1000SATS unit/other market;do not retire global assets or withdrawal balances.",
+      "official": {
+        "symbol": "A8USDT",
+        "publishedAt": "2026-12-15",
+        "terminatedAt": "2026-12-23T08:00:00Z",
+        "currentMirror": "official-bybit-spot.json",
+        "observedAt": "2026-12-25T01:10:37.184496+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414369+00:00",
+      "key": [
+        "bybit",
+        "ZKJUSDT",
+        "spot"
+      ],
+      "source": "https://announcements.bybit.com/en/article/bybit-to-delist-4-token-s-on-dec-23-2026--art4a45e4ca63db/?category=delistings",
+      "note": "Official exact spot trading end Dec23 08UTC has passed,current native spot absence corroborates. Keep raw SATSUSDT distinct from any1000SATS unit/other market;do not retire global assets or withdrawal balances.",
+      "official": {
+        "symbol": "ZKJUSDT",
+        "publishedAt": "2026-12-15",
+        "terminatedAt": "2026-12-23T08:00:00Z",
+        "currentMirror": "official-bybit-spot.json",
+        "observedAt": "2026-12-25T01:10:37.184499+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414378+00:00",
+      "key": [
+        "bybit",
+        "SDUSDT",
+        "spot"
+      ],
+      "source": "https://announcements.bybit.com/en/article/bybit-to-delist-4-token-s-on-dec-23-2026--art4a45e4ca63db/?category=delistings",
+      "note": "Official exact spot trading end Dec23 08UTC has passed,current native spot absence corroborates. Keep raw SATSUSDT distinct from any1000SATS unit/other market;do not retire global assets or withdrawal balances.",
+      "official": {
+        "symbol": "SDUSDT",
+        "publishedAt": "2026-12-15",
+        "terminatedAt": "2026-12-23T08:00:00Z",
+        "currentMirror": "official-bybit-spot.json",
+        "observedAt": "2026-12-25T01:10:37.184502+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414388+00:00",
+      "key": [
+        "bybit",
+        "SATSUSDT",
+        "spot"
+      ],
+      "source": "https://announcements.bybit.com/en/article/bybit-to-delist-4-token-s-on-dec-23-2026--art4a45e4ca63db/?category=delistings",
+      "note": "Official exact spot trading end Dec23 08UTC has passed,current native spot absence corroborates. Keep raw SATSUSDT distinct from any1000SATS unit/other market;do not retire global assets or withdrawal balances.",
+      "official": {
+        "symbol": "SATSUSDT",
+        "publishedAt": "2026-12-15",
+        "terminatedAt": "2026-12-23T08:00:00Z",
+        "currentMirror": "official-bybit-spot.json",
+        "observedAt": "2026-12-25T01:10:37.184505+00:00"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414404+00:00",
+      "key": [
+        "aster",
+        "STRCUSDT",
+        "perpetual"
+      ],
+      "source": "https://fapi.asterdex.com/fapi/v1/exchangeInfo",
+      "note": "Remove pre_settlement stage only;independent share units remain unverified.",
+      "official": {
+        "symbol": "STRCUSDT",
+        "filters": [
+          {
+            "minPrice": "0.01000",
+            "maxPrice": "1000",
+            "filterType": "PRICE_FILTER",
+            "tickSize": "0.01000"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "LOT_SIZE",
+            "maxQty": "1500",
+            "minQty": "0.01"
+          },
+          {
+            "stepSize": "0.01",
+            "filterType": "MARKET_LOT_SIZE",
+            "maxQty": "30",
+            "minQty": "0.01"
+          },
+          {
+            "limit": 200,
+            "filterType": "MAX_NUM_ORDERS"
+          },
+          {
+            "limit": 10,
+            "filterType": "MAX_NUM_ALGO_ORDERS"
+          },
+          {
+            "notional": "5",
+            "filterType": "MIN_NOTIONAL"
+          },
+          {
+            "multiplierDown": "0.9500",
+            "multiplierUp": "1.0500",
+            "ltMultiplierDown": "0.9500",
+            "multiplierDecimal": "4",
+            "filterType": "PERCENT_PRICE",
+            "ltMultiplierUp": "1.0500"
+          }
+        ],
+        "orderTypes": [
+          "LIMIT",
+          "MARKET",
+          "STOP",
+          "STOP_MARKET",
+          "TAKE_PROFIT",
+          "TAKE_PROFIT_MARKET",
+          "TRAILING_STOP_MARKET"
+        ],
+        "timeInForce": [
+          "GTC",
+          "IOC",
+          "GTX",
+          "HIDDEN"
+        ],
+        "createTime": 1782840086883,
+        "pair": "STRCUSDT",
+        "contractType": "PERPETUAL",
+        "deliveryDate": 4133404800000,
+        "onboardDate": 1782844200000,
+        "status": "TRADING",
+        "maintMarginPercent": "25.0000",
+        "requiredMarginPercent": "50.0000",
+        "baseAsset": "STRC",
+        "quoteAsset": "USDT",
+        "marginAsset": "USDT",
+        "pricePrecision": 5,
+        "quantityPrecision": 2,
+        "baseAssetPrecision": 8,
+        "quotePrecision": 8,
+        "underlyingType": "COIN",
+        "underlyingSubType": [
+          "STOCK"
+        ],
+        "symbolType": 1,
+        "tradingMode": 1,
+        "marginModeRestriction": "NORMAL",
+        "name": "",
+        "channel": "nasdaq",
+        "sequenceNo": 0,
+        "twapMinNotional": "1000",
+        "imn": "4000.00",
+        "tags": [
+          "Strategy",
+          "Stock",
+          "股票",
+          "微策略优先股",
+          "微策略",
+          "股票",
+          "微策略優先股",
+          "微策略"
+        ],
+        "settlePlan": 0,
+        "triggerProtect": "0.0500",
+        "liquidationFee": "0.025000",
+        "marketTakeBound": "0.05"
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414418+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:OPENAI",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Current native active listing does not certify issuer/share/pre-IPO units or parity with io:ANDURIL;independent exact venue product,no global ticker join.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 3,
+          "name": "xyz:OPENAI",
+          "maxLeverage": 5,
+          "marginTableId": 5,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-24T08:19:58.010513059",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414429+00:00",
+      "key": [
+        "hyperliquid",
+        "xyz:ANDURIL",
+        "perpetual"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "note": "Current native active listing does not certify issuer/share/pre-IPO units or parity with io:ANDURIL;independent exact venue product,no global ticker join.",
+      "official": {
+        "dex": "xyz",
+        "market": {
+          "szDecimals": 2,
+          "name": "xyz:ANDURIL",
+          "maxLeverage": 5,
+          "marginTableId": 5,
+          "onlyIsolated": true,
+          "marginMode": "noCross",
+          "growthMode": "enabled",
+          "lastFeeScaleChangeTime": "2026-12-24T08:19:58.010513059",
+          "deployerFeeScale": "1.0"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414440+00:00",
+      "key": [
+        "bitget",
+        "SSTOCKUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=USDT-FUTURES",
+      "note": "Exact native stock/ETF type and ISIN outrank unknown or ticker-only classification. Scoped asset/underlying/comparison identities,USDT collateral from sole supported native margin. Do not merge ON with crypto ON/S,STOCK suffixes with other symbols,or infer canonical ratios from venue multiplier fields.",
+      "official": {
+        "v3": {
+          "symbol": "SSTOCKUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "SSTOCK",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "SentinelOne, Inc.",
+          "instrumentType": "stock",
+          "marketRegion": "US",
+          "isin": "US81730H1095",
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "9000",
+          "pricePrecision": "3",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.001",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1796897884553",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "3000",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "SSTOCKUSDT",
+          "baseCoin": "SSTOCK",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "3",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1796897884553",
+          "maxMarketOrderQty": "3000",
+          "maxOrderQty": "9000",
+          "isRwa": "YES"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414453+00:00",
+      "key": [
+        "bitget",
+        "IVVUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=USDT-FUTURES",
+      "note": "Exact native stock/ETF type and ISIN outrank unknown or ticker-only classification. Scoped asset/underlying/comparison identities,USDT collateral from sole supported native margin. Do not merge ON with crypto ON/S,STOCK suffixes with other symbols,or infer canonical ratios from venue multiplier fields.",
+      "official": {
+        "v3": {
+          "symbol": "IVVUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "IVV",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "iShares Core S&P 500 ETF",
+          "instrumentType": "etf",
+          "marketRegion": "US",
+          "isin": "US4642872000",
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.001",
+          "maxOrderQty": "500",
+          "pricePrecision": "2",
+          "quantityPrecision": "3",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.001",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1798021726087",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "100",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "IVVUSDT",
+          "baseCoin": "IVV",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.001",
+          "priceEndStep": "1",
+          "volumePlace": "3",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.001",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1798021726087",
+          "maxMarketOrderQty": "100",
+          "maxOrderQty": "500",
+          "isRwa": "YES"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414464+00:00",
+      "key": [
+        "bitget",
+        "RBLXSTOCKUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=USDT-FUTURES",
+      "note": "Exact native stock/ETF type and ISIN outrank unknown or ticker-only classification. Scoped asset/underlying/comparison identities,USDT collateral from sole supported native margin. Do not merge ON with crypto ON/S,STOCK suffixes with other symbols,or infer canonical ratios from venue multiplier fields.",
+      "official": {
+        "v3": {
+          "symbol": "RBLXSTOCKUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "RBLXSTOCK",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "Roblox",
+          "instrumentType": "stock",
+          "marketRegion": "US",
+          "isin": "US7710491033",
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "4000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1798021728585",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "1000",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "RBLXSTOCKUSDT",
+          "baseCoin": "RBLXSTOCK",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1798021728585",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "4000",
+          "isRwa": "YES"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414474+00:00",
+      "key": [
+        "bitget",
+        "ONUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=USDT-FUTURES",
+      "note": "Exact native stock/ETF type and ISIN outrank unknown or ticker-only classification. Scoped asset/underlying/comparison identities,USDT collateral from sole supported native margin. Do not merge ON with crypto ON/S,STOCK suffixes with other symbols,or infer canonical ratios from venue multiplier fields.",
+      "official": {
+        "v3": {
+          "symbol": "ONUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "ON",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "On Semiconductor",
+          "instrumentType": "stock",
+          "marketRegion": "US",
+          "isin": "US6821891057",
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "4000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1798112343505",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "1000",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "ONUSDT",
+          "baseCoin": "ON",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1798112343505",
+          "maxMarketOrderQty": "1000",
+          "maxOrderQty": "4000",
+          "isRwa": "YES"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:10:40.414484+00:00",
+      "key": [
+        "bitget",
+        "NXPIUSDT",
+        "perpetual"
+      ],
+      "source": "https://api.bitget.com/api/v3/market/instruments?category=USDT-FUTURES",
+      "note": "Exact native stock/ETF type and ISIN outrank unknown or ticker-only classification. Scoped asset/underlying/comparison identities,USDT collateral from sole supported native margin. Do not merge ON with crypto ON/S,STOCK suffixes with other symbols,or infer canonical ratios from venue multiplier fields.",
+      "official": {
+        "v3": {
+          "symbol": "NXPIUSDT",
+          "category": "USDT-FUTURES",
+          "baseCoin": "NXPI",
+          "quoteCoin": "USDT",
+          "symbolType": "stock",
+          "fullName": "NXP Semiconductors",
+          "instrumentType": "stock",
+          "marketRegion": "US",
+          "isin": "NL0009538784",
+          "isRwa": "YES",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "minOrderQty": "0.01",
+          "maxOrderQty": "1000",
+          "pricePrecision": "2",
+          "quantityPrecision": "2",
+          "quotePrecision": "",
+          "priceMultiplier": "0.01",
+          "quantityMultiplier": "0.01",
+          "type": "perpetual",
+          "minOrderAmount": "5",
+          "maxSymbolOrderNum": "",
+          "maxProductOrderNum": "400",
+          "maxPositionNum": "200",
+          "status": "online",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "1798112345717",
+          "fundInterval": "8",
+          "minLeverage": "1",
+          "maxLeverage": "20",
+          "maintainTime": "",
+          "maxMarketOrderQty": "500",
+          "unrealizedProfitLimit": "NO"
+        },
+        "v2": {
+          "symbol": "NXPIUSDT",
+          "baseCoin": "NXPI",
+          "quoteCoin": "USDT",
+          "buyLimitPriceRatio": "0.02",
+          "sellLimitPriceRatio": "0.02",
+          "feeRateUpRatio": "0.005",
+          "makerFeeRate": "0.0002",
+          "takerFeeRate": "0.0006",
+          "openCostUpRatio": "0.01",
+          "supportMarginCoins": [
+            "USDT"
+          ],
+          "minTradeNum": "0.01",
+          "priceEndStep": "1",
+          "volumePlace": "2",
+          "pricePlace": "2",
+          "sizeMultiplier": "0.01",
+          "symbolType": "perpetual",
+          "minTradeUSDT": "5",
+          "maxSymbolOrderNum": "200",
+          "maxProductOrderNum": "1000",
+          "maxPositionNum": "200",
+          "symbolStatus": "normal",
+          "offTime": "-1",
+          "limitOpenTime": "-1",
+          "deliveryTime": "",
+          "deliveryStartTime": "",
+          "deliveryPeriod": "",
+          "launchTime": "",
+          "fundInterval": "8",
+          "minLever": "1",
+          "maxLever": "20",
+          "posLimit": "0.15",
+          "maintainTime": "",
+          "openTime": "1798112345717",
+          "maxMarketOrderQty": "500",
+          "maxOrderQty": "1000",
+          "isRwa": "YES"
+        }
+      }
+    },
+    {
+      "reviewedAt": "2026-12-25T01:14:27.755907+00:00",
+      "key": [
+        "hyperliquid",
+        "@1311",
+        "spot"
+      ],
+      "source": "https://api.hyperliquid.xyz/info",
+      "observedAt": "2026-12-25T01:14:24.614542+00:00",
+      "note": "Exact native universe/token indices give ZXMR/USDC. TokenId identifies wrapped asset,not native XMR. Noncanonical token/bridge redemption and EVM extra decimals do not certify XMR conversion;neutral1 within this product only,ambiguous.",
+      "official": {
+        "universe": {
+          "tokens": [
+            1456,
+            0
+          ],
+          "name": "@1311",
+          "index": 1311,
+          "isCanonical": false
+        },
+        "baseToken": {
+          "name": "ZXMR",
+          "szDecimals": 4,
+          "weiDecimals": 9,
+          "index": 1456,
+          "tokenId": "0x8d791fd4abb0e197e0c4a718fddd64d3",
+          "isCanonical": false,
+          "evmContract": {
+            "address": "0x2c50fad3e8f8c66a1060f2ab18e053f3788ff069",
+            "evm_extra_wei_decimals": 3
+          },
+          "fullName": "Wrapped Monero",
+          "deployerTradingFeeShare": "1.0"
+        },
+        "quoteToken": {
+          "name": "USDC",
+          "szDecimals": 8,
+          "weiDecimals": 8,
+          "index": 0,
+          "tokenId": "0x6d1e7cde53ba9467b783cb7c530ce054",
+          "isCanonical": true,
+          "evmContract": {
+            "address": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+            "evm_extra_wei_decimals": -2
+          },
+          "fullName": null,
+          "deployerTradingFeeShare": "0.0"
+        }
+      }
     }
   ],
-  "lastUpdatedAt": "2026-12-24"
+  "lastUpdatedAt": "2026-12-25"
 }
